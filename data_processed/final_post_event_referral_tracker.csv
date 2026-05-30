@@ -1,0 +1,311 @@
+referral_id,source_contact_id,source_agent_name,referral_name,referral_contact,referral_city,referral_status,referral_quality_score,consent_status,assigned_sales_rep,follow_up_due_date,follow_up_status,next_action
+REF00001,CRM00736,Gela Ramos,Luis Navarro,,Baguio,New Referral,35,No Consent,Rep E,2026-03-05,Needs Manual Review,Validate consent and contact details
+REF00002,CRM00468,Nina Dela Cruz A.,Carlo Navarro,,Iloilo City,Qualified,35,No Consent,Rep D,2026-02-14,Needs Manual Review,Validate consent and contact details
+REF00003,,Mara Ramos,Mara Castillo,+639853444273,Makati,Qualified,45,No Consent,Ops Review,2026-05-28,Not Started,Validate consent and contact details
+REF00004,CRM00535,Enzo (Mhay) Bautista,Jose Santos,+639272013974,Cagayan De Oro,Qualified,55,Consent Granted,Rep B,2026-02-27,Not Started,Contact referral
+REF00005,CRM01485,Kaye Castillo,Nina Navarro,+639846463975,Taguig,Converted,65,No Consent,Rep E,2026-04-03,Not Started,Validate consent and contact details
+REF00006,CRM00696,Nina Torres,Marco Santos,+639352644876,Baguio,Invalid Contact,75,Consent Granted,Rep F,2026-03-28,Not Started,Contact referral
+REF00007,CRM00378,Paolo Rivera,Noel Villanueva,+639736886857,Santa Rosa,Converted,65,No Consent,Rep D,2026-04-27,Not Started,Validate consent and contact details
+REF00008,CRM00951,Luis Ramos,Paolo Dela Cruz,+639427066288,Cagayan De Oro,Invalid Contact,65,No Consent,Rep F,2026-05-30,Not Started,Validate consent and contact details
+REF00009,CRM00811,Carlo (Jun) Mendoza,Gela Mendoza,+639746731139,Santa Rosa,Converted,75,Consent Granted,Rep A,2026-05-03,Not Started,Contact referral
+REF00010,,Lia Garcia,Enzo Mendoza,,Baguio,No Consent,15,No Consent,Ops Review,2026-03-13,Needs Manual Review,Validate consent and contact details
+REF00011,CRM00643,Lia Reyes M.,Luis Bautista,+639931436121,Davao City,New Referral,65,No Consent,Rep F,2026-03-10,Not Started,Validate consent and contact details
+REF00012,CRM01062,Mara Aquino,Iris Santos,+639623365742,Makati,Contacted,85,No Consent,Rep D,2026-04-24,Not Started,Validate consent and contact details
+REF00013,CRM00443,Iris (Cj) Torres,Iris Rivera,+639245527663,Pasig,Converted,45,No Consent,Rep E,2026-05-12,Not Started,Validate consent and contact details
+REF00014,CRM00789,Ana Flores,Jose Villanueva,,San Fernando,No Consent,25,Consent Granted,Rep C,2026-03-03,Needs Manual Review,Validate consent and contact details
+REF00015,CRM00068,Paolo Bautista,Rafa Mendoza,+639686589565,San Fernando,Not Qualified,45,No Consent,Rep F,2026-03-16,Not Started,Validate consent and contact details
+REF00016,CRM01350,Luis Cruz,Iris Navarro,,Davao City,No Consent,15,No Consent,Rep B,2026-06-01,Needs Manual Review,Validate consent and contact details
+REF00017,CRM01413,Dina Reyes,Mika Navarro,+639774361317,Imus,Contacted,55,Consent Granted,Rep C,2026-02-20,Not Started,Contact referral
+REF00018,CRM01482,Ana Ramos,Enzo Mendoza,,Cagayan De Oro,No Consent,15,No Consent,Rep C,2026-02-27,Needs Manual Review,Validate consent and contact details
+REF00019,CRM01455,Beah Castillo,Toni Dela Cruz,,Davao City,Qualified,45,Consent Granted,Rep C,2026-03-16,Not Started,Validate consent and contact details
+REF00020,CRM01204,Iris Bautista,Rafa Mendoza,+639299261550,Makati,Invalid Contact,65,No Consent,Rep F,2026-05-15,Not Started,Validate consent and contact details
+REF00021,CRM00531,Toni Mendoza,Iris Flores,+639552829051,Cagayan De Oro,Contacted,95,Consent Granted,Rep E,2026-02-10,Not Started,Contact referral
+REF00022,CRM01281,Lia Mendoza,Kaye Flores,+639679270402,San Fernando,New Referral,55,Consent Granted,Rep B,2026-02-28,Not Started,Contact referral
+REF00023,CRM00424,Ana (Bong) Navarro,Ana Ramos,+639320820143,Santa Rosa,Qualified,85,No Consent,Rep B,2026-05-04,Not Started,Validate consent and contact details
+REF00024,CRM01426,Beah Castillo,Kaye Reyes,+639408892934,Angeles,No Consent,45,No Consent,Rep D,2026-03-18,Not Started,Validate consent and contact details
+REF00025,CRM00622,Iris Flores,Dina Torres,+639122417875,Pasig,Qualified,65,No Consent,Rep C,2026-03-23,Not Started,Validate consent and contact details
+REF00026,,Marco Rivera,Nina Garcia,+639516471746,Iloilo City,Converted,45,No Consent,Ops Review,2026-05-07,Not Started,Validate consent and contact details
+REF00027,CRM00107,Dina Santos,Carlo Bautista,+639529794877,Makati,Qualified,75,Consent Granted,Rep F,2026-02-28,Not Started,Contact referral
+REF00028,CRM01027,Noel Aquino,Marco Garcia,+639449101718,Quezon City,No Consent,85,No Consent,Rep D,2026-05-31,Not Started,Validate consent and contact details
+REF00029,CRM00451,Enzo Rivera,Kaye Dela Cruz,,Quezon City,Contacted,35,No Consent,Rep C,2026-05-27,Needs Manual Review,Validate consent and contact details
+REF00030,CRM00461,Jose Santos,Mika Villanueva,+639194160820,Taguig,No Consent,55,Consent Granted,Rep B,2026-03-18,Not Started,Contact referral
+REF00031,CRM00325,Ana Rivera,Dina Villanueva,+639738154941,Davao City,Converted,85,No Consent,Rep B,2026-06-04,Not Started,Validate consent and contact details
+REF00032,CRM00537,Enzo Bautista,Paolo Santos,+639662503122,San Fernando,Not Qualified,65,No Consent,Rep E,2026-04-27,Not Started,Validate consent and contact details
+REF00033,CRM01420,Luis (Mhay) Castillo,Toni Reyes,+639416946173,Cagayan De Oro,Converted,45,No Consent,Rep F,2026-05-17,Not Started,Validate consent and contact details
+REF00034,CRM01275,Marco (Cj) Bautista,Kaye Aquino,+639277972954,Iloilo City,Converted,65,No Consent,Rep C,2026-02-14,Not Started,Validate consent and contact details
+REF00035,CRM00401,Kaye Ramos,Kaye Flores,+639706062175,Taguig,No Consent,55,Consent Granted,Rep A,2026-03-18,Not Started,Contact referral
+REF00036,CRM00471,Luis Rivera R.,Mara Aquino,+639822216376,Angeles,Invalid Contact,75,Consent Granted,Rep A,2026-04-16,Not Started,Contact referral
+REF00037,,Carlo Torres,Gela Cruz,+639699781267,Cebu City,New Referral,45,No Consent,Ops Review,2026-04-07,Not Started,Validate consent and contact details
+REF00038,CRM00752,Paolo Torres,Mara Rivera,+639911124728,Davao City,Not Qualified,45,No Consent,Rep D,2026-04-11,Not Started,Validate consent and contact details
+REF00039,CRM00123,Mara Garcia,Marco Garcia,0288094921,Mandaue,Not Qualified,15,No Consent,Rep E,2026-04-23,Needs Manual Review,Validate consent and contact details
+REF00040,CRM01498,Mara Castillo,Carlo Aquino,+639449519120,Quezon City,Converted,65,No Consent,Rep A,2026-03-22,Not Started,Validate consent and contact details
+REF00041,CRM00227,Marco Santos,Luis Mendoza,+639744812561,Taguig,New Referral,95,Consent Granted,Rep F,2026-04-03,Not Started,Contact referral
+REF00042,CRM00645,Gela Castillo,Jose Bautista,+639173568852,Taguig,No Consent,65,No Consent,Rep B,2026-06-03,Not Started,Validate consent and contact details
+REF00043,CRM01298,Lia Castillo R.,Mara Flores,+639833014423,Bacolod,New Referral,55,Consent Granted,Rep A,2026-04-11,Not Started,Contact referral
+REF00044,CRM00639,Dina Ramos,Enzo Villanueva,+639124968644,Baguio,Qualified,45,No Consent,Rep F,2026-04-03,Not Started,Validate consent and contact details
+REF00045,CRM00911,Lia Reyes,Mika Dela Cruz,+639242689495,Baguio,Invalid Contact,45,No Consent,Rep B,2026-03-17,Not Started,Validate consent and contact details
+REF00046,CRM00244,Marco Aquino,Bea Ramos,+639508667636,Imus,Converted,95,Consent Granted,Rep C,2026-05-14,Not Started,Contact referral
+REF00047,CRM00181,Dina Flores,Rafa Reyes,+639645441947,Santa Rosa,No Consent,65,No Consent,Rep C,2026-03-27,Not Started,Validate consent and contact details
+REF00048,CRM01456,Lia Garcia,Paolo Rivera,+639626574398,Bacolod,New Referral,95,Consent Granted,Rep F,2026-02-22,Not Started,Contact referral
+REF00049,,Enzo Mendoza,Marco Cruz,+639925401669,Cebu City,New Referral,55,Consent Granted,Ops Review,2026-03-26,Not Started,Contact referral
+REF00050,CRM01011,Rafa Castillo,Toni Rivera,,Mandaue,Contacted,5,Consent Granted,Rep E,2026-05-17,Needs Manual Review,Validate consent and contact details
+REF00051,CRM00452,Nina (Cj) Mendoza,Paolo Navarro,+639972199721,Taguig,Contacted,45,No Consent,Rep C,2026-02-25,Not Started,Validate consent and contact details
+REF00052,CRM01232,Kaye Dela Cruz,Carlo Dela Cruz,+639337073312,Iloilo City,Contacted,45,No Consent,Rep F,2026-04-13,Not Started,Validate consent and contact details
+REF00053,CRM01305,Marco Dela Cruz,Mika Dela Cruz,+639890839283,Makati,Qualified,45,No Consent,Rep D,2026-02-07,Not Started,Validate consent and contact details
+REF00054,CRM00132,Toni Villanueva,Luis Aquino,+639672192114,Iloilo City,New Referral,55,Consent Granted,Rep F,2026-05-27,Not Started,Contact referral
+REF00055,CRM00155,Paolo Garcia R.,Nina Garcia,0284071238,Cebu City,New Referral,15,No Consent,Rep F,2026-04-10,Needs Manual Review,Validate consent and contact details
+REF00056,CRM00455,Ana Villanueva,Mara Castillo,+639794267496,San Fernando,New Referral,45,No Consent,Rep D,2026-04-02,Not Started,Validate consent and contact details
+REF00057,CRM00371,Dina (Cj) Mendoza,Kaye Castillo,+639403600757,Mandaue,Converted,55,Consent Granted,Rep C,2026-02-06,Not Started,Contact referral
+REF00058,,Paolo Navarro,Ana Bautista,+639530144138,Davao City,New Referral,45,No Consent,Ops Review,2026-02-10,Not Started,Validate consent and contact details
+REF00059,CRM00991,Marco Torres,Marco Mendoza,,Taguig,Not Qualified,25,Consent Granted,Rep E,2026-05-28,Needs Manual Review,Validate consent and contact details
+REF00060,CRM00197,Ramon Santos,Paolo Aquino,+639594729070,Pasig,Qualified,65,No Consent,Rep E,2026-05-04,Not Started,Validate consent and contact details
+REF00061,,Nina Aquino,Toni Mendoza,+639271093321,Imus,New Referral,45,No Consent,Ops Review,2026-05-09,Not Started,Validate consent and contact details
+REF00062,CRM00448,Mara (Cj) Flores M.,Marco Ramos,+639506297012,Taguig,No Consent,65,No Consent,Rep A,2026-05-05,Not Started,Validate consent and contact details
+REF00063,CRM00382,Ramon Torres,Gela Dela Cruz,+639382067483,Pasig,Qualified,95,Consent Granted,Rep B,2026-03-19,Not Started,Contact referral
+REF00064,CRM00901,Jose (Mhay) Torres,Marco Cruz,,Santa Rosa,Not Qualified,0,No Consent,Rep D,2026-05-06,Needs Manual Review,Validate consent and contact details
+REF00065,CRM01150,Marco Cruz,Dina Rivera,+639428650535,Cebu City,No Consent,65,No Consent,Rep D,2026-04-24,Not Started,Validate consent and contact details
+REF00066,CRM01306,Cahrlo Dela Cruz,Ana Bautista,,Santa Rosa,Not Qualified,25,Consent Granted,Rep B,2026-05-12,Needs Manual Review,Validate consent and contact details
+REF00067,CRM01387,Jose Flores A.,Toni Aquino,+639660584407,Taguig,Contacted,45,No Consent,Rep F,2026-04-29,Not Started,Validate consent and contact details
+REF00068,CRM00832,Rafa Flores,Marco Reyes,+639568122168,Cagayan De Oro,Contacted,45,No Consent,Rep E,2026-03-18,Not Started,Validate consent and contact details
+REF00069,CRM01295,Iris Garcia,Paolo Rivera,+639523583089,Davao City,Qualified,45,No Consent,Rep D,2026-03-10,Not Started,Validate consent and contact details
+REF00070,CRM00545,Marco Castillo,Lia Bautista,+639441148250,Makati,Not Qualified,65,No Consent,Rep C,2026-04-18,Not Started,Validate consent and contact details
+REF00071,,Carlo Aquino,Toni Dela Cruz,+639851888911,Makati,No Consent,45,No Consent,Ops Review,2026-05-23,Not Started,Validate consent and contact details
+REF00072,CRM00618,Noel Santos,Carlo Garcia,+639948860322,Quezon City,Invalid Contact,45,No Consent,Rep E,2026-02-22,Not Started,Validate consent and contact details
+REF00073,CRM00137,Mika Rivera,Mika Dela Cruz,+639593506163,Angeles,Invalid Contact,65,No Consent,Rep A,2026-04-22,Not Started,Validate consent and contact details
+REF00074,,Luis Castillo,Rafa Torres,+639694010154,Pasig,No Consent,45,No Consent,Ops Review,2026-04-22,Not Started,Validate consent and contact details
+REF00075,CRM01303,Gela (Jun) Dela Cruz,Kaye Rivera,+639139573235,Mandaue,New Referral,65,No Consent,Rep D,2026-05-12,Not Started,Validate consent and contact details
+REF00076,CRM01114,Cahrlo Navarro,Dina Bautista,+639350727836,Bacolod,No Consent,85,No Consent,Rep F,2026-04-06,Not Started,Validate consent and contact details
+REF00077,CRM00727,Ana (Jun) Ramos,Jose Castillo,+639795827987,Baguio,No Consent,65,No Consent,Rep E,2026-05-19,Not Started,Validate consent and contact details
+REF00078,,Jose Garcia,Toni Aquino,+639952333168,Makati,No Consent,55,Consent Granted,Ops Review,2026-05-26,Not Started,Contact referral
+REF00079,CRM00629,Gela Mendoza,Marco Cruz,+639606254479,Makati,Contacted,45,No Consent,Rep E,2026-06-04,Not Started,Validate consent and contact details
+REF00080,CRM00088,Kaye Santos,Noel Rivera,+639706662480,Makati,No Consent,65,No Consent,Rep E,2026-04-30,Not Started,Validate consent and contact details
+REF00081,CRM01214,Marco Castillo,Lia Santos,+639989878221,Makati,Qualified,45,No Consent,Rep F,2026-05-28,Not Started,Validate consent and contact details
+REF00082,CRM00419,Carlo Garcia,Dina Mendoza,+639949312952,Cebu City,Not Qualified,85,No Consent,Rep F,2026-02-28,Not Started,Validate consent and contact details
+REF00083,CRM00716,Noel Garcia,Enzo Cruz,,Baguio,No Consent,5,Consent Granted,Rep D,2026-05-02,Needs Manual Review,Validate consent and contact details
+REF00084,CRM00160,Gela Mendoza,Rafa Garcia,+639208322504,Baguio,Not Qualified,75,Consent Granted,Rep E,2026-02-12,Not Started,Contact referral
+REF00085,CRM00355,Paolo Ramos,Jose Santos,+639755381475,Iloilo City,Invalid Contact,75,Consent Granted,Rep D,2026-04-24,Not Started,Contact referral
+REF00086,CRM00566,Ana Torres,Mara Dela Cruz,+639210802446,Imus,Converted,45,No Consent,Rep D,2026-04-06,Not Started,Validate consent and contact details
+REF00087,CRM00547,Mika Castillo,Ana Santos,+639395111277,Cagayan De Oro,Qualified,75,Consent Granted,Rep F,2026-05-04,Not Started,Contact referral
+REF00088,CRM00299,Jose Bautista,Mika Bautista,,Baguio,No Consent,25,Consent Granted,Rep F,2026-02-13,Needs Manual Review,Validate consent and contact details
+REF00089,,Nina Castillo,Bea Reyes,,Mandaue,Contacted,5,Consent Granted,Ops Review,2026-05-22,Needs Manual Review,Validate consent and contact details
+REF00090,CRM01349,Beah Bautista,Rafa Mendoza,+639614301930,Santa Rosa,Invalid Contact,85,No Consent,Rep B,2026-04-15,Not Started,Validate consent and contact details
+REF00091,CRM00548,Noel Santos,Bea Santos,,San Fernando,Invalid Contact,25,Consent Granted,Rep C,2026-04-07,Needs Manual Review,Validate consent and contact details
+REF00092,CRM00239,Iris (Bong) Cruz,Lia Garcia,+639503589162,Santa Rosa,Qualified,65,No Consent,Rep F,2026-02-08,Not Started,Validate consent and contact details
+REF00093,,Luis Rivera,Bea Santos,,Cagayan De Oro,Invalid Contact,0,No Consent,Ops Review,2026-04-12,Needs Manual Review,Validate consent and contact details
+REF00094,CRM01301,Rafa Torres,Noel Dela Cruz,,Taguig,Not Qualified,5,Consent Granted,Rep E,2026-04-03,Needs Manual Review,Validate consent and contact details
+REF00095,CRM01410,Enzo Garcia,Jose Rivera,+639445226675,Imus,No Consent,75,Consent Granted,Rep F,2026-04-28,Not Started,Contact referral
+REF00096,CRM00927,Jose Reyes,Ramon Ramos,+639624396896,Baguio,No Consent,65,No Consent,Rep F,2026-04-14,Not Started,Validate consent and contact details
+REF00097,CRM00284,Iris Mendoza R.,Toni Ramos,+639128572637,Imus,Invalid Contact,65,No Consent,Rep C,2026-05-26,Not Started,Validate consent and contact details
+REF00098,CRM00860,Rafa Mendoza,Iris Aquino,+639909606118,San Fernando,New Referral,45,No Consent,Rep C,2026-05-10,Not Started,Validate consent and contact details
+REF00099,CRM00595,Luis Villanueva,Rafa Bautista,+639639844249,Pasig,No Consent,65,No Consent,Rep F,2026-03-12,Not Started,Validate consent and contact details
+REF00100,CRM00454,Paolo Aquino,Iris Navarro,,Iloilo City,No Consent,35,No Consent,Rep E,2026-05-15,Needs Manual Review,Validate consent and contact details
+REF00101,CRM00794,Marco Ramos,Dina Navarro,,Quezon City,Converted,25,Consent Granted,Rep B,2026-03-09,Needs Manual Review,Validate consent and contact details
+REF00102,CRM00290,Bea Ramos,Dina Torres,+639926867802,Cebu City,No Consent,55,Consent Granted,Rep A,2026-03-02,Not Started,Contact referral
+REF00103,CRM00966,Enzo Flores,Gela Cruz,,Cagayan De Oro,No Consent,15,No Consent,Rep C,2026-02-28,Needs Manual Review,Validate consent and contact details
+REF00104,,Dina Torres,Toni Bautista,,Imus,Contacted,0,No Consent,Ops Review,2026-05-25,Needs Manual Review,Validate consent and contact details
+REF00105,CRM01375,Noel Castillo,Mika Bautista,+639446597085,San Fernando,No Consent,75,Consent Granted,Rep E,2026-05-27,Not Started,Contact referral
+REF00106,CRM00797,Kaye Garcia,Ana Reyes,,Cebu City,Invalid Contact,25,Consent Granted,Rep B,2026-03-16,Needs Manual Review,Validate consent and contact details
+REF00107,CRM00179,Noel (Cj) Rivera,Dina Dela Cruz,,Taguig,Contacted,5,Consent Granted,Rep E,2026-04-11,Needs Manual Review,Validate consent and contact details
+REF00108,,Bea Aquino,Ramon Santos,+639985175998,Davao City,Converted,55,Consent Granted,Ops Review,2026-02-14,Not Started,Contact referral
+REF00109,CRM00027,Mika Aquino,Iris Cruz,+639977050459,Taguig,New Referral,75,Consent Granted,Rep C,2026-04-13,Not Started,Contact referral
+REF00110,CRM01258,Mika Reyes,Marco Bautista,9512231,Cagayan De Oro,Contacted,55,No Consent,Rep A,2026-03-30,Not Started,Validate consent and contact details
+REF00111,CRM00784,Toni Flores,Noel Villanueva,+639726278101,Quezon City,Qualified,75,Consent Granted,Rep E,2026-04-01,Not Started,Contact referral
+REF00112,,Ramon Cruz,Bea Bautista,+639396755942,Iloilo City,Qualified,45,No Consent,Ops Review,2026-02-08,Not Started,Validate consent and contact details
+REF00113,CRM00549,Paolo Flores,Paolo Castillo,+639973506973,Cagayan De Oro,Invalid Contact,55,Consent Granted,Rep F,2026-05-01,Not Started,Contact referral
+REF00114,CRM00442,Bea Mendoza,Mika Dela Cruz,+639182912904,Imus,Invalid Contact,95,Consent Granted,Rep A,2026-04-24,Not Started,Contact referral
+REF00115,,Iris Rivera,Enzo Flores,,Makati,Invalid Contact,0,No Consent,Ops Review,2026-02-23,Needs Manual Review,Validate consent and contact details
+REF00116,CRM00215,Toni Ramos,Iris Castillo,,Taguig,Qualified,15,No Consent,Rep D,2026-05-02,Needs Manual Review,Validate consent and contact details
+REF00117,CRM00704,Ana Rivera,Paolo Garcia,,Quezon City,No Consent,0,No Consent,Rep A,2026-03-31,Needs Manual Review,Validate consent and contact details
+REF00118,CRM01061,Jose Cruz,Jose Bautista,+639648453858,Baguio,No Consent,75,Consent Granted,Rep B,2026-03-20,Not Started,Contact referral
+REF00119,CRM00654,Gela Flores,Ana Aquino,+639368482199,Iloilo City,Contacted,65,No Consent,Rep E,2026-03-31,Not Started,Validate consent and contact details
+REF00120,CRM01302,Rafa Navarro,Gela Santos,+639944223900,Angeles,Contacted,65,No Consent,Rep A,2026-03-13,Not Started,Validate consent and contact details
+REF00121,CRM01251,Mikah Reyes,Mara Reyes,9293603,Bacolod,Converted,45,Consent Granted,Rep C,2026-02-06,Not Started,Validate consent and contact details
+REF00122,CRM00941,Mara Reyes,Enzo Flores,+639275131272,Pasig,Contacted,65,No Consent,Rep B,2026-05-08,Not Started,Validate consent and contact details
+REF00123,CRM01067,Lia (Mhay) Reyes,Luis Bautista,,Santa Rosa,Invalid Contact,15,No Consent,Rep B,2026-02-17,Needs Manual Review,Validate consent and contact details
+REF00124,CRM00893,Rafa Reyes,Marco Aquino,,Cebu City,Qualified,15,No Consent,Rep C,2026-03-24,Needs Manual Review,Validate consent and contact details
+REF00125,CRM01274,Rahfa Flores,Lia Ramos,9399634,Angeles,Contacted,35,No Consent,Rep B,2026-02-20,Needs Manual Review,Validate consent and contact details
+REF00126,CRM00851,Lia Villanueva,Noel Dela Cruz,+639640128466,Makati,Qualified,65,No Consent,Rep D,2026-05-25,Not Started,Validate consent and contact details
+REF00127,CRM00146,Rafa Ramos,Mara Mendoza,+639344417097,Quezon City,Qualified,85,No Consent,Rep A,2026-04-11,Not Started,Validate consent and contact details
+REF00128,CRM00501,Marco Flores,Iris Rivera,,Mandaue,New Referral,25,Consent Granted,Rep F,2026-03-23,Needs Manual Review,Validate consent and contact details
+REF00129,CRM00334,Ramon Reyes R.,Lia Aquino,+639962210549,Santa Rosa,Invalid Contact,55,Consent Granted,Rep B,2026-03-21,Not Started,Contact referral
+REF00130,CRM00974,Mahra Mendoza,Dina Mendoza,+639158439810,Davao City,Qualified,65,No Consent,Rep F,2026-02-18,Not Started,Validate consent and contact details
+REF00131,CRM00998,Iris Torres,Paolo Bautista,,Cagayan De Oro,Converted,0,No Consent,Rep C,2026-03-01,Needs Manual Review,Validate consent and contact details
+REF00132,CRM01467,Gelah Torres,Toni Villanueva,+639955242842,Imus,Contacted,55,Consent Granted,Rep C,2026-03-12,Not Started,Contact referral
+REF00133,CRM00391,Nina Rivera,Noel Bautista,+639120757953,Angeles,Qualified,95,Consent Granted,Rep A,2026-04-07,Not Started,Contact referral
+REF00134,CRM01041,Bea Bautista M.,Marco Castillo,+639243119544,Taguig,New Referral,45,No Consent,Rep F,2026-02-08,Not Started,Validate consent and contact details
+REF00135,CRM00070,Nina Navarro,Ramon Mendoza,+639862588185,Baguio,New Referral,45,No Consent,Rep B,2026-06-04,Not Started,Validate consent and contact details
+REF00136,CRM00392,Mara Bautista,Iris Bautista,+639110998066,Quezon City,Converted,75,Consent Granted,Rep A,2026-05-28,Not Started,Contact referral
+REF00137,CRM01416,Enzo Ramos,Dina Ramos,+639616974587,Mandaue,Contacted,75,Consent Granted,Rep C,2026-05-02,Not Started,Contact referral
+REF00138,CRM00124,Rafa Rivera,Dina Mendoza,,Bacolod,New Referral,15,No Consent,Rep C,2026-05-16,Needs Manual Review,Validate consent and contact details
+REF00139,CRM00486,Marco Cruz,Noel Villanueva,,Baguio,New Referral,25,Consent Granted,Rep B,2026-04-22,Needs Manual Review,Validate consent and contact details
+REF00140,CRM01403,Rafa Ramos,Enzo Rivera,,Santa Rosa,Not Qualified,0,No Consent,Rep B,2026-03-08,Needs Manual Review,Validate consent and contact details
+REF00141,CRM01257,Luis Santos,Iris Cruz,+639845039051,Quezon City,Not Qualified,65,No Consent,Rep E,2026-04-15,Not Started,Validate consent and contact details
+REF00142,CRM01377,Paholo (Cj) Navarro R.,Bea Torres,,Davao City,New Referral,35,No Consent,Rep A,2026-03-22,Needs Manual Review,Validate consent and contact details
+REF00143,CRM00888,Iris Villanueva,Kaye Bautista,+639261228103,Imus,Not Qualified,55,Consent Granted,Rep F,2026-05-04,Not Started,Contact referral
+REF00144,,Mika Santos,Paolo Santos,+639361881804,Quezon City,Not Qualified,45,No Consent,Ops Review,2026-04-25,Not Started,Validate consent and contact details
+REF00145,,Mara Ramos,Jose Rivera,,Imus,Contacted,0,No Consent,Ops Review,2026-02-11,Needs Manual Review,Validate consent and contact details
+REF00146,CRM00877,Carlo Ramos,Noel Reyes,+639328244366,Pasig,No Consent,65,No Consent,Rep E,2026-03-24,Not Started,Validate consent and contact details
+REF00147,CRM01382,Enzo Reyes,Bea Cruz,+639192736977,Santa Rosa,New Referral,65,No Consent,Rep B,2026-04-02,Not Started,Validate consent and contact details
+REF00148,CRM00427,Rafa Torres,Mika Navarro,+639279973888,Quezon City,No Consent,65,No Consent,Rep F,2026-05-23,Not Started,Validate consent and contact details
+REF00149,,Mika Castillo,Lia Aquino,+639822007729,Pasig,Qualified,45,No Consent,Ops Review,2026-03-01,Not Started,Validate consent and contact details
+REF00150,CRM00669,Ana Navarro,Noel Villanueva,+639461489320,Mandaue,Not Qualified,75,Consent Granted,Rep B,2026-05-13,Not Started,Contact referral
+REF00151,CRM00073,Mara Rivera,Paolo Garcia,+639803936351,Cagayan De Oro,No Consent,85,No Consent,Rep A,2026-03-09,Not Started,Validate consent and contact details
+REF00152,,Mika Garcia,Bea Aquino,9917358,Davao City,New Referral,15,No Consent,Ops Review,2026-03-20,Needs Manual Review,Validate consent and contact details
+REF00153,CRM00384,Jose Torres,Iris Dela Cruz,+639124898433,Quezon City,Not Qualified,55,Consent Granted,Rep C,2026-05-07,Not Started,Contact referral
+REF00154,CRM00679,Kaye Bautista,Kaye Villanueva,+639918354024,Davao City,Converted,75,Consent Granted,Rep F,2026-04-28,Not Started,Contact referral
+REF00155,CRM01382,Enzo Reyes,Carlo Cruz,+639781857365,Santa Rosa,Invalid Contact,75,Consent Granted,Rep B,2026-05-23,Not Started,Contact referral
+REF00156,CRM01239,Luis Villanueva,Mara Dela Cruz,+639854873186,Taguig,Converted,65,No Consent,Rep F,2026-03-19,Not Started,Validate consent and contact details
+REF00157,CRM00312,Bea Dela Cruz,Gela Mendoza,,Makati,Not Qualified,35,No Consent,Rep A,2026-04-15,Needs Manual Review,Validate consent and contact details
+REF00158,CRM01260,Ana Castillo,Gela Flores,+639129687228,Cagayan De Oro,Invalid Contact,55,Consent Granted,Rep D,2026-04-16,Not Started,Contact referral
+REF00159,CRM00961,Jose Castillo,Mika Torres,+639207821899,Cagayan De Oro,Qualified,55,Consent Granted,Rep E,2026-03-17,Not Started,Contact referral
+REF00160,CRM00843,Lia Castillo,Lia Aquino,+639601452590,Davao City,Not Qualified,65,No Consent,Rep B,2026-03-30,Not Started,Validate consent and contact details
+REF00161,CRM00642,Bea (Cj) Villanueva,Enzo Castillo,,Mandaue,Invalid Contact,35,No Consent,Rep C,2026-02-20,Needs Manual Review,Validate consent and contact details
+REF00162,CRM00024,Jose (Bong) Bautista,Nina Flores,+639351299532,Baguio,Invalid Contact,65,No Consent,Rep F,2026-02-04,Not Started,Validate consent and contact details
+REF00163,CRM01195,Lia Ramos,Lia Dela Cruz,,Santa Rosa,New Referral,15,No Consent,Rep F,2026-03-15,Needs Manual Review,Validate consent and contact details
+REF00164,CRM01197,Ramon Cruz,Mara Rivera,,Mandaue,No Consent,0,No Consent,Rep B,2026-05-22,Needs Manual Review,Validate consent and contact details
+REF00165,CRM00852,Paolo Ramos,Luis Bautista,+639714822715,Angeles,New Referral,45,No Consent,Rep F,2026-03-18,Not Started,Validate consent and contact details
+REF00166,CRM00262,Enzo Rivera,Dina Cruz,+639226822936,Baguio,New Referral,65,No Consent,Rep B,2026-03-10,Not Started,Validate consent and contact details
+REF00167,CRM00049,Ana Bautista,Dina Mendoza,+639454544927,Quezon City,New Referral,65,No Consent,Rep B,2026-02-28,Not Started,Validate consent and contact details
+REF00168,CRM00285,Nina Reyes M.,Mika Torres,+639712955548,Imus,No Consent,85,No Consent,Rep F,2026-06-03,Not Started,Validate consent and contact details
+REF00169,CRM00837,Marco Flores,Gela Navarro,+639703072949,Mandaue,Qualified,95,Consent Granted,Rep F,2026-04-16,Not Started,Contact referral
+REF00170,CRM00496,Enzo Riverah,Iris Flores,,Davao City,No Consent,5,Consent Granted,Rep F,2026-04-12,Needs Manual Review,Validate consent and contact details
+REF00171,CRM00327,Toni Ramos,Jose Aquino,+639784712041,Pasig,New Referral,75,Consent Granted,Rep A,2026-03-19,Not Started,Contact referral
+REF00172,CRM00655,Lia Cruz,Toni Mendoza,+639557107872,Pasig,Qualified,45,No Consent,Rep E,2026-02-21,Not Started,Validate consent and contact details
+REF00173,CRM00030,Luis (Mhay) Dela Cruz,Kaye Mendoza,+639108124193,Taguig,Invalid Contact,75,Consent Granted,Rep A,2026-02-08,Not Started,Contact referral
+REF00174,CRM00234,Mika Ramos,Iris Aquino,+639362832724,Davao City,Not Qualified,55,Consent Granted,Rep D,2026-04-11,Not Started,Contact referral
+REF00175,CRM00520,Nina Reyes,Ramon Villanueva,+639365514255,Cagayan De Oro,No Consent,85,No Consent,Rep F,2026-03-17,Not Started,Validate consent and contact details
+REF00176,,Bea (Jun) Dela Cruz,Kaye Mendoza,,Bacolod,New Referral,0,No Consent,Ops Review,2026-05-28,Needs Manual Review,Validate consent and contact details
+REF00177,CRM01324,Toni Garcia,Lia Mendoza,+639924827687,Angeles,Converted,55,Consent Granted,Rep A,2026-04-11,Not Started,Contact referral
+REF00178,CRM01135,Mara (Mhay) Rivera,Mika Navarro,+639606575508,Imus,Converted,65,No Consent,Rep B,2026-02-10,Not Started,Validate consent and contact details
+REF00179,,Iris Rivera,Mara Bautista,+639797620159,Quezon City,Converted,55,Consent Granted,Ops Review,2026-05-02,Not Started,Contact referral
+REF00180,CRM00870,Noel Cruz,Marco Villanueva,+639911288490,Baguio,Qualified,45,No Consent,Rep B,2026-05-06,Not Started,Validate consent and contact details
+REF00181,CRM00611,Mika Santos,Gela Flores,+639221710501,Bacolod,Invalid Contact,65,No Consent,Rep A,2026-03-15,Not Started,Validate consent and contact details
+REF00182,CRM00229,Rafa Cruz,Iris Bautista,9353741,Iloilo City,Converted,45,Consent Granted,Rep C,2026-05-07,Not Started,Validate consent and contact details
+REF00183,CRM00926,Dina Torres,Ana Dela Cruz,+639148694993,Makati,No Consent,45,No Consent,Rep A,2026-02-21,Not Started,Validate consent and contact details
+REF00184,CRM00621,Nina Navarro,Marco Santos,+639757790474,Quezon City,Invalid Contact,75,Consent Granted,Rep A,2026-04-24,Not Started,Contact referral
+REF00185,CRM00731,Bea Cruz,Toni Bautista,+639530834465,San Fernando,No Consent,65,No Consent,Rep D,2026-04-11,Not Started,Validate consent and contact details
+REF00186,CRM00613,Mika Torres,Ana Garcia,+639424500296,Pasig,New Referral,85,No Consent,Rep E,2026-04-19,Not Started,Validate consent and contact details
+REF00187,CRM01267,Dina Bautista,Luis Reyes,+639451195967,Santa Rosa,Contacted,45,No Consent,Rep B,2026-05-03,Not Started,Validate consent and contact details
+REF00188,CRM01096,Carlo Aquino,Gela Santos,+639528496478,Taguig,New Referral,65,No Consent,Rep D,2026-03-10,Not Started,Validate consent and contact details
+REF00189,CRM00204,Ramon Dela Cruz,Nina Torres,+639479827939,Bacolod,No Consent,45,No Consent,Rep B,2026-04-08,Not Started,Validate consent and contact details
+REF00190,CRM01350,Luis Cruz,Carlo Cruz,,Cebu City,Invalid Contact,15,No Consent,Rep B,2026-02-09,Needs Manual Review,Validate consent and contact details
+REF00191,CRM00924,Dina Aquino,Bea Santos,+639498292181,Pasig,Qualified,45,No Consent,Rep A,2026-02-27,Not Started,Validate consent and contact details
+REF00192,CRM00219,Mara Garcia,Bea Garcia,+639634293112,Santa Rosa,Converted,85,No Consent,Rep E,2026-02-08,Not Started,Validate consent and contact details
+REF00193,CRM00190,Luis Garcia,Jose Torres,,Santa Rosa,Invalid Contact,45,Consent Granted,Rep A,2026-03-20,Not Started,Validate consent and contact details
+REF00194,CRM00379,Gela Aquino,Ramon Ramos,+639997312084,Bacolod,Qualified,75,Consent Granted,Rep B,2026-04-13,Not Started,Contact referral
+REF00195,CRM00002,Enzo Ramos,Toni Cruz,,Angeles,No Consent,15,No Consent,Rep F,2026-03-12,Needs Manual Review,Validate consent and contact details
+REF00196,CRM01362,Noel Garcia,Rafa Cruz,+639528901766,Angeles,Qualified,55,Consent Granted,Rep F,2026-05-29,Not Started,Contact referral
+REF00197,CRM00637,Iris Bautista,Ana Reyes,+639105728297,Baguio,Not Qualified,85,No Consent,Rep E,2026-03-22,Not Started,Validate consent and contact details
+REF00198,CRM01034,Toni Garcia,Jose Garcia,,Cagayan De Oro,New Referral,35,No Consent,Rep F,2026-03-04,Needs Manual Review,Validate consent and contact details
+REF00199,CRM00836,Ana Reyes,Iris Torres,+639783327809,Bacolod,New Referral,65,No Consent,Rep C,2026-05-28,Not Started,Validate consent and contact details
+REF00200,CRM01437,Ana (Cj) Mendoza,Nina Villanueva,+639622843170,Makati,New Referral,75,Consent Granted,Rep E,2026-05-06,Not Started,Contact referral
+REF00201,CRM01127,Gela Dela Cruz,Nina Navarro,+639104426361,Santa Rosa,Contacted,65,No Consent,Rep A,2026-04-18,Not Started,Validate consent and contact details
+REF00202,CRM01311,Nina Bautista,Luis Santos,,Cagayan De Oro,No Consent,5,Consent Granted,Rep A,2026-03-28,Needs Manual Review,Validate consent and contact details
+REF00203,CRM00115,Lia Reyes,Bea Torres,+639921339383,Santa Rosa,New Referral,45,No Consent,Rep B,2026-04-13,Not Started,Validate consent and contact details
+REF00204,CRM01483,Rafa Mendoza,Bea Navarro,+639278602894,Quezon City,Qualified,55,Consent Granted,Rep F,2026-03-06,Not Started,Contact referral
+REF00205,CRM00035,Carlo Rivera,Mika Santos,+639185998535,San Fernando,New Referral,65,No Consent,Rep C,2026-05-22,Not Started,Validate consent and contact details
+REF00206,CRM00959,Rahfa Torres,Ramon Castillo,+639425048176,Taguig,No Consent,55,Consent Granted,Rep E,2026-05-06,Not Started,Contact referral
+REF00207,CRM00582,Rafa Navarro,Lia Navarro,+639306676867,Taguig,Contacted,65,No Consent,Rep E,2026-04-15,Not Started,Validate consent and contact details
+REF00208,CRM00468,Ninah Dela Cruz A.,Marco Aquino,+639276632568,Angeles,Qualified,65,No Consent,Rep D,2026-03-09,Not Started,Validate consent and contact details
+REF00209,CRM01080,Rafa Reyes,Enzo Cruz,0288073154,Imus,Invalid Contact,65,Consent Granted,Rep D,2026-02-16,Not Started,Contact referral
+REF00210,CRM01200,Noel (Bong) Dela Cruz,Nina Cruz,+639910142310,Baguio,Invalid Contact,75,Consent Granted,Rep E,2026-03-18,Not Started,Contact referral
+REF00211,CRM00853,Iris Rivera,Carlo Aquino,+639413177141,Imus,Contacted,55,Consent Granted,Rep F,2026-02-18,Not Started,Contact referral
+REF00212,CRM00947,Toni Villanueva,Rafa Flores,+639797188072,Santa Rosa,Converted,75,Consent Granted,Rep D,2026-05-30,Not Started,Contact referral
+REF00213,CRM01014,Rafa Villanueva,Noel Rivera,+639587077603,Taguig,Qualified,45,No Consent,Rep A,2026-02-04,Not Started,Validate consent and contact details
+REF00214,CRM00638,Gela Garcia,Dina Santos,+639418742834,Quezon City,Converted,95,Consent Granted,Rep A,2026-03-30,Not Started,Contact referral
+REF00215,CRM01184,Noel Reyes,Rafa Navarro,+639757510005,Angeles,No Consent,85,No Consent,Rep B,2026-04-20,Not Started,Validate consent and contact details
+REF00216,CRM00777,Iris Navarro,Lia Mendoza,+639997260046,Cagayan De Oro,Invalid Contact,65,No Consent,Rep C,2026-04-14,Not Started,Validate consent and contact details
+REF00217,CRM01322,Iris Bautista,Jose Castillo,0283868080,Quezon City,Not Qualified,15,No Consent,Rep E,2026-02-24,Needs Manual Review,Validate consent and contact details
+REF00218,CRM00037,Iris Flores,Gela Navarro,+639211017548,Angeles,Qualified,65,No Consent,Rep E,2026-03-19,Not Started,Validate consent and contact details
+REF00219,CRM00912,Bea Flores,Enzo Santos,,Baguio,New Referral,25,Consent Granted,Rep B,2026-05-27,Needs Manual Review,Validate consent and contact details
+REF00220,CRM00324,Jose Mendoza,Ramon Mendoza,,Cebu City,Qualified,15,No Consent,Rep B,2026-03-08,Needs Manual Review,Validate consent and contact details
+REF00221,CRM00680,Rafa Cruz,Toni Flores,+639801156181,Baguio,Not Qualified,65,No Consent,Rep B,2026-05-30,Not Started,Validate consent and contact details
+REF00222,CRM01346,Noel Torres,Toni Santos,+639309739522,Iloilo City,Invalid Contact,65,No Consent,Rep F,2026-03-11,Not Started,Validate consent and contact details
+REF00223,CRM00975,Dina Flores,Ramon Torres,+639841978063,Santa Rosa,No Consent,45,No Consent,Rep D,2026-04-10,Not Started,Validate consent and contact details
+REF00224,CRM00314,Enzo Reyes,Kaye Torres,,Pasig,No Consent,35,No Consent,Rep C,2026-03-19,Needs Manual Review,Validate consent and contact details
+REF00225,CRM01066,Bea Ramos,Noel Ramos,+639179451405,Quezon City,Qualified,65,No Consent,Rep A,2026-02-27,Not Started,Validate consent and contact details
+REF00226,,Carlo (Jun) Reyes,Nina Santos,+639851027046,Angeles,New Referral,45,No Consent,Ops Review,2026-04-09,Not Started,Validate consent and contact details
+REF00227,CRM00773,Lia Santos,Luis Flores,+639945714547,Quezon City,Invalid Contact,75,Consent Granted,Rep F,2026-04-15,Not Started,Contact referral
+REF00228,CRM00693,Mara Garcia,Paolo Castillo,+639611132898,Makati,Not Qualified,85,No Consent,Rep F,2026-04-30,Not Started,Validate consent and contact details
+REF00229,CRM00191,Carlo Dela Cruz,Lia Ramos,+639546864089,Baguio,Invalid Contact,95,Consent Granted,Rep B,2026-05-16,Not Started,Contact referral
+REF00230,CRM01441,Paholo Mendoza,Ramon Castillo,+639593862930,Davao City,Contacted,95,Consent Granted,Rep C,2026-02-22,Not Started,Contact referral
+REF00231,CRM00183,Liah Flores,Marco Aquino,+639965507071,Imus,Invalid Contact,75,Consent Granted,Rep A,2026-05-09,Not Started,Contact referral
+REF00232,CRM00100,Toni Garcia,Iris Villanueva,+639147516552,Davao City,No Consent,85,No Consent,Rep C,2026-05-22,Not Started,Validate consent and contact details
+REF00233,CRM00616,Mara Garcia,Iris Rivera,,Mandaue,Qualified,0,No Consent,Rep B,2026-03-28,Needs Manual Review,Validate consent and contact details
+REF00234,CRM00503,Iris Villanueva,Ana Mendoza,+639178728664,Angeles,No Consent,45,No Consent,Rep A,2026-03-20,Not Started,Validate consent and contact details
+REF00235,CRM00141,Enzo Torres,Lia Dela Cruz,,Taguig,Qualified,15,No Consent,Rep E,2026-04-28,Needs Manual Review,Validate consent and contact details
+REF00236,CRM00525,Nina Castillo,Mika Villanueva,+639204729826,Quezon City,Contacted,65,No Consent,Rep A,2026-03-11,Not Started,Validate consent and contact details
+REF00237,,Noel Navarro,Kaye Ramos,,Cagayan De Oro,Invalid Contact,15,No Consent,Ops Review,2026-03-12,Needs Manual Review,Validate consent and contact details
+REF00238,CRM00523,Iris Bautista,Jose Bautista,,Baguio,Invalid Contact,15,No Consent,Rep A,2026-05-09,Needs Manual Review,Validate consent and contact details
+REF00239,CRM00135,Marco Garcia,Carlo Castillo,0289595751,Bacolod,No Consent,25,Consent Granted,Rep C,2026-04-22,Needs Manual Review,Validate consent and contact details
+REF00240,CRM01093,Toni Villanueva,Luis Cruz,,Bacolod,Converted,35,No Consent,Rep B,2026-02-07,Needs Manual Review,Validate consent and contact details
+REF00241,CRM00405,Luis Garcia,Mara Mendoza,+639983010361,Santa Rosa,New Referral,45,No Consent,Rep B,2026-05-03,Not Started,Validate consent and contact details
+REF00242,CRM00746,Ramon Santos,Ana Castillo,+639332180912,Cebu City,Not Qualified,65,No Consent,Rep B,2026-05-06,Not Started,Validate consent and contact details
+REF00243,CRM00822,Bea (Cj) Rivera,Marco Mendoza,0281608510,Makati,Invalid Contact,35,No Consent,Rep E,2026-02-07,Needs Manual Review,Validate consent and contact details
+REF00244,CRM00478,Rafa Santos,Toni Torres,+639589132804,Bacolod,Converted,75,Consent Granted,Rep B,2026-03-25,Not Started,Contact referral
+REF00245,CRM01160,Dina Ramos A.,Marco Santos,+639580128335,Cebu City,New Referral,65,No Consent,Rep C,2026-03-20,Not Started,Validate consent and contact details
+REF00246,CRM01348,Carlo Garcia M.,Ana Torres,,Mandaue,New Referral,0,No Consent,Rep A,2026-04-05,Needs Manual Review,Validate consent and contact details
+REF00247,CRM01316,Dina (Bong) Bautista,Carlo Aquino,,Imus,Contacted,0,No Consent,Rep C,2026-02-17,Needs Manual Review,Validate consent and contact details
+REF00248,CRM00711,Iris Dela Cruz,Iris Reyes,,Santa Rosa,Converted,15,No Consent,Rep C,2026-03-08,Needs Manual Review,Validate consent and contact details
+REF00249,CRM00498,Iris Castillo,Nina Rivera,0285022720,Baguio,No Consent,45,Consent Granted,Rep B,2026-04-25,Not Started,Validate consent and contact details
+REF00250,CRM00476,Kaye Navarro,Mara Castillo,+639526271430,Taguig,No Consent,75,Consent Granted,Rep B,2026-03-01,Not Started,Contact referral
+REF00251,CRM01268,Marco Dela Cruz,Rafa Dela Cruz,+639109256011,Mandaue,Invalid Contact,65,No Consent,Rep E,2026-03-17,Not Started,Validate consent and contact details
+REF00252,CRM01278,Kaye Garcia,Jose Mendoza,+639686472032,Makati,Invalid Contact,45,No Consent,Rep F,2026-03-16,Not Started,Validate consent and contact details
+REF00253,CRM00796,Kaye Garcia,Paolo Navarro,+639233056003,Angeles,Not Qualified,65,No Consent,Rep D,2026-05-15,Not Started,Validate consent and contact details
+REF00254,CRM00496,Enzo Rivera,Ana Navarro,+639460898164,Makati,No Consent,45,No Consent,Rep F,2026-02-25,Not Started,Validate consent and contact details
+REF00255,CRM00415,Enzo Torres,Enzo Ramos,0288174026,Bacolod,Not Qualified,45,Consent Granted,Rep A,2026-03-18,Not Started,Validate consent and contact details
+REF00256,CRM01003,Jose Garcia,Kaye Navarro,+639577737236,Pasig,Qualified,55,Consent Granted,Rep E,2026-02-23,Not Started,Contact referral
+REF00257,CRM00109,Ramon (Mhay) Ramos,Bea Flores,+639743176127,Angeles,Invalid Contact,65,No Consent,Rep E,2026-05-22,Not Started,Validate consent and contact details
+REF00258,,Lia Reyes,Marco Dela Cruz,,Taguig,No Consent,0,No Consent,Ops Review,2026-05-04,Needs Manual Review,Validate consent and contact details
+REF00259,CRM00106,Rafa Navarro,Dina Cruz,+639671857379,Cagayan De Oro,Not Qualified,45,No Consent,Rep B,2026-04-03,Not Started,Validate consent and contact details
+REF00260,CRM01485,Kaye Castillo,Dina Bautista,,Makati,Not Qualified,15,No Consent,Rep E,2026-02-10,Needs Manual Review,Validate consent and contact details
+REF00261,CRM00318,Lia Rivera,Gela Villanueva,+639211728821,San Fernando,Contacted,55,Consent Granted,Rep A,2026-04-03,Not Started,Contact referral
+REF00262,CRM00221,Lia Bautista,Kaye Cruz,+639434131442,Davao City,New Referral,65,No Consent,Rep B,2026-02-06,Not Started,Validate consent and contact details
+REF00263,CRM00376,Nina Flores,Ana Ramos,+639536733693,Baguio,Contacted,45,No Consent,Rep B,2026-05-27,Not Started,Validate consent and contact details
+REF00264,CRM01396,Carlo Aquino,Noel Dela Cruz,+639668103334,Taguig,No Consent,65,No Consent,Rep E,2026-02-04,Not Started,Validate consent and contact details
+REF00265,,Dina Garcia,Paolo Villanueva,+639342302345,Baguio,Converted,45,No Consent,Ops Review,2026-05-11,Not Started,Validate consent and contact details
+REF00266,CRM01255,Nina Reyes,Marco Santos,+639377539776,Iloilo City,Not Qualified,75,Consent Granted,Rep E,2026-03-26,Not Started,Contact referral
+REF00267,CRM00224,Nina Ramos,Bea Castillo,+639761997407,Imus,Invalid Contact,55,Consent Granted,Rep D,2026-04-12,Not Started,Contact referral
+REF00268,CRM00271,Dina Cruz,Mika Aquino,+639165320568,Makati,Not Qualified,75,Consent Granted,Rep A,2026-04-25,Not Started,Contact referral
+REF00269,CRM00343,Iris Bautista,Enzo Cruz,,Santa Rosa,Not Qualified,25,Consent Granted,Rep B,2026-03-23,Needs Manual Review,Validate consent and contact details
+REF00270,CRM01352,Carlo (Jun) Santos,Marco Dela Cruz,+639204464560,Santa Rosa,Qualified,85,No Consent,Rep F,2026-03-03,Not Started,Validate consent and contact details
+REF00271,CRM01057,Dina Bautista,Marco Reyes,,Makati,Invalid Contact,0,No Consent,Rep C,2026-04-01,Needs Manual Review,Validate consent and contact details
+REF00272,CRM00139,Noel Reyes,Bea Reyes,9777468,Angeles,Qualified,15,No Consent,Rep A,2026-03-28,Needs Manual Review,Validate consent and contact details
+REF00273,CRM00244,Bea Ramos,Rafa Bautista,0281958371,Cagayan De Oro,Qualified,65,Consent Granted,Rep C,2026-05-13,Not Started,Contact referral
+REF00274,CRM01415,Jose Santos,Rafa Flores,+639131260144,Baguio,No Consent,75,Consent Granted,Rep F,2026-05-20,Not Started,Contact referral
+REF00275,CRM00750,Enzo Ramos,Rafa Torres,+639241218425,Cagayan De Oro,Qualified,45,No Consent,Rep E,2026-04-24,Not Started,Validate consent and contact details
+REF00276,CRM00798,Nina Santos,Iris Santos,,Pasig,Not Qualified,0,No Consent,Rep D,2026-04-08,Needs Manual Review,Validate consent and contact details
+REF00277,,Enzo Navarro,Luis Bautista,+639583275577,Cagayan De Oro,Qualified,55,Consent Granted,Ops Review,2026-05-28,Not Started,Contact referral
+REF00278,CRM01252,Mika Bautista,Iris Garcia,+639762770248,Iloilo City,Contacted,55,Consent Granted,Rep A,2026-02-25,Not Started,Contact referral
+REF00279,CRM00829,Dina Reyes,Carlo Ramos,+639134587959,Bacolod,New Referral,75,Consent Granted,Rep F,2026-03-07,Not Started,Contact referral
+REF00280,CRM00530,Marco Navarro,Lia Rivera,+639421227710,Taguig,No Consent,75,Consent Granted,Rep C,2026-04-18,Not Started,Contact referral
+REF00281,CRM00745,Mika (Mhay) Mendoza,Dina Torres,+639817754281,Mandaue,New Referral,65,No Consent,Rep E,2026-04-17,Not Started,Validate consent and contact details
+REF00282,,Bea Aquino,Mika Ramos,+639456832892,Makati,Qualified,45,No Consent,Ops Review,2026-05-10,Not Started,Validate consent and contact details
+REF00283,CRM00339,Jose Aquino M.,Bea Castillo,0288063767,Cagayan De Oro,Invalid Contact,15,No Consent,Rep F,2026-02-17,Needs Manual Review,Validate consent and contact details
+REF00284,CRM01000,Mika Navarro,Mika Torres,+639150470044,Davao City,New Referral,65,No Consent,Rep E,2026-05-23,Not Started,Validate consent and contact details
+REF00285,CRM01372,Gela Ramos,Marco Torres,+639222164155,Iloilo City,Qualified,65,No Consent,Rep D,2026-05-30,Not Started,Validate consent and contact details
+REF00286,CRM00180,Mika Castillo,Mara Navarro,+639997480966,Cebu City,Qualified,65,No Consent,Rep C,2026-04-13,Not Started,Validate consent and contact details
+REF00287,CRM00841,Rafa Ramos,Carlo Cruz,+639846865577,Taguig,No Consent,95,Consent Granted,Rep E,2026-03-08,Not Started,Contact referral
+REF00288,,Luis Aquino,Paolo Castillo,+639692124748,Davao City,No Consent,55,Consent Granted,Ops Review,2026-04-10,Not Started,Contact referral
+REF00289,CRM00625,Iris (Bong) Dela Cruz,Iris Ramos,+639727930439,Cagayan De Oro,Converted,75,Consent Granted,Rep C,2026-04-28,Not Started,Contact referral
+REF00290,CRM00762,Noel (Mhay) Villanueva,Mara Cruz,,Cebu City,Not Qualified,0,No Consent,Rep A,2026-02-24,Needs Manual Review,Validate consent and contact details
+REF00291,CRM00237,Dinah Cruz,Nina Mendoza,,Taguig,No Consent,25,Consent Granted,Rep E,2026-04-07,Needs Manual Review,Validate consent and contact details
+REF00292,CRM00303,Jose Castillo,Bea Castillo,+639916758162,Taguig,New Referral,85,No Consent,Rep E,2026-04-09,Not Started,Validate consent and contact details
+REF00293,,Noel Torres,Enzo Ramos,+639273724243,San Fernando,Converted,45,No Consent,Ops Review,2026-05-11,Not Started,Validate consent and contact details
+REF00294,CRM01425,Paholo Rivera,Kaye Garcia,+639957138374,Baguio,Invalid Contact,75,Consent Granted,Rep E,2026-02-06,Not Started,Contact referral
+REF00295,CRM01335,Enzo Aquino,Paolo Dela Cruz,+639366406295,Davao City,Converted,75,Consent Granted,Rep A,2026-03-08,Not Started,Contact referral
+REF00296,CRM00078,Dina Rivera,Luis Villanueva,+639284476876,Davao City,No Consent,65,No Consent,Rep A,2026-05-02,Not Started,Validate consent and contact details
+REF00297,,Luis Castillo,Noel Castillo,+639562451647,Pasig,New Referral,55,Consent Granted,Ops Review,2026-05-29,Not Started,Contact referral
+REF00298,CRM01235,Ana Rivera,Enzo Rivera,+639491227608,Santa Rosa,Converted,65,No Consent,Rep E,2026-02-13,Not Started,Validate consent and contact details
+REF00299,CRM00362,Jose Navarro,Toni Santos,+639420441969,Cebu City,No Consent,75,Consent Granted,Rep C,2026-04-22,Not Started,Contact referral
+REF00300,CRM01249,Noel Dela Cruz,Gela Cruz,+639216718280,Pasig,No Consent,65,No Consent,Rep C,2026-03-14,Not Started,Validate consent and contact details
+REF00301,CRM01402,Luis (Cj) Ramos,Rafa Rivera,,Mandaue,New Referral,25,Consent Granted,Rep E,2026-04-12,Needs Manual Review,Validate consent and contact details
+REF00302,CRM00407,Dina Mendoza,Lia Santos,+639179953602,Imus,New Referral,65,No Consent,Rep A,2026-04-02,Not Started,Validate consent and contact details
+REF00303,CRM00652,Gela Cruz R.,Dina Navarro,+639146394333,Pasig,Invalid Contact,65,No Consent,Rep F,2026-05-06,Not Started,Validate consent and contact details
+REF00304,CRM01341,Nina Flores,Carlo Aquino,+639707121914,Davao City,New Referral,45,No Consent,Rep E,2026-04-05,Not Started,Validate consent and contact details
+REF00305,CRM00968,Ramon Garcia,Mara Reyes,+639225027945,Santa Rosa,Contacted,65,No Consent,Rep C,2026-03-31,Not Started,Validate consent and contact details
+REF00306,CRM00987,Ana Dela Cruz,Marco Castillo,+639782234856,Imus,No Consent,45,No Consent,Rep F,2026-04-28,Not Started,Validate consent and contact details
+REF00307,CRM00943,Carlo (Jun) Reyes,Paolo Flores,+639200923117,Quezon City,Invalid Contact,95,Consent Granted,Rep F,2026-04-05,Not Started,Contact referral
+REF00308,CRM01092,Paolo Reyes,Nina Santos,,San Fernando,Converted,25,Consent Granted,Rep C,2026-04-30,Needs Manual Review,Validate consent and contact details
+REF00309,CRM00456,Mara Torres,Mara Rivera,,Santa Rosa,New Referral,0,No Consent,Rep C,2026-03-17,Needs Manual Review,Validate consent and contact details
+REF00310,,Toni Garcia,Marco Aquino,+639542986480,Baguio,Converted,45,No Consent,Ops Review,2026-04-25,Not Started,Validate consent and contact details

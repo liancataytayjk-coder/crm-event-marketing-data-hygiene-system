@@ -1,0 +1,24 @@
+email_issue_type,phone_issue_type,records
+Invalid Domain,Landline Or Non-Mobile,11
+Invalid Domain,Missing Phone,18
+Invalid Domain,Text In Phone Field,5
+Invalid Domain,Too Short,12
+Invalid Domain,Valid,201
+Missing @,Landline Or Non-Mobile,6
+Missing @,Missing Phone,4
+Missing @,Too Short,1
+Missing @,Valid,38
+Missing Email,Landline Or Non-Mobile,6
+Missing Email,Missing Phone,32
+Missing Email,Too Short,4
+Missing Email,Valid,92
+Placeholder Email,Landline Or Non-Mobile,3
+Placeholder Email,Missing Phone,3
+Placeholder Email,Text In Phone Field,4
+Placeholder Email,Too Short,2
+Placeholder Email,Valid,27
+Valid,Landline Or Non-Mobile,52
+Valid,Missing Phone,46
+Valid,Text In Phone Field,39
+Valid,Too Short,35
+Valid,Valid,859

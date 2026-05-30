@@ -1,0 +1,575 @@
+registration_id,event_name,event_date,agent_name,email,mobile_number,city,registration_status,attended_flag,check_in_time,session_interest,follow_up_priority,source_campaign
+REG00001,Referral Builder Workshop,2026-03-18,Kaye Aquino,kaye.aquino.1117@broker.test,639700897217,Iloilo City,No Show,No,,Partnerships,,Email Invite
+REG00002,Referral Builder Workshop,2026-03-18,Mara Rivera,mara.rivera.1369@example.com,09491965329,Cagayan de Oro,Waitlisted,No,,Partnerships,High,SMS Blast
+REG00003,Digital Lead Gen Masterclass,2026-05-16,Bea Santos,bea.santos.423property.invalid,09703-810-953,Davao City,Waitlisted,No,,CRM Cleanup,Low,Walk-in
+REG00004,Referral Builder Workshop,2026-03-18,ramon reyes,ramon.reyes.414@example.com,09371-289-064,TAGUIG,No Show,No,,Training,Low,SMS Blast
+REG00005,Broker Partner Mixer,2026-04-22,nina (cj) mendoza,,09194328192,Cagayan de Oro,Registered,No,,Lead Gen,,Walk-in
+REG00006,Digital Lead Gen Masterclass,2026-05-16,RAFA MENDOZA,rafa.mendoza.862@example.com,639688315812,Makati,Registered,No,,Partnerships,Low,SMS Blast
+REG00007,Digital Lead Gen Masterclass,2026-05-16,JOSE FLORES A.,jose.floresa..1064@property.invalid,+63 977 537 8834,San Fernando,Waitlisted,No,,Partnerships,Low,SMS Blast
+REG00008,Broker Partner Mixer,2026-04-22,Kaye (Jun) Bautista,  kaye(jun).bautista.742@property.invalid ,(02) 8400-1440,Davao City,Waitlisted,No,,Lead Gen,,Facebook
+REG00009,Agent Growth Summit 2026,2026-02-12,Gela Mendoza,gela.mendoza.1273@property.invalid,09476069810,QUEZON CITY,Attended,Yes,9:45,Training,Low,Email Invite
+REG00010,Digital Lead Gen Masterclass,2026-05-16,  Ana Santos  ,ana.santos.260@mail.test,09938422380,MANDAUE,Confirmed,Yes,9:30,Lead Gen,High,Partner Referral
+REG00011,Agent Growth Summit 2026,2026-02-12,KAYE SANTOS,  kaye.santos.889@property.invalid ,09984-036-769,Baguio,Cancelled,No,,Partnerships,,Walk-in
+REG00012,Agent Growth Summit 2026,2026-02-12,  Iris Flores  ,  iris.flores.668@example.com ,09807285478,Bacolod,Waitlisted,No,,Training,Medium,SMS Blast
+REG00013,Agent Growth Summit 2026,2026-02-12,luis dela cruz,luis.delacruz.713@property.invalid,09634-370-313,TAGUIG,Waitlisted,No,,Lead Gen,High,Walk-in
+REG00014,Agent Growth Summit 2026,2026-02-12,MARCO GARCIA,marco.garcia.1143@broker.test,09609610743,Angeles,Confirmed,Yes,10:00,Referrals,Medium,Partner Referral
+REG00015,Broker Partner Mixer,2026-04-22,Noel Dela Cruz,noel.delacruz.71@events.example,639961267711,cebu city,Confirmed,Yes,11:15,CRM Cleanup,Low,Email Invite
+REG00016,Agent Growth Summit 2026,2026-02-12,MARCO AQUINO,  marco.aquino.749@broker.test ,+63 955 121 5649,  Cebu City  ,Registered,No,,Partnerships,Low,Walk-in
+REG00017,Agent Growth Summit 2026,2026-02-12,  Dina Cruz  ,,,Cagayan de Oro,Registered,No,,Referrals,Low,Partner Referral
+REG00018,Broker Partner Mixer,2026-04-22,Nina Cruz,,09208-116-958,Mandaue,Registered,No,,Referrals,High,Email Invite
+REG00019,Referral Builder Workshop,2026-03-18,Paolo Santos,paolo.santos.434@property.invalid,639951384114,Makati,Attended,Yes,8:30,Partnerships,Low,Walk-in
+REG00020,Broker Partner Mixer,2026-04-22,Ana Garcia,  ana.garcia.52@events.example ,09474051072,Davao City,Registered,No,,Lead Gen,Medium,Email Invite
+REG00021,Referral Builder Workshop,2026-03-18,noel (bong) dela cruz,  noel(bong).delacruz.1200@example.com ,+63 914 049 6670,  Cagayan de Oro  ,Confirmed,Yes,8:30,Training,,Partner Referral
+REG00022,Digital Lead Gen Masterclass,2026-05-16,Paolo Santos,paolo.santos.1129@broker.test,639710103359,Baguio,No Show,No,,Training,Low,SMS Blast
+REG00023,Referral Builder Workshop,2026-03-18,Bea Reyes A.,bea.reyesa..1191@example.com,09127083181,Imus,Attended,No,,CRM Cleanup,Medium,Walk-in
+REG00024,Referral Builder Workshop,2026-03-18,MARCO AQUINO,marco.aquino.1250@mail.test,,Pasig,No Show,No,,Partnerships,Low,Facebook
+REG00025,Referral Builder Workshop,2026-03-18,  Luis (Mhay) Castillo  ,luis.castillo.1420@events.example,09897-335-792,Cebu City,Attended,Yes,11:15,Partnerships,,SMS Blast
+REG00026,Broker Partner Mixer,2026-04-22,KAYE SANTOS R.,kaye.santosr..433@property.invalid,9553868,  Santa Rosa  ,No Show,No,,Training,Low,Email Invite
+REG00027,Referral Builder Workshop,2026-03-18,  Kahye Castillo M.  ,kaye.castillom..526@mail.test,639680944833,PASIG,Registered,No,,Referrals,,Partner Referral
+REG00028,Referral Builder Workshop,2026-03-18,Nina Reyes,nina.reyes.593@mail.test,639817749643,cagayan de oro,No Show,No,,Lead Gen,,Walk-in
+REG00029,Referral Builder Workshop,2026-03-18,Ana Rivera,ana.rivera.1235@mail.test,09249839455,davao city,Registered,No,,Partnerships,Medium,Facebook
+REG00030,Agent Growth Summit 2026,2026-02-12,  Nina Mendoza  ,,+63 920 211 2636,TAGUIG,Cancelled,No,,CRM Cleanup,Medium,SMS Blast
+REG00031,Digital Lead Gen Masterclass,2026-05-16,Rafa Mendoza,rafa.mendoza.1086@mail.test,09785-898-386,ILOILO CITY,Waitlisted,No,,Training,Medium,Facebook
+REG00032,Broker Partner Mixer,2026-04-22,Mika Santos,  mika.santos.611@events.example ,639635925731,  Angeles  ,No Show,No,,Training,Medium,Partner Referral
+REG00033,Referral Builder Workshop,2026-03-18,Noel Torres,,639993725875,Cebu City,Waitlisted,No,,Training,,Partner Referral
+REG00034,Referral Builder Workshop,2026-03-18,Mara Ramos,mara.ramos.1042@property.invalid,09415992062,QUEZON CITY,No Show,No,,Training,Low,Walk-in
+REG00035,Agent Growth Summit 2026,2026-02-12,  Lia Bautista  ,lia.bautista.221@example.com,,  Imus  ,Confirmed,No,,Partnerships,,SMS Blast
+REG00036,Digital Lead Gen Masterclass,2026-05-16,jose flores,jose.flores.340@property.invalid,09984803450,PASIG,Waitlisted,No,,CRM Cleanup,,Walk-in
+REG00037,Digital Lead Gen Masterclass,2026-05-16,ANA (BONG) NAVARRO,ana(bong).navarro.424@broker.test,09208925204,  Mandaue  ,Attended,Yes,10:00,Partnerships,,SMS Blast
+REG00038,Digital Lead Gen Masterclass,2026-05-16,nina flores,nina.flores.429@broker.test,call office,baguio,Attended,No,,Partnerships,Low,SMS Blast
+REG00039,Broker Partner Mixer,2026-04-22,MIKA FLORES,MIKA.FLORES.1106@PROPERTY.INVALID,+63 991 686 6256,mandaue,Registered,No,,CRM Cleanup,,SMS Blast
+REG00040,Agent Growth Summit 2026,2026-02-12,enzo flores,enzo.flores.77@property.invalid,+63 994 946 7307,  Mandaue  ,No Show,No,,Training,High,SMS Blast
+REG00041,Agent Growth Summit 2026,2026-02-12,noel santos,,,Cebu City,Cancelled,No,,Lead Gen,Low,Email Invite
+REG00042,Agent Growth Summit 2026,2026-02-12,Noel Flores,noel.flores.440@mail.test,(02) 8449-9850,Iloilo City,Waitlisted,No,,Lead Gen,High,SMS Blast
+REG00043,Broker Partner Mixer,2026-04-22,Gelah Mendoza,gela.mendoza.110@property.invalid,09807177097,Angeles,Confirmed,No,,Referrals,,Email Invite
+REG00044,Referral Builder Workshop,2026-03-18,Gela Cruz,gela.cruz.865@broker.test,call office,Baguio,Waitlisted,No,,CRM Cleanup,,Walk-in
+REG00045,Agent Growth Summit 2026,2026-02-12,Bea Aquino,bea.aquino.1081@mail.test,09771-372-031,Iloilo City,Cancelled,No,,Training,,SMS Blast
+REG00046,Broker Partner Mixer,2026-04-22,Paolo Ramos,paolo.ramos.355@broker.test,+63 973 554 0615,BAGUIO,Cancelled,No,,Lead Gen,High,Walk-in
+REG00047,Referral Builder Workshop,2026-03-18,  Jose Dela Cruz  ,jose.delacruz.366@property.invalid,639747677836,Bacolod,Cancelled,No,,Referrals,High,Email Invite
+REG00048,Agent Growth Summit 2026,2026-02-12,gela cruz,GELA.CRUZ.310@MAIL.TEST,639929599290,  Imus  ,Registered,No,,CRM Cleanup,Low,Facebook
+REG00049,Digital Lead Gen Masterclass,2026-05-16,bea navarro,bea.navarro.737@property.invalid,09787702277,Taguig,Waitlisted,No,,Referrals,High,SMS Blast
+REG00050,Digital Lead Gen Masterclass,2026-05-16,Ana Reyes A.,ana.reyesa..999@events.example,639826272729,IMUS,Registered,No,,Lead Gen,High,Partner Referral
+REG00051,Broker Partner Mixer,2026-04-22,IRIS FLORES,iris.flores.622@events.example,09283780332,San Fernando,Attended,Yes,11:30,Partnerships,High,Partner Referral
+REG00052,Referral Builder Workshop,2026-03-18,Gela Flores,gela.flores.544@example.com,09741-234-204,SAN FERNANDO,Registered,No,,Referrals,High,Partner Referral
+REG00053,Referral Builder Workshop,2026-03-18,Jose Garcia,jose.garcia.1141@property.invalid,09686285611,Davao City,Waitlisted,No,,Referrals,Medium,Walk-in
+REG00054,Digital Lead Gen Masterclass,2026-05-16,ana santos,ana.santos.753@mail.test,+63 912 563 4223,Pasig,No Show,No,,Lead Gen,High,Email Invite
+REG00055,Agent Growth Summit 2026,2026-02-12,Gela Flores,gela.flores.555@events.example,call office,makati,No Show,No,,CRM Cleanup,Medium,Partner Referral
+REG00056,Referral Builder Workshop,2026-03-18,Rafa Cruz,rafa.cruz.680@example.com,09815761180,Mandaue,Registered,No,,Training,Medium,SMS Blast
+REG00057,Broker Partner Mixer,2026-04-22,CARLO MENDOZA,carlo.mendoza.50@example.com,09545501770,  Angeles  ,Registered,No,,Lead Gen,,Email Invite
+REG00058,Referral Builder Workshop,2026-03-18,Mara Aquino,  mara.aquino.491@events.example ,639307850821,BAGUIO,Attended,Yes,10:45,Partnerships,High,SMS Blast
+REG00059,Broker Partner Mixer,2026-04-22,toni villanueva,toni.villanueva.317@mail.test,09170452207,San Fernando,Registered,No,,CRM Cleanup,Medium,Facebook
+REG00060,Agent Growth Summit 2026,2026-02-12,rafa cruz,  rafa.cruz.905@property.invalid ,+63 994 206 5405,MANDAUE,Cancelled,No,,Partnerships,High,Email Invite
+REG00061,Agent Growth Summit 2026,2026-02-12,Iris Bautista,iris.bautista.637@events.example,639463715437,,Registered,No,,CRM Cleanup,Low,Email Invite
+REG00062,Agent Growth Summit 2026,2026-02-12,Gela (Jun) Cruz,gela(jun).cruz.561@example.com,09383-564-631,San Fernando,Cancelled,No,,Referrals,High,Email Invite
+REG00063,Broker Partner Mixer,2026-04-22,Enzo Bautista,enzo.bautista.487@events.example,(02) 8908-4612,BACOLOD,Attended,No,,Partnerships,High,SMS Blast
+REG00064,Digital Lead Gen Masterclass,2026-05-16,paolo bautista,paolo.bautista.68@broker.test,call office,Makati,Waitlisted,No,,Training,Medium,Facebook
+REG00065,Digital Lead Gen Masterclass,2026-05-16,Noel Cruz,  noel.cruz.812@example.com ,639858786882,Makati,Waitlisted,No,,Training,,Partner Referral
+REG00066,Agent Growth Summit 2026,2026-02-12,Paolo Rivera,paolo.rivera.494@broker.test,+63 928 080 0624,Taguig,Cancelled,No,,CRM Cleanup,Low,Partner Referral
+REG00067,Referral Builder Workshop,2026-03-18,Paolo Castillo,paolocastillo.311@mail.test,09290368231,  Imus  ,Cancelled,No,,Partnerships,Low,Email Invite
+REG00068,Broker Partner Mixer,2026-04-22,ana santos,ANA.SANTOS.1097@PROPERTY.INVALID,call office,davao city,Confirmed,Yes,11:30,Lead Gen,,Walk-in
+REG00069,Broker Partner Mixer,2026-04-22,nina reyes,NINA.REYES.1248@EVENTS.EXAMPLE,09178-277-268,Baguio,No Show,No,,Training,,Email Invite
+REG00070,Digital Lead Gen Masterclass,2026-05-16,Mika Flores,mika.flores.185@mail.test,9556424,Cagayan de Oro,Cancelled,No,,CRM Cleanup,High,Walk-in
+REG00071,Referral Builder Workshop,2026-03-18,NINA FLORES,nina.flores.307@example.com,09970-954-507,Iloilo City,Waitlisted,No,,Partnerships,High,Email Invite
+REG00072,Broker Partner Mixer,2026-04-22,iris rivera,iris.rivera.853@example.com,+63 996 077 3323,  Taguig  ,Attended,Yes,8:45,Lead Gen,Low,Walk-in
+REG00073,Agent Growth Summit 2026,2026-02-12,Bea Cruz,bea.cruz.793@events.example,639444180713,Bacolod,Registered,No,,Training,,Facebook
+REG00074,Broker Partner Mixer,2026-04-22,bea ramos,bea.ramos.290@broker.test,09111-893-460,Taguig,Waitlisted,No,,Lead Gen,Medium,Partner Referral
+REG00075,Digital Lead Gen Masterclass,2026-05-16,  Gela Torres  ,gela.torres.707@example.com,09612894977,Davao City,No Show,No,,Training,,Facebook
+REG00076,Agent Growth Summit 2026,2026-02-12,Iris Flores,iris.flores.479@events.example,+63 946 283 9560,Cebu City,Cancelled,No,,CRM Cleanup,Low,Email Invite
+REG00077,Broker Partner Mixer,2026-04-22,LIA CRUZ,lia.cruz.655@property.invalid,09578191365,Imus,Cancelled,No,,Referrals,Low,SMS Blast
+REG00078,Digital Lead Gen Masterclass,2026-05-16,iris bautista,iris.bautista.523@property.invalid,639768561833,  Taguig  ,Waitlisted,No,,Lead Gen,High,Facebook
+REG00079,Agent Growth Summit 2026,2026-02-12,MARA CRUZ,mara.cruz.462@broker.test,+63 930 353 6422,taguig,Registered,No,,CRM Cleanup,High,SMS Blast
+REG00080,Digital Lead Gen Masterclass,2026-05-16,Bea Reyes,bea.reyes.931@mail.test,09118326141,San Fernando,No Show,No,,Training,,SMS Blast
+REG00081,Digital Lead Gen Masterclass,2026-05-16,GELA SANTOS,gela.santos.1035@property.invalid,+63 973 290 2565,Mandaue,Attended,Yes,11:00,CRM Cleanup,Medium,Facebook
+REG00082,Agent Growth Summit 2026,2026-02-12,Luis (Mhay) Dela Cruz,luis(mhay).delacruz.30@mail.test,639931761170,cebu city,Waitlisted,No,,Training,High,Facebook
+REG00083,Referral Builder Workshop,2026-03-18,Carlo Cruz,carlo.cruz.241@property.invalid,09707627921,cebu city,Registered,No,,Partnerships,,Walk-in
+REG00084,Agent Growth Summit 2026,2026-02-12,  Lia Rivera  ,lia.rivera.799@example.com,+63 953 839 7459,Davao City,Waitlisted,No,,Lead Gen,High,Partner Referral
+REG00085,Agent Growth Summit 2026,2026-02-12,GELA VILLANUEVA,gelavillanueva.818@example.com,09833-211-668,bacolod,Cancelled,No,,Referrals,,Facebook
+REG00086,Digital Lead Gen Masterclass,2026-05-16,Luis (Mhay) Castillo,,09648771916,  Santa Rosa  ,Confirmed,Yes,9:45,Partnerships,,Email Invite
+REG00087,Agent Growth Summit 2026,2026-02-12,jose cruz,,(02) 8510-2766,cebu city,Cancelled,No,,CRM Cleanup,High,Partner Referral
+REG00088,Agent Growth Summit 2026,2026-02-12,  Kaye Santos M.  ,kaye.santosm..925@property.invalid,09276155825,Imus,Cancelled,No,,Lead Gen,High,Partner Referral
+REG00089,Digital Lead Gen Masterclass,2026-05-16,Ramon Santos,RAMON.SANTOS.755@EXAMPLE.COM,09410880215,  Quezon City  ,Registered,No,,Lead Gen,,Facebook
+REG00090,Agent Growth Summit 2026,2026-02-12,  Jose Reyes  ,jose.reyes.927@mail.test,+63 979 285 2117,,No Show,No,,Training,High,Email Invite
+REG00091,Digital Lead Gen Masterclass,2026-05-16,Rafa Cruz,rafacruz.1102@broker.test,639855896682,Baguio,Waitlisted,No,,Training,Low,SMS Blast
+REG00092,Broker Partner Mixer,2026-04-22,ANA TORRES,ana.torres.248@example.com,639104962128,santa rosa,Cancelled,No,,CRM Cleanup,,Partner Referral
+REG00093,Agent Growth Summit 2026,2026-02-12,Marco (Mhay) Aquino R.,MARCO(MHAY).AQUINOR..278@MAIL.TEST,639232887808,Angeles,Attended,Yes,11:45,Lead Gen,,Partner Referral
+REG00094,Digital Lead Gen Masterclass,2026-05-16,rahfa ramos,rafa.ramos.660@mail.test,639282913853,,Confirmed,Yes,9:15,Training,Medium,Facebook
+REG00095,Agent Growth Summit 2026,2026-02-12,Lia (Mhay) Reyes,lia(mhay).reyes.1067@mail.test,09761-755-817,cebu city,Cancelled,No,,Referrals,High,Walk-in
+REG00096,Referral Builder Workshop,2026-03-18,Mika Ramos,mika.ramos.480@events.example,639123012660,Iloilo City,Registered,No,,CRM Cleanup,Medium,Partner Referral
+REG00097,Referral Builder Workshop,2026-03-18,Rafa Torres,rafa.torres.427@events.example,+63 972 329 7167,,No Show,No,,CRM Cleanup,,Walk-in
+REG00098,Referral Builder Workshop,2026-03-18,RAFA RIVERA,RAFA.RIVERA.124@PROPERTY.INVALID,639386358634,Imus,Confirmed,Yes,11:30,Lead Gen,High,SMS Blast
+REG00099,Agent Growth Summit 2026,2026-02-12,noel garcia,noel.garcia.1170@broker.test,639700914230,BAGUIO,Cancelled,No,,Training,Low,Facebook
+REG00100,Digital Lead Gen Masterclass,2026-05-16,luis dela cruz,luis.delacruz.395@example.com,639616778535,CEBU CITY,No Show,No,,Partnerships,High,Email Invite
+REG00101,Referral Builder Workshop,2026-03-18,paolo cruz,paolo.cruz.986@mail.test,+63 914 942 3726,  Imus  ,No Show,No,,Referrals,Low,Partner Referral
+REG00102,Referral Builder Workshop,2026-03-18,Noel Garcia,noel.garcia.716@broker.test,09741-921-376,iloilo city,Registered,No,,Training,Medium,Partner Referral
+REG00103,Agent Growth Summit 2026,2026-02-12,mara (mhay) rivera,mara(mhay).rivera.1135@mail.test,09391452845,quezon city,No Show,No,,Lead Gen,High,SMS Blast
+REG00104,Broker Partner Mixer,2026-04-22,KAYE GARCIA,kaye.garcia.1085@events.example,9782470,Santa Rosa,Waitlisted,No,,Lead Gen,High,Partner Referral
+REG00105,Referral Builder Workshop,2026-03-18,Iris Castillo,iris.castillo.498@events.example,09964-564-748,Imus,No Show,No,,Lead Gen,,SMS Blast
+REG00106,Digital Lead Gen Masterclass,2026-05-16,  Bea Aquino  ,BEA.AQUINO.45@EVENTS.EXAMPLE,(02) 8402-2657,Baguio,Registered,No,,Referrals,Low,Facebook
+REG00107,Broker Partner Mixer,2026-04-22,Nina Bautista,nina.bautista.60@property.invalid,09358-052-590,bacolod,Attended,Yes,8:45,Partnerships,,Email Invite
+REG00108,Digital Lead Gen Masterclass,2026-05-16,  Mika Dela Cruz  ,mika.delacruz.1162@events.example,(02) 8270-3193,  Cebu City  ,No Show,No,,Partnerships,Medium,Walk-in
+REG00109,Digital Lead Gen Masterclass,2026-05-16,Jose (Bong) Bautista,jose(bong).bautista.24@property.invalid,+63 993 893 8654,SANTA ROSA,Cancelled,No,,Training,,SMS Blast
+REG00110,Digital Lead Gen Masterclass,2026-05-16,ramon reyes,RAMON.REYES.875@EVENTS.EXAMPLE,639619961025,Iloilo City,Registered,No,,Referrals,Low,SMS Blast
+REG00111,Digital Lead Gen Masterclass,2026-05-16,toni reyes,toni.reyes.482@example.com,+63 923 850 2512,  Angeles  ,Attended,Yes,9:00,Training,Medium,SMS Blast
+REG00112,Broker Partner Mixer,2026-04-22,Liah Mendoza,LIA.MENDOZA.151@MAIL.TEST,09786138905,Cagayan de Oro,Cancelled,No,,CRM Cleanup,High,Walk-in
+REG00113,Agent Growth Summit 2026,2026-02-12,Ramon Santos,ramon.santos.746@events.example,09981200726,  Bacolod  ,Waitlisted,No,,Training,Low,Email Invite
+REG00114,Digital Lead Gen Masterclass,2026-05-16,Jose (Bong) Flores,jose(bong).flores.232@property.invalid,09110-606-192,BAGUIO,Attended,No,,Partnerships,Medium,Walk-in
+REG00115,Digital Lead Gen Masterclass,2026-05-16,Enzo Garcia,enzo.garcia.125@mail.test,09158856705,MANDAUE,Registered,No,,Training,Medium,Facebook
+REG00116,Agent Growth Summit 2026,2026-02-12,Jose Garcia,jose.garcia.428@broker.test,+63 976 993 0198,Quezon City,Registered,No,,Lead Gen,High,Partner Referral
+REG00117,Digital Lead Gen Masterclass,2026-05-16,Paolo Reyes,paolo.reyes.819@property.invalid,+63 939 248 5399,Taguig,Cancelled,No,,Training,Low,Walk-in
+REG00118,Broker Partner Mixer,2026-04-22,ana mendoza,ana.mendoza.169@events.example,(02) 8259-8546,imus,Confirmed,No,,Training,Medium,Email Invite
+REG00119,Agent Growth Summit 2026,2026-02-12,  Dina Mendoza  ,DINA.MENDOZA.116@EVENTS.EXAMPLE,639609692866,Cagayan de Oro,Cancelled,No,,Partnerships,High,SMS Blast
+REG00120,Broker Partner Mixer,2026-04-22,Dina Castillo,DINA.CASTILLO.1089@EXAMPLE.COM,09904-905-469,SANTA ROSA,No Show,No,,Partnerships,High,Walk-in
+REG00121,Digital Lead Gen Masterclass,2026-05-16,ana dela cruz,  ana.delacruz.987@events.example ,639868746767,mandaue,Registered,No,,Partnerships,Low,Walk-in
+REG00122,Referral Builder Workshop,2026-03-18,CARLO AQUINO,  carlo.aquino.913@example.com ,+63 943 582 2656,Baguio,Waitlisted,No,,CRM Cleanup,High,Facebook
+REG00123,Broker Partner Mixer,2026-04-22,  Paholo Rivera  ,paolo.rivera.326@broker.test,+63 956 383 4545,davao city,Waitlisted,No,,Training,High,Facebook
+REG00124,Referral Builder Workshop,2026-03-18,Luis Bautista,LUIS.BAUTISTA.416@EXAMPLE.COM,639239308066,Mandaue,Registered,No,,CRM Cleanup,,Email Invite
+REG00125,Referral Builder Workshop,2026-03-18,enzo navarro,  enzo.navarro.142@events.example ,+63 934 144 3232,Pasig,Waitlisted,No,,Training,High,SMS Blast
+REG00126,Digital Lead Gen Masterclass,2026-05-16,Carlo Bautista,carlo.bautista.1234@broker.test,09391-151-964,,Waitlisted,No,,CRM Cleanup,Low,Email Invite
+REG00127,Referral Builder Workshop,2026-03-18,  Nina Flores R.  ,,09326199204,QUEZON CITY,Registered,No,,Lead Gen,Low,Email Invite
+REG00128,Agent Growth Summit 2026,2026-02-12,Carlo Castillo,CARLO.CASTILLO.763@PROPERTY.INVALID,09694-579-523,Iloilo City,Attended,Yes,10:45,CRM Cleanup,Low,Partner Referral
+REG00129,Referral Builder Workshop,2026-03-18,Lia Dela Cruz,lia.delacruz.1207@mail.test,09617473947,Angeles,Attended,Yes,8:30,Referrals,,Facebook
+REG00130,Agent Growth Summit 2026,2026-02-12,Ana Aquino,ana.aquino.463@mail.test,639474419963,Iloilo City,Waitlisted,No,,Referrals,Medium,Walk-in
+REG00131,Broker Partner Mixer,2026-04-22,Nina Ramos,nina.ramos.1244@property.invalid,,MANDAUE,Registered,No,,Partnerships,Medium,Facebook
+REG00132,Broker Partner Mixer,2026-04-22,jose aquino,jose.aquino.79@mail.test,+63 939 666 3779,Baguio,Confirmed,Yes,10:15,Training,Low,Email Invite
+REG00133,Broker Partner Mixer,2026-04-22,LIA REYES,lia.reyes.1005@mail.test,09517057795,Bacolod,Cancelled,No,,Lead Gen,High,SMS Blast
+REG00134,Broker Partner Mixer,2026-04-22,RAMON CASTILLO,,,Davao City,Confirmed,Yes,8:00,Partnerships,,Facebook
+REG00135,Agent Growth Summit 2026,2026-02-12,Bea Flores,bea.flores.572@mail.test,09668409032,Iloilo City,No Show,No,,CRM Cleanup,High,SMS Blast
+REG00136,Agent Growth Summit 2026,2026-02-12,paolo navarro,PAOLO.NAVARRO.16@BROKER.TEST,639614101266,  Bacolod  ,Attended,Yes,8:00,CRM Cleanup,High,Facebook
+REG00137,Agent Growth Summit 2026,2026-02-12,Marco Rivera,marco.rivera.495@mail.test,09117609635,Angeles,Confirmed,Yes,8:45,CRM Cleanup,High,Facebook
+REG00138,Broker Partner Mixer,2026-04-22,jose ramos,test@test.com,639451120621,  Mandaue  ,Registered,No,,CRM Cleanup,,Walk-in
+REG00139,Referral Builder Workshop,2026-03-18,Mika Navarro,mika.navarro.1000@mail.test,639929784510,Imus,Confirmed,No,,Referrals,,Partner Referral
+REG00140,Referral Builder Workshop,2026-03-18,Rafa Mendoza,rafa.mendoza.275example.com,09736025275,Imus,Waitlisted,No,,Training,Low,Partner Referral
+REG00141,Referral Builder Workshop,2026-03-18,MARCO DELA CRUZ,marco.delacruz.1192@events.example,+63 966 314 9772,  Mandaue  ,Attended,Yes,9:00,Training,Medium,Facebook
+REG00142,Referral Builder Workshop,2026-03-18,Noel Navarro,noel.navarro.272@property.invalid,639874324672,cebu city,Confirmed,Yes,11:00,CRM Cleanup,,SMS Blast
+REG00143,Digital Lead Gen Masterclass,2026-05-16,marco cruz,marco.cruz.422@events.example,639466195012,BACOLOD,Registered,No,,Partnerships,High,SMS Blast
+REG00144,Broker Partner Mixer,2026-04-22,Gela (Jun) Dela Cruz,gela(jun).delacruz.238@property.invalid,,CEBU CITY,Registered,No,,Referrals,,SMS Blast
+REG00145,Broker Partner Mixer,2026-04-22,Lia Reyes,lia.reyes.586@events.example,639942278686,BAGUIO,Attended,Yes,10:00,Training,Medium,Partner Referral
+REG00146,Digital Lead Gen Masterclass,2026-05-16,DINA GARCIA,dina.garcia.1313@example.com,call office,Cagayan de Oro,Attended,Yes,9:45,CRM Cleanup,Medium,Partner Referral
+REG00147,Broker Partner Mixer,2026-04-22,Lia Bautista,lia.bautista.695@example.com,09616-575-105,Mandaue,No Show,No,,Referrals,High,Facebook
+REG00148,Broker Partner Mixer,2026-04-22,Bea Flores,bea.flores.1002@events.example,(02) 8478-7200,davao city,No Show,No,,Training,Low,Facebook
+REG00149,Digital Lead Gen Masterclass,2026-05-16,toni bautista,toni.bautista.323@broker.test,639395622063,Mandaue,Attended,No,,CRM Cleanup,High,Walk-in
+REG00150,Broker Partner Mixer,2026-04-22,  Marco Reyes  ,marco.reyes.783@broker.test,+63 931 452 2023,davao city,Registered,No,,CRM Cleanup,,SMS Blast
+REG00151,Agent Growth Summit 2026,2026-02-12,iris rivera,iris.rivera.1359@broker.test,+63 920 912 9300,Pasig,Attended,Yes,11:45,Referrals,Medium,Email Invite
+REG00152,Referral Builder Workshop,2026-03-18,iris bautista,iris.bautista.1204@property.invalid,09842-044-434,San Fernando,Confirmed,Yes,9:15,Referrals,Medium,Walk-in
+REG00153,Referral Builder Workshop,2026-03-18,luis dela cruz,luis.delacruz.971@mail.test,09963-729-781,  Baguio  ,Registered,No,,Training,,Email Invite
+REG00154,Referral Builder Workshop,2026-03-18,gelah torres,gela.torres.1177@property.invalid,09457-226-807,  Taguig  ,Cancelled,No,,Lead Gen,Medium,Partner Referral
+REG00155,Agent Growth Summit 2026,2026-02-12,Ramon Flores,RAMON.FLORES.527@BROKER.TEST,639936141567,quezon city,Cancelled,No,,Lead Gen,High,Facebook
+REG00156,Referral Builder Workshop,2026-03-18,Beah Castillo,bea.castillo.1240@mail.test,09414276986,,Attended,No,,Partnerships,,Walk-in
+REG00157,Broker Partner Mixer,2026-04-22,Carlo Torres,  carlo.torres.1171@events.example ,09687676821,San Fernando,Waitlisted,No,,Lead Gen,,SMS Blast
+REG00158,Digital Lead Gen Masterclass,2026-05-16,BEA VILLANUEVA,bea.villanueva.176@broker.test,09183766036,Baguio,Registered,No,,Referrals,,Facebook
+REG00159,Digital Lead Gen Masterclass,2026-05-16,KAYE AQUINO,KAYE.AQUINO.359@MAIL.TEST,+63 932 121 5499,Imus,No Show,No,,Training,,Partner Referral
+REG00160,Referral Builder Workshop,2026-03-18,dina bautista,dina.bautista.44@property.invalid,09981-225-394,MANDAUE,Waitlisted,No,,Training,High,Facebook
+REG00161,Referral Builder Workshop,2026-03-18,Bea Ramos,bea.ramos.417@broker.test,09621-371-147,CAGAYAN DE ORO,Waitlisted,No,,Referrals,High,Walk-in
+REG00162,Referral Builder Workshop,2026-03-18,Kaye Ramos,kayeramos.345@example.com,09145-735-585,Angeles,Confirmed,Yes,8:45,Lead Gen,High,Walk-in
+REG00163,Referral Builder Workshop,2026-03-18,Noel Aquino,NOEL.AQUINO.1027@PROPERTY.INVALID,639931228887,Santa Rosa,Cancelled,No,,Partnerships,,Email Invite
+REG00164,Digital Lead Gen Masterclass,2026-05-16,Luis (CJ) Ramos,luis.ramos.1402@broker.test,+63 924 428 0147,Pasig,Cancelled,No,,Lead Gen,,SMS Blast
+REG00165,Agent Growth Summit 2026,2026-02-12,jose villanueva,jose.villanueva.102@mail.test,(02) 8469-1062,Taguig,Registered,No,,Training,,SMS Blast
+REG00166,Digital Lead Gen Masterclass,2026-05-16,Marco (Bong) Bautista,marco(bong).bautista.108@events.example,09716056718,Quezon City,Waitlisted,No,,Training,Medium,Walk-in
+REG00167,Agent Growth Summit 2026,2026-02-12,Nina Castillo,,,Mandaue,Waitlisted,No,,Training,,Email Invite
+REG00168,Agent Growth Summit 2026,2026-02-12,  Gela Cruz  ,gela.cruz.1053@property.invalid,639855552853,ILOILO CITY,Waitlisted,No,,Partnerships,High,SMS Blast
+REG00169,Digital Lead Gen Masterclass,2026-05-16,Mika (CJ) Ramos,mika(cj).ramos.965@events.example,(02) 8126-4208,Mandaue,Attended,Yes,9:30,Referrals,Low,Partner Referral
+REG00170,Broker Partner Mixer,2026-04-22,Iris Bautista,IRIS.BAUTISTA.381@BROKER.TEST,639473548801,cagayan de oro,Attended,No,,Partnerships,High,Partner Referral
+REG00171,Referral Builder Workshop,2026-03-18,Rafa Flores,rafa.flores.245@broker.test,639905258995,Baguio,Confirmed,Yes,8:45,Training,,Email Invite
+REG00172,Referral Builder Workshop,2026-03-18,Bea Torres,bea.torres.1100@example.com,9606440,Bacolod,Registered,No,,Lead Gen,High,Walk-in
+REG00173,Referral Builder Workshop,2026-03-18,MARCO FLORES,marco.flores.501@example.com,639333424251,Makati,Cancelled,No,,Training,High,Walk-in
+REG00174,Broker Partner Mixer,2026-04-22,CARLO NAVARRO,,+63 992 261 7171,  Taguig  ,No Show,No,,CRM Cleanup,Low,Walk-in
+REG00175,Digital Lead Gen Masterclass,2026-05-16,dina torres,  dina.torres.129@events.example ,(02) 8850-6432,iloilo city,Attended,Yes,10:15,Referrals,Low,Partner Referral
+REG00176,Broker Partner Mixer,2026-04-22,Lia Mendoza,,09723-645-420,SAN FERNANDO,Attended,Yes,11:15,Partnerships,High,SMS Blast
+REG00177,Agent Growth Summit 2026,2026-02-12,BEA CASTILLO,BEA.CASTILLO.1115@PROPERTY.INVALID,,Cagayan de Oro,Confirmed,Yes,8:45,Partnerships,,Facebook
+REG00178,Agent Growth Summit 2026,2026-02-12,Mika Santos,mika.santos.683@broker.test,,quezon city,Cancelled,No,,Training,,Facebook
+REG00179,Referral Builder Workshop,2026-03-18,CARLO (CJ) MENDOZA,carlo(cj).mendoza.483@mail.test,,Cebu City,No Show,No,,Lead Gen,,Walk-in
+REG00180,Agent Growth Summit 2026,2026-02-12,Cahrlo Dela Cruz,carlo.delacruz.541@broker.test,639100733116,davao city,No Show,No,,Referrals,,Walk-in
+REG00181,Referral Builder Workshop,2026-03-18,ANA RIVERA,,09869-043-296,DAVAO CITY,No Show,No,,CRM Cleanup,Medium,Partner Referral
+REG00182,Agent Growth Summit 2026,2026-02-12,dina cruz,dina.cruz.583@example.com,639455370843,Makati,Confirmed,Yes,11:00,CRM Cleanup,High,Facebook
+REG00183,Broker Partner Mixer,2026-04-22,Ramon Dela Cruz,ramon.delacruz.204@property.invalid,09566858304,Baguio,Waitlisted,No,,Training,High,SMS Blast
+REG00184,Digital Lead Gen Masterclass,2026-05-16,MARA BAUTISTA,MARA.BAUTISTA.33@MAIL.TEST,639184848473,Santa Rosa,Confirmed,Yes,10:15,Lead Gen,,Facebook
+REG00185,Digital Lead Gen Masterclass,2026-05-16,Ramon Castillo,,09331563050,IMUS,Confirmed,Yes,10:30,Referrals,Medium,Email Invite
+REG00186,Digital Lead Gen Masterclass,2026-05-16,  Toni Flores  ,toni.flores.814@example.com,+63 977 246 5474,davao city,Attended,Yes,9:00,CRM Cleanup,,Partner Referral
+REG00187,Digital Lead Gen Masterclass,2026-05-16,Iris Torres,iris.torres.998@events.example,639777658938,Imus,Confirmed,Yes,10:00,Partnerships,Low,Partner Referral
+REG00188,Broker Partner Mixer,2026-04-22,ramon torres,RAMON.TORRES.382@BROKER.TEST,09712121492,bacolod,Registered,No,,Lead Gen,Low,Partner Referral
+REG00189,Digital Lead Gen Masterclass,2026-05-16,marco aquino,marco.aquino.1074@broker.test,+63 999 159 7054,BAGUIO,Cancelled,No,,Partnerships,,SMS Blast
+REG00190,Agent Growth Summit 2026,2026-02-12,  Beah Bautista  ,BEA.BAUTISTA.726@BROKER.TEST,+63 956 989 7129,imus,Attended,Yes,11:30,Partnerships,Low,SMS Blast
+REG00191,Broker Partner Mixer,2026-04-22,  Nina Aquino  ,nina.aquino.579@broker.test,9257667,Santa Rosa,Cancelled,No,,CRM Cleanup,Medium,Facebook
+REG00192,Broker Partner Mixer,2026-04-22,Iris Villanueva,iris.villanueva.888@events.example,09210-622-218,  Cagayan de Oro  ,Attended,No,,Partnerships,,SMS Blast
+REG00193,Referral Builder Workshop,2026-03-18,Mika Garcia,mika.garcia.1326@mail.test,,Pasig,Attended,Yes,11:15,Referrals,,Partner Referral
+REG00194,Broker Partner Mixer,2026-04-22,Mara Ramos,,09474-571-707,SANTA ROSA,Registered,No,,Partnerships,High,Email Invite
+REG00195,Broker Partner Mixer,2026-04-22,TONI CASTILLO,test@test.com,639168446042,SANTA ROSA,Cancelled,No,,Lead Gen,Medium,Walk-in
+REG00196,Referral Builder Workshop,2026-03-18,Gela Rivera M.,gela.riveram..164@broker.test,+63 996 718 2764,Cagayan de Oro,Waitlisted,No,,Referrals,,Walk-in
+REG00197,Referral Builder Workshop,2026-03-18,TONI NAVARRO,  toni.navarro.910@broker.test ,639369453090,Baguio,Confirmed,Yes,9:45,Referrals,Medium,Facebook
+REG00198,Broker Partner Mixer,2026-04-22,  Bea (CJ) Castillo  ,bea(cj).castillo.298@mail.test,(02) 8286-8696,Santa Rosa,Waitlisted,No,,Training,,SMS Blast
+REG00199,Digital Lead Gen Masterclass,2026-05-16,Ana Navarro,ana.navarro.756@example.com,09163-834-816,Makati,Waitlisted,No,,Lead Gen,High,SMS Blast
+REG00200,Broker Partner Mixer,2026-04-22,Noel Torres,,+63 970 192 3926,PASIG,Waitlisted,No,,CRM Cleanup,,Facebook
+REG00201,Agent Growth Summit 2026,2026-02-12,gela flores,gela.flores.969@broker.test,+63 974 529 9899,,Attended,No,,Referrals,,Email Invite
+REG00202,Broker Partner Mixer,2026-04-22,ENZO CRUZ,enzo.cruz.606@events.example,09435240106,  Iloilo City  ,Attended,Yes,9:45,Referrals,Low,Email Invite
+REG00203,Digital Lead Gen Masterclass,2026-05-16,Lia Dela Cruz,lia.delacruz.421@property.invalid,call office,QUEZON CITY,Registered,No,,Lead Gen,High,SMS Blast
+REG00204,Digital Lead Gen Masterclass,2026-05-16,Rafa Dela Cruz,rafa.delacruz.465example.com,(02) 8538-9071,Davao City,Waitlisted,No,,CRM Cleanup,,Email Invite
+REG00205,Digital Lead Gen Masterclass,2026-05-16,noel reyes,noel.reyes.1188@example.com,+63 928 351 9078,Bacolod,Registered,No,,CRM Cleanup,High,Walk-in
+REG00206,Agent Growth Summit 2026,2026-02-12,NINA NAVARRO,  nina.navarro.940@events.example ,09733-440-620,DAVAO CITY,Registered,No,,Lead Gen,High,Partner Referral
+REG00207,Digital Lead Gen Masterclass,2026-05-16,Toni Mendoza,toni.mendoza.193@property.invalid,,Makati,Cancelled,No,,Training,Low,Facebook
+REG00208,Broker Partner Mixer,2026-04-22,MIKA RIVERA,mika.rivera.675@property.invalid,09627236495,SANTA ROSA,Cancelled,No,,Referrals,High,Email Invite
+REG00209,Agent Growth Summit 2026,2026-02-12,Noel Garcia,na@email.com,09796118902,Iloilo City,Waitlisted,No,,Training,Low,Partner Referral
+REG00210,Referral Builder Workshop,2026-03-18,Paolo Mendoza,paolo.mendoza.859@broker.test,09924-850-559,Mandaue,No Show,No,,Partnerships,Low,SMS Blast
+REG00211,Agent Growth Summit 2026,2026-02-12,Mika Mendoza,mika.mendoza.64@mail.test,639517387534,  Cebu City  ,No Show,No,,CRM Cleanup,Medium,SMS Blast
+REG00212,Broker Partner Mixer,2026-04-22,Kaye Garcia,kaye.garcia.1174@property.invalid,09423-524-964,makati,No Show,No,,Training,,SMS Blast
+REG00213,Agent Growth Summit 2026,2026-02-12,Jose Villanueva M.,jose.villanuevam..766@example.com,09621445676,Iloilo City,Waitlisted,No,,Referrals,Medium,Email Invite
+REG00214,Digital Lead Gen Masterclass,2026-05-16,Paholo Mendoza,paolo.mendoza.12@broker.test,09153-955-911,Davao City,Waitlisted,No,,CRM Cleanup,,Walk-in
+REG00215,Agent Growth Summit 2026,2026-02-12,enzo rivera,  enzo.rivera.262@example.com ,09902-722-922,SANTA ROSA,Registered,No,,Partnerships,High,Walk-in
+REG00216,Digital Lead Gen Masterclass,2026-05-16,Iris Bautista,iris.bautista.343@broker.test,639870999303,IMUS,Registered,No,,Lead Gen,,Email Invite
+REG00217,Referral Builder Workshop,2026-03-18,bea dela cruz,bea.delacruz.1221@events.example,call office,MAKATI,No Show,No,,CRM Cleanup,High,SMS Blast
+REG00218,Broker Partner Mixer,2026-04-22,noel (jun) aquino,noel(jun).aquino.472@mail.test,+63 926 387 6502,san fernando,Registered,No,,Lead Gen,,Facebook
+REG00219,Referral Builder Workshop,2026-03-18,Enzo Aquino,enzo.aquino.1113@events.example,+63 974 898 3775,angeles,Confirmed,No,,Partnerships,Low,SMS Blast
+REG00220,Broker Partner Mixer,2026-04-22,Lia Castillo,  lia.castillo.199@events.example ,639668857949,Mandaue,Attended,Yes,11:30,Referrals,,Facebook
+REG00221,Agent Growth Summit 2026,2026-02-12,  Kaye Dela Cruz  ,kaye.delacruz.1232@property.invalid,639114945362,baguio,Cancelled,No,,Referrals,Low,Partner Referral
+REG00222,Digital Lead Gen Masterclass,2026-05-16,TONI RAMOS,,+63 980 827 5078,Mandaue,No Show,No,,CRM Cleanup,High,Email Invite
+REG00223,Digital Lead Gen Masterclass,2026-05-16,Mara Dela Cruz,  mara.delacruz.744@property.invalid ,09212329564,quezon city,Registered,No,,Referrals,Low,Walk-in
+REG00224,Broker Partner Mixer,2026-04-22,lia dela cruz,lia.delacruz.571@example.com,09963-222-701,cagayan de oro,Confirmed,Yes,11:30,CRM Cleanup,,Facebook
+REG00225,Referral Builder Workshop,2026-03-18,Mara Garcia,mara.garcia.219@events.example,09901542829,  Mandaue  ,Registered,No,,CRM Cleanup,High,Facebook
+REG00226,Broker Partner Mixer,2026-04-22,Paolo Aquino,paolo.aquino.454@events.example,,Iloilo City,Confirmed,No,,Training,Medium,SMS Blast
+REG00227,Agent Growth Summit 2026,2026-02-12,Luis Aquino,,+63 998 346 1101,Cagayan de Oro,Registered,No,,Partnerships,Low,SMS Blast
+REG00228,Agent Growth Summit 2026,2026-02-12,Luis (CJ) Ramos,,+63 924 428 0147,Pasig,No Show,No,,Referrals,Medium,Walk-in
+REG00229,Digital Lead Gen Masterclass,2026-05-16,mara ramos,MARA.RAMOS.1211@MAIL.TEST,639123949361,Imus,Waitlisted,No,,CRM Cleanup,Low,Facebook
+REG00230,Referral Builder Workshop,2026-03-18,Gela Bautista,,,ANGELES,Confirmed,No,,Referrals,Low,Facebook
+REG00231,Digital Lead Gen Masterclass,2026-05-16,Bea Ramos,bea.ramos.1066@events.example,09139779216,Imus,Attended,Yes,11:30,Lead Gen,Low,Partner Referral
+REG00232,Digital Lead Gen Masterclass,2026-05-16,mika torres,mika.torres.431@property.invalid,+63 936 164 8171,  Bacolod  ,Confirmed,Yes,11:30,Training,,SMS Blast
+REG00233,Referral Builder Workshop,2026-03-18,Noel Santos,noel.santos.725@events.example,+63 954 364 8615,taguig,No Show,No,,CRM Cleanup,High,Walk-in
+REG00234,Agent Growth Summit 2026,2026-02-12,Rafa Rivera,  rafa.rivera.1145@events.example ,09884-906-285,QUEZON CITY,Waitlisted,No,,Partnerships,High,Email Invite
+REG00235,Agent Growth Summit 2026,2026-02-12,nina rivera,test@test.com,639806504196,bacolod,Attended,Yes,10:30,Referrals,Medium,Walk-in
+REG00236,Referral Builder Workshop,2026-03-18,Toni (CJ) Ramos,toni(cj).ramos.1051@broker.test,639879760311,Davao City,Registered,No,,Partnerships,Low,SMS Blast
+REG00237,Agent Growth Summit 2026,2026-02-12,Noel Torres,noel.torres.38@broker.test,+63 925 512 2626,San Fernando,Confirmed,Yes,11:30,Training,Low,Walk-in
+REG00238,Digital Lead Gen Masterclass,2026-05-16,Toni Santos,TONI.SANTOS.1237@EVENTS.EXAMPLE,+63 955 984 6377,  Santa Rosa  ,Registered,No,,Referrals,Low,Walk-in
+REG00239,Agent Growth Summit 2026,2026-02-12,carlo flores,test@test.com,+63 973 727 0256,bacolod,Registered,No,,CRM Cleanup,Low,Partner Referral
+REG00240,Agent Growth Summit 2026,2026-02-12,Carlo Torres,,,  San Fernando  ,Cancelled,No,,Training,Low,SMS Blast
+REG00241,Broker Partner Mixer,2026-04-22,Nina Navarro,nina.navarro.621@broker.test,639962669751,San Fernando,No Show,No,,CRM Cleanup,,Facebook
+REG00242,Agent Growth Summit 2026,2026-02-12,MARCO RIVERA,marco.rivera.1068@events.example,09940952348,  Santa Rosa  ,No Show,No,,Referrals,Medium,Facebook
+REG00243,Referral Builder Workshop,2026-03-18,  Toni Santos  ,toni.santos.839@property.invalid,639424765489,CEBU CITY,Cancelled,No,,CRM Cleanup,High,Partner Referral
+REG00244,Agent Growth Summit 2026,2026-02-12,TONI GARCIA,TONI.GARCIA.100@MAIL.TEST,9859068,DAVAO CITY,Attended,No,,Partnerships,Medium,Email Invite
+REG00245,Referral Builder Workshop,2026-03-18,Toni Ramos,toni.ramos.533@mail.test,09689-855-013,  Cebu City  ,Attended,Yes,10:15,CRM Cleanup,,Walk-in
+REG00246,Broker Partner Mixer,2026-04-22,Paolo Ramos,paolo.ramos.529@property.invalid,,  Davao City  ,Cancelled,No,,Training,High,Partner Referral
+REG00247,Referral Builder Workshop,2026-03-18,Nina Ramos,nina.ramos.815@events.example,09505238105,  San Fernando  ,No Show,No,,Lead Gen,Medium,Walk-in
+REG00248,Referral Builder Workshop,2026-03-18,Kaye Santos,kaye.santos.1173@property.invalid,639485002433,,Registered,No,,Lead Gen,High,SMS Blast
+REG00249,Digital Lead Gen Masterclass,2026-05-16,DINA DELA CRUZ,dina.delacruz.1179@broker.test,09119168309,Pasig,Cancelled,No,,Referrals,High,Walk-in
+REG00250,Agent Growth Summit 2026,2026-02-12,  Dina Dela Cruz M.  ,dina.delacruzm..630@events.example,9240675,imus,Cancelled,No,,CRM Cleanup,Low,Partner Referral
+REG00251,Referral Builder Workshop,2026-03-18,PAOLO SANTOS,paolo.santos.1028@mail.test,+63 922 538 3518,,Waitlisted,No,,Partnerships,High,Partner Referral
+REG00252,Agent Growth Summit 2026,2026-02-12,  Dina Cruz  ,dina.cruz.271@property.invalid,09476289931,Cagayan de Oro,Cancelled,No,,Lead Gen,,Email Invite
+REG00253,Broker Partner Mixer,2026-04-22,Noel Delah Cruz,noel.delacruz.71@events.example,+63 967 253 4262,cebu city,No Show,No,,Lead Gen,,SMS Blast
+REG00254,Digital Lead Gen Masterclass,2026-05-16,IRIS (JUN) AQUINO,iris(jun).aquino.627@property.invalid,09742052217,  Santa Rosa  ,No Show,No,,Referrals,Medium,Partner Referral
+REG00255,Digital Lead Gen Masterclass,2026-05-16,RAFA AQUINO,rafa.aquino.1043@mail.test,,IMUS,Confirmed,No,,Referrals,Medium,Partner Referral
+REG00256,Broker Partner Mixer,2026-04-22,Bea Mendoza,BEA.MENDOZA.977@EVENTS.EXAMPLE,+63 999 994 8047,taguig,Waitlisted,No,,Referrals,High,Partner Referral
+REG00257,Agent Growth Summit 2026,2026-02-12,PAOLO DELA CRUZ,paolo.delacruz.372@example.com,09205716412,  Santa Rosa  ,Cancelled,No,,Partnerships,High,Partner Referral
+REG00258,Referral Builder Workshop,2026-03-18,Mara Rivera,mara.rivera.589@example.com,09491965329,Cagayan de Oro,Waitlisted,No,,Training,,Partner Referral
+REG00259,Broker Partner Mixer,2026-04-22,  Ramon Garcia  ,ramon.garcia.968@mail.test,+63 936 233 1318,ILOILO CITY,Confirmed,Yes,9:45,Referrals,,Walk-in
+REG00260,Agent Growth Summit 2026,2026-02-12,Mara Flores,mara.flores.1166@broker.test,639167213886,Pasig,Attended,Yes,10:30,Lead Gen,Medium,Walk-in
+REG00261,Broker Partner Mixer,2026-04-22,Enzo Ramos,na@email.com,,quezon city,Waitlisted,No,,Training,Medium,Walk-in
+REG00262,Referral Builder Workshop,2026-03-18,Dina Cruz,dina.cruz.237@property.invalid,639322284397,Imus,Waitlisted,No,,Referrals,High,Email Invite
+REG00263,Digital Lead Gen Masterclass,2026-05-16,IRIS RIVERA,iris.rivera.597@broker.test,09425-421-697,Angeles,Cancelled,No,,Lead Gen,Low,Walk-in
+REG00264,Broker Partner Mixer,2026-04-22,Nina Bautista,nina.bautista.963@events.example,639505362463,Taguig,Confirmed,Yes,10:45,Training,,Email Invite
+REG00265,Broker Partner Mixer,2026-04-22,Carlo Aquino,,+63 952 447 1416,Angeles,No Show,No,,CRM Cleanup,Medium,SMS Blast
+REG00266,Referral Builder Workshop,2026-03-18,  Toni Dela Cruz  ,toni.delacruz.1164@broker.test,+63 981 276 7154,,Registered,No,,Partnerships,Medium,Email Invite
+REG00267,Referral Builder Workshop,2026-03-18,LUIS AQUINO,luis.aquino.591@broker.test,call office,Santa Rosa,No Show,No,,CRM Cleanup,,Facebook
+REG00268,Digital Lead Gen Masterclass,2026-05-16,RAFA RAMOS,rafa.ramos.209@property.invalid,,MAKATI,Registered,No,,Training,,Email Invite
+REG00269,Digital Lead Gen Masterclass,2026-05-16,Ramon Garcia,ramon.garcia.1075@property.invalid,(02) 8187-9013,Santa Rosa,Waitlisted,No,,CRM Cleanup,High,SMS Blast
+REG00270,Agent Growth Summit 2026,2026-02-12,ENZO DELA CRUZ R.,enzo.delacruzr..900property.invalid,639912870120,SANTA ROSA,Registered,No,,Lead Gen,High,SMS Blast
+REG00271,Digital Lead Gen Masterclass,2026-05-16,Enzo Navarro,enzo.navarro.354events.example,+63 964 536 7854,Bacolod,Attended,Yes,10:45,Lead Gen,High,Facebook
+REG00272,Agent Growth Summit 2026,2026-02-12,  Ramon Flores  ,RAMON.FLORES.59@EVENTS.EXAMPLE,,SANTA ROSA,No Show,No,,Referrals,Low,SMS Blast
+REG00273,Agent Growth Summit 2026,2026-02-12,Luis Flores,luis.flores.304@broker.test,639632770394,Taguig,No Show,No,,Partnerships,Medium,Email Invite
+REG00274,Agent Growth Summit 2026,2026-02-12,Lia Garcia,,(02) 8783-2749,BAGUIO,Cancelled,No,,Referrals,,Partner Referral
+REG00275,Referral Builder Workshop,2026-03-18,Luis (CJ) Mendoza,  luis(cj).mendoza.844@events.example ,09509936884,Baguio,Confirmed,No,,Partnerships,Medium,Partner Referral
+REG00276,Broker Partner Mixer,2026-04-22,  Lia (Jun) Castillo  ,,,Iloilo City,No Show,No,,Partnerships,Medium,SMS Blast
+REG00277,Digital Lead Gen Masterclass,2026-05-16,Paholo Dela Cruz,paolo.delacruz.380@property.invalid,call office,CEBU CITY,Attended,Yes,11:30,Referrals,High,Email Invite
+REG00278,Broker Partner Mixer,2026-04-22,Lia Villanueva,lia.villanueva.1210@property.invalid,call office,makati,Confirmed,Yes,9:45,Referrals,High,Partner Referral
+REG00279,Broker Partner Mixer,2026-04-22,Noel Aquino,noel.aquino.368@property.invalid,+63 966 987 8328,Cagayan de Oro,Waitlisted,No,,Training,Medium,Email Invite
+REG00280,Broker Partner Mixer,2026-04-22,carlo (jun) reyes,,(02) 8945-3624,Angeles,No Show,No,,CRM Cleanup,Low,Walk-in
+REG00281,Broker Partner Mixer,2026-04-22,ana flores,ana.flores.1198@events.example,(02) 8769-1734,ILOILO CITY,Registered,No,,Training,,Facebook
+REG00282,Broker Partner Mixer,2026-04-22,Marco Dela Cruz,marco.delacruz.418@broker.test,639984932348,Cagayan de Oro,No Show,No,,Training,,SMS Blast
+REG00283,Broker Partner Mixer,2026-04-22,  Dina Villanueva  ,dina.villanueva.1233@example.com,+63 967 090 1873,Quezon City,No Show,No,,Referrals,Low,Email Invite
+REG00284,Referral Builder Workshop,2026-03-18,iris reyes,iris.reyes.705@mail.test,09459682765,Imus,Waitlisted,No,,Partnerships,High,Facebook
+REG00285,Digital Lead Gen Masterclass,2026-05-16,Mika Ramos,mika.ramos.234@events.example,9432367,Santa Rosa,Confirmed,Yes,11:30,Lead Gen,,Email Invite
+REG00286,Broker Partner Mixer,2026-04-22,IRIS SANTOS,iris.santos.619@events.example,639842058879,baguio,No Show,No,,Lead Gen,Medium,Facebook
+REG00287,Agent Growth Summit 2026,2026-02-12,RAMON SANTOS,  ramon.santos.197@mail.test ,+63 913 345 4047,  Cagayan de Oro  ,No Show,No,,Lead Gen,High,SMS Blast
+REG00288,Agent Growth Summit 2026,2026-02-12,Ana Castillo,ana.castillo.1260@broker.test,639365585263,  Cebu City  ,No Show,No,,Training,,Partner Referral
+REG00289,Referral Builder Workshop,2026-03-18,  Paolo Mendoza  ,paolo.mendoza.82@broker.test,09757186402,Quezon City,Registered,No,,Partnerships,Low,Walk-in
+REG00290,Agent Growth Summit 2026,2026-02-12,  Paolo Bautista  ,paolo.bautista.698@mail.test,call office,Davao City,Cancelled,No,,CRM Cleanup,Low,Partner Referral
+REG00291,Digital Lead Gen Masterclass,2026-05-16,IRIS BAUTISTA,iris.bautista.598@mail.test,639182146538,cagayan de oro,Registered,No,,Training,,Partner Referral
+REG00292,Digital Lead Gen Masterclass,2026-05-16,BEA VILLANUEVA,bea.villanueva.1157@events.example,(02) 8499-4339,QUEZON CITY,No Show,No,,Partnerships,High,Email Invite
+REG00293,Broker Partner Mixer,2026-04-22,Marco Ramos A.,marcoramosa..112@property.invalid,+63 961 479 2732,SANTA ROSA,Registered,No,,CRM Cleanup,Medium,Facebook
+REG00294,Agent Growth Summit 2026,2026-02-12,Dina Castillo A.,dina.castillo.1277@broker.test,09175235016,santa rosa,Registered,No,,Lead Gen,Medium,Partner Referral
+REG00295,Broker Partner Mixer,2026-04-22,Ana Reyes,  ana.reyes.781@example.com ,call office,TAGUIG,Cancelled,No,,Partnerships,,Facebook
+REG00296,Digital Lead Gen Masterclass,2026-05-16,  Nina Bautista  ,nina.bautista.984@property.invalid,+63 925 256 7714,Imus,Cancelled,No,,Partnerships,,Facebook
+REG00297,Digital Lead Gen Masterclass,2026-05-16,Nina Torres,NINA.TORRES.800@MAIL.TEST,+63 945 925 7870,Mandaue,Confirmed,No,,Training,,Partner Referral
+REG00298,Broker Partner Mixer,2026-04-22,  Gela Garcia  ,gela.garcia.118example.com,,San Fernando,Registered,No,,Lead Gen,Low,Email Invite
+REG00299,Digital Lead Gen Masterclass,2026-05-16,Jose Torres A.,  jose.torresa..1151@mail.test ,639850732531,Santa Rosa,Attended,Yes,8:15,Referrals,Medium,Email Invite
+REG00300,Broker Partner Mixer,2026-04-22,Toni Castillo,toni.castillo.825@events.example,+63 993 348 8285,  Baguio  ,Waitlisted,No,,Referrals,High,Facebook
+REG00301,Digital Lead Gen Masterclass,2026-05-16,  Kaye Ramos  ,kaye.ramos.383@mail.test,,Imus,No Show,No,,Lead Gen,,Email Invite
+REG00302,Digital Lead Gen Masterclass,2026-05-16,  Kaye Torres  ,  kaye.torres.539@events.example ,+63 984 250 7739,ANGELES,Cancelled,No,,Referrals,,SMS Blast
+REG00303,Agent Growth Summit 2026,2026-02-12,Mika Cruz,,639998056074,BAGUIO,Cancelled,No,,Referrals,Low,SMS Blast
+REG00304,Agent Growth Summit 2026,2026-02-12,Enzo Aquino,enzo.aquino.1113@events.example,9905996,angeles,Waitlisted,No,,Training,High,Partner Referral
+REG00305,Referral Builder Workshop,2026-03-18,  Ana Rivera  ,ANA.RIVERA.325@PROPERTY.INVALID,639480192565,Pasig,Attended,Yes,11:00,CRM Cleanup,High,Partner Referral
+REG00306,Agent Growth Summit 2026,2026-02-12,jose navarro,jose.navarro.362@example.com,09524-772-642,SAN FERNANDO,Registered,No,,Partnerships,,Email Invite
+REG00307,Digital Lead Gen Masterclass,2026-05-16,Rahfa Torres,rafa.torres.959@property.invalid,09590-149-298,Mandaue,Attended,Yes,11:45,Lead Gen,Low,Walk-in
+REG00308,Agent Growth Summit 2026,2026-02-12,  Gela Navarro  ,gela.navarro.1030@mail.test,639987693740,SAN FERNANDO,Cancelled,No,,Lead Gen,High,Partner Referral
+REG00309,Digital Lead Gen Masterclass,2026-05-16,Carlo Rivera,carlo.rivera.708mail.test,09944-499-928,MAKATI,Waitlisted,No,,Training,,SMS Blast
+REG00310,Agent Growth Summit 2026,2026-02-12,jose flores,jose.flores.333@example.com,+63 996 198 9703,pasig,Attended,Yes,10:45,Partnerships,High,Walk-in
+REG00311,Digital Lead Gen Masterclass,2026-05-16,iris rivera,iris.rivera.430@broker.test,+63 920 912 9300,Pasig,No Show,No,,Lead Gen,,Facebook
+REG00312,Digital Lead Gen Masterclass,2026-05-16,Carlo Navarro,  carlo.navarro.1243@property.invalid ,639985648653,Mandaue,Registered,No,,Referrals,Medium,Walk-in
+REG00313,Referral Builder Workshop,2026-03-18,MIKA AQUINO,,09218422566,Cebu City,Registered,No,,Training,,Walk-in
+REG00314,Broker Partner Mixer,2026-04-22,gela mendoza,gelamendoza.629@mail.test,639795667569,SAN FERNANDO,No Show,No,,Partnerships,,Walk-in
+REG00315,Referral Builder Workshop,2026-03-18,noel dela cruz,noel.delacruz.1112@broker.test,+63 934 056 1242,Taguig,Cancelled,No,,Referrals,,Facebook
+REG00316,Digital Lead Gen Masterclass,2026-05-16,Mara Ramos,mara.ramos.678@mail.test,09892825148,,Attended,No,,Training,,SMS Blast
+REG00317,Digital Lead Gen Masterclass,2026-05-16,Iris Santos,,09959-828-134,MAKATI,Cancelled,No,,Training,Medium,SMS Blast
+REG00318,Agent Growth Summit 2026,2026-02-12,MIKA CRUZ,  mika.cruz.758@property.invalid ,09750-390-758,San Fernando,Registered,No,,Training,,Email Invite
+REG00319,Broker Partner Mixer,2026-04-22,enzo villanueva,enzo.villanueva.255property.invalid,639240006775,PASIG,Cancelled,No,,Partnerships,Low,Walk-in
+REG00320,Broker Partner Mixer,2026-04-22,Iris Torres,iris.torres.1095@broker.test,09934867235,Makati,Registered,No,,Lead Gen,Medium,SMS Blast
+REG00321,Digital Lead Gen Masterclass,2026-05-16,Kaye Reyes R.,KAYE.REYESR..917@EXAMPLE.COM,09355365077,CEBU CITY,Waitlisted,No,,Referrals,High,Email Invite
+REG00322,Broker Partner Mixer,2026-04-22,Noel Flores,noel.flores.1186@example.com,09137-220-956,ILOILO CITY,Waitlisted,No,,Partnerships,High,Facebook
+REG00323,Agent Growth Summit 2026,2026-02-12,ANA NAVARRO,ana.navarro.669@mail.test,09487822289,angeles,Attended,Yes,9:30,Partnerships,Low,Walk-in
+REG00324,Agent Growth Summit 2026,2026-02-12,  Gela Mendoza  ,GELA.MENDOZA.842@MAIL.TEST,+63 923 032 6592,Taguig,No Show,No,,Referrals,,Email Invite
+REG00325,Digital Lead Gen Masterclass,2026-05-16,mara rivera,mara.rivera.807@mail.test,09637861257,angeles,Cancelled,No,,Lead Gen,Low,SMS Blast
+REG00326,Referral Builder Workshop,2026-03-18,NINA NAVARRO,  nina.navarro.940@events.example ,09733-440-620,DAVAO CITY,No Show,No,,Lead Gen,Low,Walk-in
+REG00327,Digital Lead Gen Masterclass,2026-05-16,Luis Castillo,luis.castillo.87@example.com,09261-858-237,BAGUIO,No Show,No,,Referrals,,Walk-in
+REG00328,Agent Growth Summit 2026,2026-02-12,Rahmon Garcia,ramon.garcia.658@property.invalid,09669-887-852,santa rosa,Confirmed,Yes,8:30,Lead Gen,High,SMS Blast
+REG00329,Digital Lead Gen Masterclass,2026-05-16,carlo dela cruz,,639223890756,Baguio,Attended,No,,Lead Gen,Low,Partner Referral
+REG00330,Agent Growth Summit 2026,2026-02-12,Marco Cruz,marco.cruz.288@mail.test,639419776718,Mandaue,Cancelled,No,,Partnerships,Low,Facebook
+REG00331,Broker Partner Mixer,2026-04-22,Marco Rivera,,,QUEZON CITY,Registered,No,,CRM Cleanup,High,Facebook
+REG00332,Agent Growth Summit 2026,2026-02-12,Rafa Reyes,rafa.reyes.893@broker.test,639199902923,Imus,Attended,No,,Training,Low,SMS Blast
+REG00333,Digital Lead Gen Masterclass,2026-05-16,  Toni Mendoza  ,,,Santa Rosa,Attended,Yes,8:00,Training,Medium,Partner Referral
+REG00334,Agent Growth Summit 2026,2026-02-12,Gela Cruz,gela.cruz.979@mail.test,09659-573-739,Makati,Registered,No,,Training,,Email Invite
+REG00335,Digital Lead Gen Masterclass,2026-05-16,  Enzo (Mhay) Bautista  ,enzo(mhay).bautista.535@events.example,639846978045,  Iloilo City  ,Attended,Yes,10:30,Lead Gen,,Partner Referral
+REG00336,Digital Lead Gen Masterclass,2026-05-16,Marco Cruz,marco.cruz.1001@property.invalid,09803-886-601,imus,Registered,No,,Lead Gen,,Partner Referral
+REG00337,Referral Builder Workshop,2026-03-18,KAYE GARCIA,kaye.garcia.222@example.com,09892-338-912,Bacolod,Attended,Yes,8:45,Partnerships,High,Walk-in
+REG00338,Agent Growth Summit 2026,2026-02-12,LUIS FLORES,luis.flores.114@broker.test,09802-154-814,CEBU CITY,Cancelled,No,,Training,Low,Walk-in
+REG00339,Referral Builder Workshop,2026-03-18,Jose Santos,jose.santos.673@broker.test,09475128923,,Cancelled,No,,Lead Gen,Low,Walk-in
+REG00340,Digital Lead Gen Masterclass,2026-05-16,Paolo Reyes,paolo.reyes.584events.example,09847567764,Makati,Waitlisted,No,,Training,Low,Partner Referral
+REG00341,Referral Builder Workshop,2026-03-18,PAOLO CRUZ,na@email.com,639900481795,Angeles,Cancelled,No,,Lead Gen,High,SMS Blast
+REG00342,Agent Growth Summit 2026,2026-02-12,ENZO MENDOZA,enzo.mendoza.536@events.example,09825-514-376,Iloilo City,Confirmed,Yes,8:45,Lead Gen,,Facebook
+REG00343,Digital Lead Gen Masterclass,2026-05-16,Gela Bautista,  gela.bautista.1079@mail.test ,09191-336-409,ANGELES,Confirmed,No,,CRM Cleanup,Low,Partner Referral
+REG00344,Digital Lead Gen Masterclass,2026-05-16,gela torres,gela.torres.1177@property.invalid,09137567647,  Taguig  ,Cancelled,No,,Lead Gen,Low,Walk-in
+REG00345,Broker Partner Mixer,2026-04-22,  Marco Dela Cruz  ,marco.delacruz.1107@events.example,639264640717,Pasig,Attended,No,,Referrals,Low,Email Invite
+REG00346,Agent Growth Summit 2026,2026-02-12,jose rivera,jose.rivera.983@events.example,,Cagayan de Oro,Registered,No,,Lead Gen,Medium,Partner Referral
+REG00347,Referral Builder Workshop,2026-03-18,marco villanueva,marco.villanueva.286@broker.test,09676007366,Cebu City,Confirmed,Yes,9:15,Partnerships,,Partner Referral
+REG00348,Agent Growth Summit 2026,2026-02-12,  Marco Aquino  ,MARCO.AQUINO.868@EVENTS.EXAMPLE,+63 922 590 8498,Bacolod,Attended,Yes,10:15,Partnerships,Medium,SMS Blast
+REG00349,Broker Partner Mixer,2026-04-22,Luis Mendoza,luis.mendoza.375@mail.test,09415033925,Cagayan de Oro,No Show,No,,CRM Cleanup,Low,SMS Blast
+REG00350,Broker Partner Mixer,2026-04-22,Ramon Cruz,RAMON.CRUZ.1197@PROPERTY.INVALID,(02) 8837-1385,Santa Rosa,Cancelled,No,,Training,Medium,Email Invite
+REG00351,Referral Builder Workshop,2026-03-18,Luis Rivera,luis.rivera.32@mail.test,09320847782,Santa Rosa,Attended,Yes,8:00,CRM Cleanup,Low,Partner Referral
+REG00352,Digital Lead Gen Masterclass,2026-05-16,  Gela Mendoza  ,gela.mendoza.552@mail.test,+63 918 852 6502,Davao City,Attended,Yes,8:30,Lead Gen,Medium,Walk-in
+REG00353,Broker Partner Mixer,2026-04-22,Mara Santos,mara.santos.211@property.invalid,09974-477-901,Imus,Cancelled,No,,Referrals,Medium,SMS Blast
+REG00354,Digital Lead Gen Masterclass,2026-05-16,luis castillo,LUIS.CASTILLO.1047@MAIL.TEST,09298515617,Taguig,Cancelled,No,,Lead Gen,Medium,Walk-in
+REG00355,Digital Lead Gen Masterclass,2026-05-16,Dina Aquino,dina.aquino.924@example.com,(02) 8437-3607,Mandaue,Confirmed,Yes,10:15,CRM Cleanup,Medium,SMS Blast
+REG00356,Referral Builder Workshop,2026-03-18,Enzo Castillo,enzo.castillo.810@events.example,09798929500,Mandaue,Cancelled,No,,Referrals,Low,SMS Blast
+REG00357,Agent Growth Summit 2026,2026-02-12,noel santos,noel.santos.618@mail.test,(02) 8573-4973,Cebu City,No Show,No,,Referrals,Low,Partner Referral
+REG00358,Digital Lead Gen Masterclass,2026-05-16,Luis Mendoza,luis.mendoza.933@broker.test,09119-151-713,  Iloilo City  ,Cancelled,No,,Partnerships,Medium,Walk-in
+REG00359,Agent Growth Summit 2026,2026-02-12,Luis Aquino,luis.aquino.620@events.example,,  Iloilo City  ,Waitlisted,No,,Referrals,Medium,Facebook
+REG00360,Agent Growth Summit 2026,2026-02-12,CARLO VILLANUEVA,carlo.villanueva.189@property.invalid,+63 982 440 3719,taguig,Registered,No,,Partnerships,Low,Facebook
+REG00361,Broker Partner Mixer,2026-04-22,Iris Dela Cruz,  iris.delacruz.711@events.example ,639110756591,,No Show,No,,Training,High,Facebook
+REG00362,Referral Builder Workshop,2026-03-18,jose dela cruz,jose.delacruz.937@property.invalid,+63 953 506 7407,Angeles,Attended,No,,Lead Gen,,Walk-in
+REG00363,Referral Builder Workshop,2026-03-18,luis cruz,luis.cruz.1169@events.example,09622-360-489,San Fernando,Attended,Yes,10:30,Training,,SMS Blast
+REG00364,Referral Builder Workshop,2026-03-18,Enzo Mendoza,enzo.mendoza.1220@events.example,9417472,Cebu City,No Show,No,,Partnerships,High,Partner Referral
+REG00365,Referral Builder Workshop,2026-03-18,Mara (Bong) Ramos,MARA(BONG).RAMOS.1098@MAIL.TEST,09167-342-698,iloilo city,No Show,No,,CRM Cleanup,,SMS Blast
+REG00366,Digital Lead Gen Masterclass,2026-05-16,Luis Mendoza A.,luis.mendozaa..902events.example,,Imus,Registered,No,,Training,High,Facebook
+REG00367,Broker Partner Mixer,2026-04-22,ANA RAMOS,ana.ramos.84@example.com,09814415194,Imus,Attended,Yes,9:45,Referrals,Medium,Email Invite
+REG00368,Digital Lead Gen Masterclass,2026-05-16,Jose Garcia,jose.garcia.702@mail.test,09831-753-742,,Waitlisted,No,,CRM Cleanup,High,Email Invite
+REG00369,Agent Growth Summit 2026,2026-02-12,Ana Bautista,ana.bautista.49@broker.test,9943232,BACOLOD,Cancelled,No,,Referrals,Medium,Partner Referral
+REG00370,Agent Growth Summit 2026,2026-02-12,mara torres,,09531713529,imus,Confirmed,No,,Lead Gen,Low,Partner Referral
+REG00371,Digital Lead Gen Masterclass,2026-05-16,Bea Reyes,  bea.reyes.156@example.com ,(02) 8614-4617,Mandaue,Cancelled,No,,Partnerships,,SMS Blast
+REG00372,Digital Lead Gen Masterclass,2026-05-16,BEA AQUINO,bea.aquino.1152@broker.test,09806413232,  Davao City  ,Registered,No,,Referrals,,Walk-in
+REG00373,Digital Lead Gen Masterclass,2026-05-16,Bea Ramos,bea.ramos.1142@property.invalid,+63 940 854 7022,Santa Rosa,Registered,No,,Training,High,Facebook
+REG00374,Referral Builder Workshop,2026-03-18,Dina Flores,  dina.flores.975@broker.test ,639570573525,Pasig,Attended,Yes,8:15,Referrals,Medium,Walk-in
+REG00375,Digital Lead Gen Masterclass,2026-05-16,Kaye Cruz,  kaye.cruz.1058@mail.test ,+63 936 772 0438,Makati,Cancelled,No,,Partnerships,Low,SMS Blast
+REG00376,Digital Lead Gen Masterclass,2026-05-16,  Luis (Mhay) Villanueva  ,luis(mhay).villanueva.808@example.com,639310430778,Pasig,Waitlisted,No,,CRM Cleanup,Low,Facebook
+REG00377,Agent Growth Summit 2026,2026-02-12,noel navarro,noel.navarro.1230@events.example,09588982650,Quezon City,Confirmed,Yes,11:15,Referrals,Medium,Email Invite
+REG00378,Referral Builder Workshop,2026-03-18,iris ramos,iris.ramos.1481@events.example,639457122172,,Cancelled,No,,Partnerships,Low,Facebook
+REG00379,Referral Builder Workshop,2026-03-18,ANA (CJ) MENDOZA,ana(cj).mendoza.528@property.invalid,09144653127,Quezon City,Attended,Yes,11:00,Referrals,High,Partner Referral
+REG00380,Agent Growth Summit 2026,2026-02-12,mika castillo,mika.castillo.180@example.com,09899-325-740,  Iloilo City  ,Attended,Yes,11:00,Partnerships,Medium,Walk-in
+REG00381,Broker Partner Mixer,2026-04-22,Mahrco Rivera,marco.rivera.54@broker.test,639774178806,QUEZON CITY,Cancelled,No,,Lead Gen,High,Partner Referral
+REG00382,Referral Builder Workshop,2026-03-18,nina flores,nina.flores.1247@events.example,639380833617,Cagayan de Oro,Attended,No,,Training,Medium,Email Invite
+REG00383,Digital Lead Gen Masterclass,2026-05-16,bea bautista m.,bea.bautistam..1041@events.example,+63 932 227 6391,Mandaue,Confirmed,No,,Training,,Email Invite
+REG00384,Broker Partner Mixer,2026-04-22,Ana Torres,ana.torres.950broker.test,(02) 8233-8364,quezon city,No Show,No,,Referrals,,Walk-in
+REG00385,Broker Partner Mixer,2026-04-22,ana rivera,none@none.com,+63 929 482 2327,santa rosa,No Show,No,,Partnerships,High,Email Invite
+REG00386,Referral Builder Workshop,2026-03-18,LUIS SANTOS,luis.santos.364property.invalid,+63 957 667 8424,  Cebu City  ,Waitlisted,No,,Referrals,High,Facebook
+REG00387,Digital Lead Gen Masterclass,2026-05-16,  Gela Villanueva  ,  gela.villanueva.1178@broker.test ,call office,Taguig,Attended,Yes,11:15,CRM Cleanup,High,Walk-in
+REG00388,Digital Lead Gen Masterclass,2026-05-16,Rafa Garcia,rafa.garcia.1199@broker.test,09339927569,Imus,Attended,Yes,9:15,CRM Cleanup,Medium,Walk-in
+REG00389,Agent Growth Summit 2026,2026-02-12,Gela Villanueva,gela.villanueva.347@example.com,(02) 8380-8973,cebu city,No Show,No,,Training,,Email Invite
+REG00390,Agent Growth Summit 2026,2026-02-12,RAFA CASTILLO,RAFA.CASTILLO.1011@BROKER.TEST,09837-693-221,CAGAYAN DE ORO,Registered,No,,Lead Gen,,Email Invite
+REG00391,Broker Partner Mixer,2026-04-22,Jose Garcia,jose.garcia.615@events.example,+63 912 655 4775,QUEZON CITY,Attended,No,,Referrals,,Email Invite
+REG00392,Referral Builder Workshop,2026-03-18,Enzo Flores,enzo.flores.966@events.example,09429-590-966,DAVAO CITY,Waitlisted,No,,Training,High,Walk-in
+REG00393,Broker Partner Mixer,2026-04-22,Rahfa Flores,rafa.flores.1025@example.com,09358967714,Mandaue,Attended,Yes,10:30,CRM Cleanup,Medium,Partner Referral
+REG00394,Referral Builder Workshop,2026-03-18,  Nina Torres  ,,09997919800,Pasig,Registered,No,,Referrals,Medium,Partner Referral
+REG00395,Digital Lead Gen Masterclass,2026-05-16,Noel (Mhay) Santos,noel.santos.1289@mail.test,(02) 8502-1670,Cagayan de Oro,Waitlisted,No,,Partnerships,Medium,Walk-in
+REG00396,Referral Builder Workshop,2026-03-18,Mika Castillo,mika.castillo.632@property.invalid,639426617912,Pasig,Registered,No,,Training,High,Walk-in
+REG00397,Agent Growth Summit 2026,2026-02-12,  Marco Aquino  ,test@test.com,+63 981 458 8984,San Fernando,Cancelled,No,,Referrals,Low,SMS Blast
+REG00398,Agent Growth Summit 2026,2026-02-12,Noel Castillo,noel.castillo.1375@example.com,09715-601-776,Davao City,Attended,No,,Training,,Facebook
+REG00399,Digital Lead Gen Masterclass,2026-05-16,  Bea Aquino  ,BEA.AQUINO.45@EVENTS.EXAMPLE,(02) 8402-2657,Baguio,Attended,Yes,10:15,Lead Gen,High,Walk-in
+REG00400,Agent Growth Summit 2026,2026-02-12,BEA GARCIA,  bea.garcia.765@events.example ,09421-519-625,angeles,Registered,No,,Training,,Facebook
+REG00401,Digital Lead Gen Masterclass,2026-05-16,Marco Rivera,marco.rivera.988@events.example,639610254758,Taguig,Confirmed,Yes,9:00,Lead Gen,Medium,Partner Referral
+REG00402,Broker Partner Mixer,2026-04-22,Jose Aquino A.,jose.aquinoa..412@broker.test,09160-023-112,MAKATI,Attended,Yes,10:45,Lead Gen,Medium,Email Invite
+REG00403,Referral Builder Workshop,2026-03-18,ENZO CRUZ,enzo.cruz.1421@property.invalid,09630116520,CAGAYAN DE ORO,No Show,No,,Referrals,High,SMS Blast
+REG00404,Agent Growth Summit 2026,2026-02-12,Mika (CJ) Reyes,mika(cj).reyes.1226@events.example,639615526496,cagayan de oro,Waitlisted,No,,Training,High,Partner Referral
+REG00405,Agent Growth Summit 2026,2026-02-12,MIKA TORRES,mika.torres.309@mail.test,09905233459,Cebu City,Cancelled,No,,Referrals,Medium,SMS Blast
+REG00406,Digital Lead Gen Masterclass,2026-05-16,Jose Flores,JOSE.FLORES.882@BROKER.TEST,09868-886-242,Cebu City,Cancelled,No,,Training,High,Email Invite
+REG00407,Broker Partner Mixer,2026-04-22,PAOLO NAVARRO,paolo.navarro.399@example.com,9803624,Cebu City,Attended,No,,Lead Gen,,SMS Blast
+REG00408,Agent Growth Summit 2026,2026-02-12,Dina (CJ) Mendoza,dina(cj).mendoza.371@example.com,639499543821,MAKATI,Cancelled,No,,Lead Gen,,Facebook
+REG00409,Referral Builder Workshop,2026-03-18,LIA AQUINO,lia.aquino.55@property.invalid,+63 986 790 9555,Bacolod,Waitlisted,No,,Referrals,,Email Invite
+REG00410,Agent Growth Summit 2026,2026-02-12,  Kaye Santos  ,,09511-299-229,  Baguio  ,Registered,No,,Training,Low,SMS Blast
+REG00411,Agent Growth Summit 2026,2026-02-12,Mika Torres,mika.torres.1183@events.example,+63 944 188 5363,San Fernando,Registered,No,,Lead Gen,High,Partner Referral
+REG00412,Referral Builder Workshop,2026-03-18,Ana Castillo,  ana.castillo.313@broker.test ,639365585263,  Cebu City  ,Cancelled,No,,Lead Gen,Medium,Partner Referral
+REG00413,Referral Builder Workshop,2026-03-18,bea garcia,na@email.com,9622824,IMUS,Confirmed,Yes,8:00,Referrals,,Email Invite
+REG00414,Referral Builder Workshop,2026-03-18,Gela Mendoza,gela.mendoza.110@property.invalid,09398303610,Angeles,Registered,No,,Training,High,Walk-in
+REG00415,Broker Partner Mixer,2026-04-22,marco villanueva,marco.villanueva.719@events.example,09302-061-889,pasig,Registered,No,,Lead Gen,Low,Partner Referral
+REG00416,Digital Lead Gen Masterclass,2026-05-16,Kaye Mendoza,kaye.mendoza.692@property.invalid,639859109692,,Registered,No,,Referrals,,Email Invite
+REG00417,Digital Lead Gen Masterclass,2026-05-16,Toni Mendoza,toni.mendoza.101@mail.test,09402772011,Makati,Waitlisted,No,,Referrals,,SMS Blast
+REG00418,Agent Growth Summit 2026,2026-02-12,  Nina Mendoza  ,  nina.mendoza.1126@broker.test ,+63 920 211 2636,TAGUIG,No Show,No,,CRM Cleanup,Low,Email Invite
+REG00419,Agent Growth Summit 2026,2026-02-12,Kaye Rivera,kaye.rivera.670@example.com,+63 920 789 1010,Angeles,Waitlisted,No,,Referrals,Low,SMS Blast
+REG00420,Referral Builder Workshop,2026-03-18,mika rivera,mika.rivera.1376broker.test,+63 920 631 3507,pasig,Confirmed,Yes,8:45,Referrals,,SMS Blast
+REG00421,Broker Partner Mixer,2026-04-22,Kaye Mendoza,,639326020897,  Angeles  ,Registered,No,,Lead Gen,Low,Walk-in
+REG00422,Broker Partner Mixer,2026-04-22,kaye bautista,kaye.bautista.679@mail.test,639582213789,San Fernando,Waitlisted,No,,Lead Gen,,SMS Blast
+REG00423,Agent Growth Summit 2026,2026-02-12,Ana Villanueva,ana.villanueva.297@broker.test,09179-963-417,Imus,Cancelled,No,,Lead Gen,Low,Email Invite
+REG00424,Referral Builder Workshop,2026-03-18,Marco Navarro,MARCO.NAVARRO.530@EXAMPLE.COM,,  Quezon City  ,Confirmed,Yes,8:45,Partnerships,Medium,Email Invite
+REG00425,Referral Builder Workshop,2026-03-18,Enzo Castillo,enzo.castillo.945@property.invalid,09456392765,  Cebu City  ,Cancelled,No,,Lead Gen,,Facebook
+REG00426,Agent Growth Summit 2026,2026-02-12,  Rafa Villanueva  ,rafa.villanueva.1014@events.example,09862297684,pasig,No Show,No,,Referrals,Low,Walk-in
+REG00427,Digital Lead Gen Masterclass,2026-05-16,Luis Ramos,luis.ramos.951@mail.test,09163-734-721,Pasig,Waitlisted,No,,CRM Cleanup,Medium,SMS Blast
+REG00428,Agent Growth Summit 2026,2026-02-12,Paolo Rivera,paolo.rivera.378@events.example,09731-104-138,Baguio,Confirmed,No,,Referrals,Low,Partner Referral
+REG00429,Broker Partner Mixer,2026-04-22,nina dela cruz a.,  nina.delacruza..287@example.com ,09461375987,taguig,Confirmed,Yes,8:30,Training,High,Email Invite
+REG00430,Agent Growth Summit 2026,2026-02-12,noel gahrcia,noel.garcia.1170@broker.test,639442044359,BAGUIO,Attended,Yes,11:15,Partnerships,,Facebook
+REG00431,Agent Growth Summit 2026,2026-02-12,Bea Cruz,bea.cruz.731@events.example,+63 955 618 6911,Baguio,Registered,No,,CRM Cleanup,,Walk-in
+REG00432,Referral Builder Workshop,2026-03-18,Gela Reyes,  gela.reyes.127@mail.test ,(02) 8793-7113,,No Show,No,,Lead Gen,Low,Partner Referral
+REG00433,Broker Partner Mixer,2026-04-22,enzo reyes,ENZO.REYES.328@EVENTS.EXAMPLE,09958-548-028,Santa Rosa,Registered,No,,Lead Gen,Medium,Walk-in
+REG00434,Broker Partner Mixer,2026-04-22,  Lia Reyes  ,liareyes.293@example.com,09212200043,Baguio,No Show,No,,CRM Cleanup,Low,Walk-in
+REG00435,Broker Partner Mixer,2026-04-22,PAOLO FLORES,  paolo.flores.549@broker.test ,639265632599,davao city,Waitlisted,No,,CRM Cleanup,Medium,Email Invite
+REG00436,Agent Growth Summit 2026,2026-02-12,lia navarro,lia.navarro.728@events.example,09760543128,Bacolod,Attended,Yes,8:15,Referrals,Medium,Email Invite
+REG00437,Agent Growth Summit 2026,2026-02-12,  Mika Navarro  ,mika.navarro.909@example.com,+63 992 332 3179,Pasig,Waitlisted,No,,CRM Cleanup,High,Walk-in
+REG00438,Agent Growth Summit 2026,2026-02-12,  Noel Rivera  ,NOEL.RIVERA.356@EXAMPLE.COM,09263044596,BAGUIO,Waitlisted,No,,Lead Gen,High,Partner Referral
+REG00439,Broker Partner Mixer,2026-04-22,Gela Cruz,gelacruz.171@mail.test,09517-392-051,SANTA ROSA,Registered,No,,Partnerships,Low,Email Invite
+REG00440,Referral Builder Workshop,2026-03-18,Nina Garcia,nina.garcia.967@broker.test,09973879047,SAN FERNANDO,Waitlisted,No,,Partnerships,,Facebook
+REG00441,Agent Growth Summit 2026,2026-02-12,Mara Cruz,mara.cruz.1134@broker.test,+63 930 873 6614,bacolod,Cancelled,No,,Partnerships,High,Partner Referral
+REG00442,Referral Builder Workshop,2026-03-18,GELA CRUZ R.,gela.cruzr..652@mail.test,+63 911 547 3082,angeles,No Show,No,,Referrals,Low,SMS Blast
+REG00443,Digital Lead Gen Masterclass,2026-05-16,IRIS (MHAY) CRUZ R.,iris(mhay).cruzr..210@property.invalid,9755463,San Fernando,Cancelled,No,,Partnerships,,SMS Blast
+REG00444,Agent Growth Summit 2026,2026-02-12,Mika Mendoza,mika.mendoza.64@mail.test,639517387534,  Cebu City  ,Confirmed,No,,CRM Cleanup,,Email Invite
+REG00445,Agent Growth Summit 2026,2026-02-12,enzo torres,enzo.torres.141@events.example,,Angeles,Confirmed,Yes,10:15,CRM Cleanup,,Partner Referral
+REG00446,Broker Partner Mixer,2026-04-22,RAMON REYES,RAMON.REYES.1084@PROPERTY.INVALID,+63 952 510 8254,BAGUIO,Registered,No,,CRM Cleanup,Low,SMS Blast
+REG00447,Digital Lead Gen Masterclass,2026-05-16,marco torres,marco.torres.991@mail.test,09781975351,PASIG,Registered,No,,Training,,Facebook
+REG00448,Broker Partner Mixer,2026-04-22,Jose Villanueva,jose.villanueva.651@property.invalid,639485023271,QUEZON CITY,Confirmed,Yes,10:30,Training,Low,Facebook
+REG00449,Agent Growth Summit 2026,2026-02-12,  Bea Ramos  ,  bea.ramos.1189@mail.test ,09923125729,Quezon City,Attended,No,,Lead Gen,Medium,Walk-in
+REG00450,Agent Growth Summit 2026,2026-02-12,  Lia Reyes  ,liareyes.293@example.com,09212200043,Baguio,Waitlisted,No,,Training,Low,Facebook
+REG00451,Digital Lead Gen Masterclass,2026-05-16,  Marco Cruz  ,marcocruz.486@mail.test,09270-159-816,  Cebu City  ,Confirmed,No,,Partnerships,Low,SMS Blast
+REG00452,Digital Lead Gen Masterclass,2026-05-16,ANA (CJ) MENDOZA,ana(cj).mendoza.528@property.invalid,639569728938,Quezon City,No Show,No,,Referrals,Low,SMS Blast
+REG00453,Digital Lead Gen Masterclass,2026-05-16,Marco Cruz,marco.cruz.200@events.example,09722034520,imus,No Show,No,,Lead Gen,High,Walk-in
+REG00454,Agent Growth Summit 2026,2026-02-12,enzo garcia,enzo.garcia.890@broker.test,09365922920,Iloilo City,Attended,Yes,9:30,CRM Cleanup,High,Walk-in
+REG00455,Agent Growth Summit 2026,2026-02-12,Ana Dela Cruz,ana.delacruz.845@mail.test,639314798425,Taguig,Cancelled,No,,Partnerships,Low,Partner Referral
+REG00456,Agent Growth Summit 2026,2026-02-12,ana bautista,ana.bautista.1069@example.com,09729-860-899,,Confirmed,No,,Partnerships,High,Partner Referral
+REG00457,Broker Partner Mixer,2026-04-22,Jose (Jun) Flores A.,jose(jun).floresa..1206@events.example,639787584976,Taguig,Registered,No,,Partnerships,High,Partner Referral
+REG00458,Agent Growth Summit 2026,2026-02-12,  Bea Villanueva  ,BEA.VILLANUEVA.1055@EXAMPLE.COM,(02) 8191-7885,taguig,Confirmed,Yes,9:30,CRM Cleanup,Medium,Email Invite
+REG00459,Referral Builder Workshop,2026-03-18,NOEL CASTILLO A.,noel.castilloa..11@example.com,639381959951,Angeles,Cancelled,No,,Lead Gen,,Partner Referral
+REG00460,Referral Builder Workshop,2026-03-18,MARA CASTILLO,MARA.CASTILLO.148@EXAMPLE.COM,09762471268,  Makati  ,Confirmed,Yes,10:30,Lead Gen,,Facebook
+REG00461,Broker Partner Mixer,2026-04-22,kaye castillo,  kaye.castillo.722@mail.test ,9611377,Mandaue,No Show,No,,Lead Gen,High,Partner Referral
+REG00462,Referral Builder Workshop,2026-03-18,jose reyes,  jose.reyes.283@example.com ,09748438973,mandaue,Waitlisted,No,,Training,High,Facebook
+REG00463,Broker Partner Mixer,2026-04-22,jose bautista,jose.bautista.299@example.com,639267951149,  Davao City  ,Attended,Yes,8:45,Referrals,Medium,SMS Blast
+REG00464,Digital Lead Gen Masterclass,2026-05-16,Marco Dela Cruz,marco.delacruz.614@mail.test,09253-068-224,San Fernando,Attended,Yes,8:00,Training,Medium,Walk-in
+REG00465,Digital Lead Gen Masterclass,2026-05-16,  Mara Navarro  ,mara.navarro.292@broker.test,+63 922 575 0012,PASIG,No Show,No,,CRM Cleanup,,Email Invite
+REG00466,Referral Builder Workshop,2026-03-18,LIA CASTILLO,lia.castillo.650@mail.test,+63 919 398 9710,  Santa Rosa  ,Registered,No,,Partnerships,Low,Partner Referral
+REG00467,Broker Partner Mixer,2026-04-22,PAOLO (MHAY) SANTOS,paolo(mhay).santos.599@broker.test,639373858069,San Fernando,No Show,No,,Partnerships,,Partner Referral
+REG00468,Broker Partner Mixer,2026-04-22,lia (jun) ramos,lia(jun).ramos.1044@events.example,(02) 8141-8014,Iloilo City,Waitlisted,No,,Training,Low,Partner Referral
+REG00469,Referral Builder Workshop,2026-03-18,Dina Bautista,dina.bautista.553@events.example,09278-301-403,bacolod,Cancelled,No,,Lead Gen,Low,Facebook
+REG00470,Agent Growth Summit 2026,2026-02-12,RAFA CASTILLO,,09263775509,CAGAYAN DE ORO,No Show,No,,Lead Gen,Low,SMS Blast
+REG00471,Referral Builder Workshop,2026-03-18,Mika Navarro R.,mika.navarror..130@broker.test,09399-717-100,ILOILO CITY,Cancelled,No,,Partnerships,High,Walk-in
+REG00472,Referral Builder Workshop,2026-03-18,  Mara Aquino  ,mara.aquino.1062@mail.test,639439695462,Quezon City,Attended,Yes,8:15,Training,Low,Facebook
+REG00473,Agent Growth Summit 2026,2026-02-12,IRIS RIVERA,iris.rivera.332@example.com,639602406632,angeles,Cancelled,No,,Referrals,Medium,Facebook
+REG00474,Broker Partner Mixer,2026-04-22,Jose Mendoza,jose.mendoza.324@events.example,09860-561-434,Mandaue,Confirmed,Yes,9:45,CRM Cleanup,High,Walk-in
+REG00475,Agent Growth Summit 2026,2026-02-12,Jose Garcia,,09559-952-261,ILOILO CITY,Attended,No,,Training,High,Facebook
+REG00476,Referral Builder Workshop,2026-03-18,Iris Flores,iris.flores.479@events.example,+63 946 761 8939,Cebu City,Attended,No,,Training,High,Facebook
+REG00477,Referral Builder Workshop,2026-03-18,Mara Castillo,mara.castillo.562example.com,09870894212,DAVAO CITY,Registered,No,,Partnerships,,SMS Blast
+REG00478,Agent Growth Summit 2026,2026-02-12,Toni Villanueva,toni.villanueva.136@property.invalid,639634360706,Imus,No Show,No,,Training,Medium,Email Invite
+REG00479,Referral Builder Workshop,2026-03-18,  Luis Mendoza A.  ,LUIS.MENDOZAA..507@EVENTS.EXAMPLE,09435-713-347,San Fernando,Attended,No,,CRM Cleanup,High,Email Invite
+REG00480,Digital Lead Gen Masterclass,2026-05-16,JOSE (MHAY) MENDOZA,jose(mhay).mendoza.514@broker.test,639915959994,Imus,No Show,No,,Partnerships,,Partner Referral
+REG00481,Referral Builder Workshop,2026-03-18,Gela Ramos,gela.ramos.1122@events.example,639408094002,Quezon City,No Show,No,,Lead Gen,High,Email Invite
+REG00482,Broker Partner Mixer,2026-04-22,Kaye Castillo,KAYE.CASTILLO.436@PROPERTY.INVALID,09131960636,Baguio,Registered,No,,Partnerships,High,Walk-in
+REG00483,Digital Lead Gen Masterclass,2026-05-16,Marco Castillo,  marco.castillo.874@mail.test ,639688932794,  Mandaue  ,Registered,No,,Training,Low,Partner Referral
+REG00484,Broker Partner Mixer,2026-04-22,Paholo Villanueva A.,paolo.villanuevaa..138@example.com,09424-912-703,baguio,Cancelled,No,,CRM Cleanup,Low,Email Invite
+REG00485,Digital Lead Gen Masterclass,2026-05-16,ana santos,ana.santos.753@mail.test,+63 912 563 4223,Pasig,Attended,No,,Lead Gen,Low,SMS Blast
+REG00486,Digital Lead Gen Masterclass,2026-05-16,  Mara Rivera  ,mara.rivera.666@events.example,639606332286,Davao City,Waitlisted,No,,Partnerships,Medium,Walk-in
+REG00487,Broker Partner Mixer,2026-04-22,Jose Santos,  jose.santos.159@example.com ,+63 997 162 4889,Iloilo City,Confirmed,Yes,10:30,Partnerships,,Partner Referral
+REG00488,Broker Partner Mixer,2026-04-22,Iris Rivera,,09124011964,  Taguig  ,Attended,No,,Training,Medium,Walk-in
+REG00489,Digital Lead Gen Masterclass,2026-05-16,  Paolo Ramos  ,paolo.ramos.771@property.invalid,+63 918 588 6371,makati,Confirmed,No,,Referrals,Medium,Partner Referral
+REG00490,Referral Builder Workshop,2026-03-18,mika (jun) cruz,  mika(jun).cruz.576@example.com ,,CEBU CITY,Confirmed,No,,Referrals,,Email Invite
+REG00491,Referral Builder Workshop,2026-03-18,Mika Rivera,mika.rivera.353@example.com,639607150723,Davao City,No Show,No,,Training,High,Walk-in
+REG00492,Agent Growth Summit 2026,2026-02-12,CARLO DELA CRUZ,carlo.delacruz.938@example.com,+63 945 603 8568,Davao City,Cancelled,No,,Partnerships,,Facebook
+REG00493,Agent Growth Summit 2026,2026-02-12,Mahra Rivera,mara.rivera.589@example.com,+63 950 401 4216,Cagayan de Oro,Cancelled,No,,Lead Gen,Medium,Facebook
+REG00494,Referral Builder Workshop,2026-03-18,Luis Cruz,LUIS.CRUZ.1393@EXAMPLE.COM,09925475286,CAGAYAN DE ORO,Registered,No,,Partnerships,,Walk-in
+REG00495,Referral Builder Workshop,2026-03-18,Rafa Torres,rafa.torres.203@broker.test,(02) 8233-2287,SAN FERNANDO,Confirmed,No,,Training,,Partner Referral
+REG00496,Agent Growth Summit 2026,2026-02-12,Iris Ramos,iris.ramos.592events.example,9988027,Quezon City,No Show,No,,Partnerships,High,Facebook
+REG00497,Agent Growth Summit 2026,2026-02-12,Ramon Santos,  ramon.santos.665@property.invalid ,+63 940 638 0035,bacolod,Attended,Yes,8:15,CRM Cleanup,Medium,SMS Blast
+REG00498,Digital Lead Gen Masterclass,2026-05-16,ana santos,ana.santos.196@broker.test,+63 940 438 1566,BACOLOD,No Show,No,,Referrals,,Facebook
+REG00499,Referral Builder Workshop,2026-03-18,Ramon Dela Cruz,test@test.com,09438741851,BACOLOD,Waitlisted,No,,Referrals,High,Email Invite
+REG00500,Referral Builder Workshop,2026-03-18,Ramon Rivera,ramon.rivera.1049@broker.test,639942331909,Santa Rosa,Registered,No,,Training,Low,SMS Blast
+REG00501,Broker Partner Mixer,2026-04-22,Mara Navarro,mara.navarro.439@mail.test,+63 973 414 5459,Imus,Registered,No,,Referrals,Low,Partner Referral
+REG00502,Agent Growth Summit 2026,2026-02-12,Iris Cahstillo,iris.castillo.498@events.example,call office,Imus,Waitlisted,No,,Training,Medium,Partner Referral
+REG00503,Agent Growth Summit 2026,2026-02-12,Toni Villanueva,toni.villanueva.644@property.invalid,09819-219-954,Makati,Registered,No,,Lead Gen,Low,Partner Referral
+REG00504,Digital Lead Gen Masterclass,2026-05-16,Paolo Aquino,paolo.aquino.97@mail.test,639613380237,  Bacolod  ,Confirmed,Yes,9:30,Partnerships,,SMS Blast
+REG00505,Broker Partner Mixer,2026-04-22,Gela Flores,gelaflores.585@example.com,639183141715,San Fernando,Cancelled,No,,Lead Gen,Low,Facebook
+REG00506,Broker Partner Mixer,2026-04-22,Enzo Mendoza,enzo.mendoza.1215@events.example,9865299,ILOILO CITY,Waitlisted,No,,CRM Cleanup,,SMS Blast
+REG00507,Agent Growth Summit 2026,2026-02-12,Mara Reyes,  mara.reyes.157@mail.test ,09196158927,Santa Rosa,No Show,No,,Lead Gen,,Walk-in
+REG00508,Broker Partner Mixer,2026-04-22,  Ana (Bong) Reyes  ,ana(bong).reyes.420@events.example,09335173610,Taguig,Attended,Yes,11:15,Partnerships,High,Email Invite
+REG00509,Broker Partner Mixer,2026-04-22,Kaye Castillo,kaye.castillo.411@example.com,9759330,bacolod,Confirmed,Yes,8:00,CRM Cleanup,Low,Partner Referral
+REG00510,Agent Growth Summit 2026,2026-02-12,NINA RIVERA,  nina.rivera.1223@mail.test ,+63 958 278 9393,Quezon City,Waitlisted,No,,CRM Cleanup,,Email Invite
+REG00511,Agent Growth Summit 2026,2026-02-12,Rafa Santos,rafa.santos.478@example.com,(02) 8323-5530,Pasig,No Show,No,,CRM Cleanup,High,Walk-in
+REG00512,Agent Growth Summit 2026,2026-02-12,Enzo Torres,enzo.torres.515@example.com,+63 990 396 5595,cebu city,No Show,No,,Referrals,Low,Facebook
+REG00513,Digital Lead Gen Masterclass,2026-05-16,Kahye (Jun) Bautista,  kaye(jun).bautista.742@property.invalid ,+63 919 878 7996,Davao City,No Show,No,,Referrals,Medium,Partner Referral
+REG00514,Agent Growth Summit 2026,2026-02-12,paolo cruz,paolo.cruz.986@mail.test,+63 914 942 3726,  Imus  ,Waitlisted,No,,Referrals,Low,Partner Referral
+REG00515,Agent Growth Summit 2026,2026-02-12,Ana Castillo,ANA.CASTILLO.1119@PROPERTY.INVALID,09173-061-709,Angeles,Attended,Yes,11:15,Lead Gen,Low,Walk-in
+REG00516,Referral Builder Workshop,2026-03-18,Mara (CJ) Flores M.,mara(cj).floresm..448@mail.test,09967-101-498,Imus,No Show,No,,Lead Gen,High,SMS Blast
+REG00517,Digital Lead Gen Masterclass,2026-05-16,NOEL (CJ) RIVERA,  noel(cj).rivera.179@mail.test ,+63 994 463 2239,Cagayan de Oro,Confirmed,No,,Training,Medium,Walk-in
+REG00518,Agent Growth Summit 2026,2026-02-12,NINA RIVERA,nina.rivera.391@events.example,9267301,Angeles,Cancelled,No,,CRM Cleanup,High,SMS Blast
+REG00519,Agent Growth Summit 2026,2026-02-12,Nina Garcia,nina.garcia.967@broker.test,09973879047,SAN FERNANDO,No Show,No,,Training,Medium,Facebook
+REG00520,Agent Growth Summit 2026,2026-02-12,Jose Villahnueva,jose.villanueva.651@property.invalid,+63 957 229 0418,QUEZON CITY,No Show,No,,Lead Gen,,Facebook
+REG00521,Agent Growth Summit 2026,2026-02-12,Iris Cahstillo,iris.castillo.498@events.example,call office,Imus,Confirmed,No,,Training,Medium,Partner Referral
+REG00522,Referral Builder Workshop,2026-03-18,Dina Cruz,dina.cruz.237@property.invalid,639322284397,Imus,Waitlisted,No,,Referrals,High,Email Invite
+REG00523,Agent Growth Summit 2026,2026-02-12,  Beah Bautista  ,BEA.BAUTISTA.726@BROKER.TEST,+63 956 989 7129,imus,Attended,Yes,11:30,Partnerships,Low,SMS Blast
+REG00524,Digital Lead Gen Masterclass,2026-05-16,  Paolo Ramos  ,paolo.ramos.771@property.invalid,+63 918 588 6371,makati,Registered,No,,Referrals,Medium,Partner Referral
+REG00525,Digital Lead Gen Masterclass,2026-05-16,Toni Mendoza,toni.mendoza.101@mail.test,09402772011,Makati,Waitlisted,No,,Referrals,,SMS Blast
+REG00526,Agent Growth Summit 2026,2026-02-12,noel garcia,noel.garcia.1170@broker.test,639700914230,BAGUIO,Registered,No,,Training,Low,Facebook
+REG00527,Agent Growth Summit 2026,2026-02-12,Carlo Torres,,,  San Fernando  ,Cancelled,No,,Training,Low,SMS Blast
+REG00528,Broker Partner Mixer,2026-04-22,Jose Santos,  jose.santos.159@example.com ,+63 997 162 4889,Iloilo City,Confirmed,Yes,10:30,Partnerships,,Partner Referral
+REG00529,Agent Growth Summit 2026,2026-02-12,Bea Flores,bea.flores.572@mail.test,09668409032,Iloilo City,No Show,No,,CRM Cleanup,High,SMS Blast
+REG00530,Digital Lead Gen Masterclass,2026-05-16,Marco (Bong) Bautista,marco(bong).bautista.108@events.example,09716056718,Quezon City,Waitlisted,No,,Training,Medium,Walk-in
+REG00531,Referral Builder Workshop,2026-03-18,Ramon Rivera,ramon.rivera.1049@broker.test,639942331909,Santa Rosa,Registered,No,,Training,Low,SMS Blast
+REG00532,Digital Lead Gen Masterclass,2026-05-16,  Bea Aquino  ,BEA.AQUINO.45@EVENTS.EXAMPLE,(02) 8402-2657,Baguio,Registered,No,,Referrals,Low,Facebook
+REG00533,Broker Partner Mixer,2026-04-22,LIA CRUZ,lia.cruz.655@property.invalid,09578191365,Imus,Confirmed,No,,Referrals,Low,SMS Blast
+REG00534,Digital Lead Gen Masterclass,2026-05-16,luis castillo,LUIS.CASTILLO.1047@MAIL.TEST,09298515617,Taguig,Registered,No,,Lead Gen,Medium,Walk-in
+REG00535,Agent Growth Summit 2026,2026-02-12,  Beah Bautista  ,BEA.BAUTISTA.726@BROKER.TEST,+63 956 989 7129,imus,Confirmed,Yes,11:30,Partnerships,Low,SMS Blast
+REG00536,Referral Builder Workshop,2026-03-18,Mara (CJ) Flores M.,mara(cj).floresm..448@mail.test,09967-101-498,Imus,No Show,No,,Lead Gen,High,SMS Blast
+REG00537,Broker Partner Mixer,2026-04-22,Bea Mendoza,BEA.MENDOZA.977@EVENTS.EXAMPLE,+63 999 994 8047,taguig,Registered,No,,Referrals,High,Partner Referral
+REG00538,Agent Growth Summit 2026,2026-02-12,Cahrlo Dela Cruz,carlo.delacruz.541@broker.test,639100733116,davao city,Registered,No,,Referrals,,Walk-in
+REG00539,Digital Lead Gen Masterclass,2026-05-16,noel reyes,noel.reyes.1188@example.com,+63 928 351 9078,Bacolod,Confirmed,No,,CRM Cleanup,High,Walk-in
+REG00540,Referral Builder Workshop,2026-03-18,Ramon Dela Cruz,test@test.com,09438741851,BACOLOD,Registered,No,,Referrals,High,Email Invite
+REG00541,Agent Growth Summit 2026,2026-02-12,  Nina Mendoza  ,  nina.mendoza.1126@broker.test ,+63 920 211 2636,TAGUIG,Registered,No,,CRM Cleanup,Low,Email Invite
+REG00542,Referral Builder Workshop,2026-03-18,Toni Ramos,toni.ramos.533@mail.test,09689-855-013,  Cebu City  ,Registered,Yes,10:15,CRM Cleanup,,Walk-in
+REG00543,Referral Builder Workshop,2026-03-18,Mara (CJ) Flores M.,mara(cj).floresm..448@mail.test,09967-101-498,Imus,Confirmed,No,,Lead Gen,High,SMS Blast
+REG00544,Digital Lead Gen Masterclass,2026-05-16,  Gela Torres  ,gela.torres.707@example.com,09612894977,Davao City,No Show,No,,Training,,Facebook
+REG00545,Digital Lead Gen Masterclass,2026-05-16,ana santos,ana.santos.753@mail.test,+63 912 563 4223,Pasig,Attended,No,,Lead Gen,Low,SMS Blast
+REG00546,Referral Builder Workshop,2026-03-18,LIA CASTILLO,lia.castillo.650@mail.test,+63 919 398 9710,  Santa Rosa  ,Confirmed,No,,Partnerships,Low,Partner Referral
+REG00547,Agent Growth Summit 2026,2026-02-12,MARCO GARCIA,marco.garcia.1143@broker.test,09609610743,Angeles,Registered,Yes,10:00,Referrals,Medium,Partner Referral
+REG00548,Digital Lead Gen Masterclass,2026-05-16,  Paolo Ramos  ,paolo.ramos.771@property.invalid,+63 918 588 6371,makati,Confirmed,No,,Referrals,Medium,Partner Referral
+REG00549,Agent Growth Summit 2026,2026-02-12,MIKA CRUZ,  mika.cruz.758@property.invalid ,09750-390-758,San Fernando,Registered,No,,Training,,Email Invite
+REG00550,Broker Partner Mixer,2026-04-22,Noel Dela Cruz,noel.delacruz.71@events.example,639961267711,cebu city,Confirmed,Yes,11:15,CRM Cleanup,Low,Email Invite
+REG00551,Digital Lead Gen Masterclass,2026-05-16,Luis (CJ) Ramos,luis.ramos.1402@broker.test,+63 924 428 0147,Pasig,Confirmed,No,,Lead Gen,,SMS Blast
+REG00552,Agent Growth Summit 2026,2026-02-12,PAOLO DELA CRUZ,paolo.delacruz.372@example.com,09205716412,  Santa Rosa  ,Cancelled,No,,Partnerships,High,Partner Referral
+REG00553,Referral Builder Workshop,2026-03-18,Dina Cruz,dina.cruz.237@property.invalid,639322284397,Imus,Registered,No,,Referrals,High,Email Invite
+REG00554,Referral Builder Workshop,2026-03-18,ramon reyes,ramon.reyes.414@example.com,09371-289-064,TAGUIG,Confirmed,No,,Training,Low,SMS Blast
+REG00555,Broker Partner Mixer,2026-04-22,Mika Santos,  mika.santos.611@events.example ,639635925731,  Angeles  ,Registered,No,,Training,Medium,Partner Referral
+REG00556,Digital Lead Gen Masterclass,2026-05-16,Rafa Cruz,rafacruz.1102@broker.test,639855896682,Baguio,Confirmed,No,,Training,Low,SMS Blast
+REG00557,Agent Growth Summit 2026,2026-02-12,Mahra Rivera,mara.rivera.589@example.com,+63 950 401 4216,Cagayan de Oro,Cancelled,No,,Lead Gen,Medium,Facebook
+REG00558,Broker Partner Mixer,2026-04-22,LIA CRUZ,lia.cruz.655@property.invalid,09578191365,Imus,Registered,No,,Referrals,Low,SMS Blast
+REG00559,Digital Lead Gen Masterclass,2026-05-16,  Gela Torres  ,gela.torres.707@example.com,09612894977,Davao City,No Show,No,,Training,,Facebook
+REG00560,Agent Growth Summit 2026,2026-02-12,  Dina Dela Cruz M.  ,dina.delacruzm..630@events.example,9240675,imus,Confirmed,No,,CRM Cleanup,Low,Partner Referral
+REG00561,Agent Growth Summit 2026,2026-02-12,Luis Aquino,,+63 998 346 1101,Cagayan de Oro,Registered,No,,Partnerships,Low,SMS Blast
+REG00562,Referral Builder Workshop,2026-03-18,ramon reyes,ramon.reyes.414@example.com,09371-289-064,TAGUIG,Confirmed,No,,Training,Low,SMS Blast
+REG00563,Digital Lead Gen Masterclass,2026-05-16,mara ramos,MARA.RAMOS.1211@MAIL.TEST,639123949361,Imus,Registered,No,,CRM Cleanup,Low,Facebook
+REG00564,Digital Lead Gen Masterclass,2026-05-16,KAYE AQUINO,KAYE.AQUINO.359@MAIL.TEST,+63 932 121 5499,Imus,Registered,No,,Training,,Partner Referral
+REG00565,Referral Builder Workshop,2026-03-18,NOEL CASTILLO A.,noel.castilloa..11@example.com,639381959951,Angeles,Cancelled,No,,Lead Gen,,Partner Referral
+REG00566,Digital Lead Gen Masterclass,2026-05-16,Marco (Bong) Bautista,marco(bong).bautista.108@events.example,09716056718,Quezon City,Registered,No,,Training,Medium,Walk-in
+REG00567,Broker Partner Mixer,2026-04-22,ana flores,ana.flores.1198@events.example,(02) 8769-1734,ILOILO CITY,Confirmed,No,,Training,,Facebook
+REG00568,Agent Growth Summit 2026,2026-02-12,noel santos,noel.santos.618@mail.test,(02) 8573-4973,Cebu City,Registered,No,,Referrals,Low,Partner Referral
+REG00569,Digital Lead Gen Masterclass,2026-05-16,mara rivera,mara.rivera.807@mail.test,09637861257,angeles,Registered,No,,Lead Gen,Low,SMS Blast
+REG00570,Referral Builder Workshop,2026-03-18,Gela Reyes,  gela.reyes.127@mail.test ,(02) 8793-7113,,No Show,No,,Lead Gen,Low,Partner Referral
+REG00571,Agent Growth Summit 2026,2026-02-12,Bea Flores,bea.flores.572@mail.test,09668409032,Iloilo City,No Show,No,,CRM Cleanup,High,SMS Blast
+REG00572,Referral Builder Workshop,2026-03-18,luis dela cruz,luis.delacruz.971@mail.test,09963-729-781,  Baguio  ,Registered,No,,Training,,Email Invite
+REG00573,Referral Builder Workshop,2026-03-18,CARLO (CJ) MENDOZA,carlo(cj).mendoza.483@mail.test,,Cebu City,Registered,No,,Lead Gen,,Walk-in
+REG00574,Agent Growth Summit 2026,2026-02-12,  Lia Reyes  ,liareyes.293@example.com,09212200043,Baguio,Registered,No,,Training,Low,Facebook

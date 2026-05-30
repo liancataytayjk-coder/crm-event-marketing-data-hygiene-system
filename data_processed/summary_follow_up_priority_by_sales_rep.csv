@@ -1,0 +1,20 @@
+follow_up_owner,follow_up_priority,registrations
+Ops Review,Manual Review,53
+Rep A,High,20
+Rep A,Low,42
+Rep A,Medium,17
+Rep B,High,19
+Rep B,Low,36
+Rep B,Medium,21
+Rep C,High,15
+Rep C,Low,44
+Rep C,Medium,14
+Rep D,High,13
+Rep D,Low,41
+Rep D,Medium,12
+Rep E,High,12
+Rep E,Low,40
+Rep E,Medium,22
+Rep F,High,19
+Rep F,Low,50
+Rep F,Medium,22

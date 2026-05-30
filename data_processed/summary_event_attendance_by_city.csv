@@ -1,0 +1,33 @@
+city,attended_flag,registrations
+,No,17
+,Yes,1
+Angeles,No,21
+Angeles,Yes,9
+Bacolod,No,16
+Bacolod,Yes,10
+Baguio,No,32
+Baguio,Yes,6
+Cagayan De Oro,No,30
+Cagayan De Oro,Yes,4
+Cebu City,No,31
+Cebu City,Yes,6
+Davao City,No,29
+Davao City,Yes,5
+Iloilo City,No,22
+Iloilo City,Yes,9
+Imus,No,34
+Imus,Yes,7
+Makati,No,23
+Makati,Yes,6
+Mandaue,No,24
+Mandaue,Yes,10
+Pasig,No,22
+Pasig,Yes,7
+Quezon City,No,23
+Quezon City,Yes,6
+San Fernando,No,28
+San Fernando,Yes,7
+Santa Rosa,No,28
+Santa Rosa,Yes,7
+Taguig,No,25
+Taguig,Yes,7

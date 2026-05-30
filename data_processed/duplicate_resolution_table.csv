@@ -1,0 +1,1501 @@
+original_contact_id,possible_duplicate_group_id,duplicate_match_type,email_match_flag,phone_match_flag,name_city_match_flag,record_completeness_score,latest_update_flag,keep_or_remove,duplicate_resolution_reason
+CRM00001,DUP0249,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00002,DUP0317,Unique,False,False,False,6,True,Keep,Unique record
+CRM00003,DUP0582,Unique,False,False,False,8,True,Keep,Unique record
+CRM00004,DUP0654,Unique,False,False,False,7,True,Keep,Unique record
+CRM00005,DUP0212,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00006,DUP0813,Unique,False,False,False,4,True,Keep,Unique record
+CRM00007,DUP0883,Unique,False,False,False,8,True,Keep,Unique record
+CRM00008,DUP0106,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00009,DUP1033,Unique,False,False,False,4,True,Keep,Unique record
+CRM00010,DUP1110,Unique,False,False,False,6,True,Keep,Unique record
+CRM00011,DUP0280,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00012,DUP0073,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00013,DUP0462,Unique,False,False,False,6,True,Keep,Unique record
+CRM00014,DUP0511,Unique,False,False,False,7,True,Keep,Unique record
+CRM00015,DUP0017,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00016,DUP0235,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00017,DUP0549,Unique,False,False,False,6,True,Keep,Unique record
+CRM00018,DUP0558,Unique,False,False,False,3,True,Keep,Unique record
+CRM00019,DUP0567,Unique,False,False,False,7,True,Keep,Unique record
+CRM00020,DUP0575,Unique,False,False,False,6,True,Keep,Unique record
+CRM00021,DUP0309,Exact phone match,False,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00022,DUP0239,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00023,DUP0597,Unique,False,False,False,7,True,Keep,Unique record
+CRM00024,DUP0605,Unique,False,False,False,6,True,Keep,Unique record
+CRM00025,DUP0247,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00026,DUP0194,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00027,DUP0626,Unique,False,False,False,7,True,Keep,Unique record
+CRM00028,DUP0176,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00029,DUP0115,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00030,DUP0647,Unique,False,False,False,7,True,Keep,Unique record
+CRM00031,DUP0655,Unique,False,False,False,7,True,Keep,Unique record
+CRM00032,DUP0179,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00033,DUP0671,Unique,False,False,False,8,True,Keep,Unique record
+CRM00034,DUP0039,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00035,DUP0684,Unique,False,False,False,6,True,Keep,Unique record
+CRM00036,DUP0694,Unique,False,False,False,7,True,Keep,Unique record
+CRM00037,DUP0145,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00038,DUP0070,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00039,DUP0713,Unique,False,False,False,7,True,Keep,Unique record
+CRM00040,DUP0720,Unique,False,False,False,6,True,Keep,Unique record
+CRM00041,DUP0729,Unique,False,False,False,7,True,Keep,Unique record
+CRM00042,DUP0739,Unique,False,False,False,7,True,Keep,Unique record
+CRM00043,DUP0748,Unique,False,False,False,7,True,Keep,Unique record
+CRM00044,DUP0756,Unique,False,False,False,6,True,Keep,Unique record
+CRM00045,DUP0044,Exact email match,True,False,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00046,DUP0770,Unique,False,False,False,6,True,Keep,Unique record
+CRM00047,DUP0781,Unique,False,False,False,7,True,Keep,Unique record
+CRM00048,DUP0089,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00049,DUP0796,Unique,False,False,False,5,True,Keep,Unique record
+CRM00050,DUP0805,Unique,False,False,False,5,True,Keep,Unique record
+CRM00051,DUP0195,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00052,DUP0820,Unique,False,False,False,7,True,Keep,Unique record
+CRM00053,DUP0275,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00054,DUP0064,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00055,DUP0842,Unique,False,False,False,6,True,Keep,Unique record
+CRM00056,DUP0850,Unique,False,False,False,6,True,Keep,Unique record
+CRM00057,DUP0272,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00058,DUP0866,Unique,False,False,False,6,True,Keep,Unique record
+CRM00059,DUP0872,Unique,False,False,False,7,True,Keep,Unique record
+CRM00060,DUP0278,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00061,DUP0884,Unique,False,False,False,5,True,Keep,Unique record
+CRM00062,DUP0888,Unique,False,False,False,7,True,Keep,Unique record
+CRM00063,DUP0894,Unique,False,False,False,5,True,Keep,Unique record
+CRM00064,DUP0028,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00065,DUP0912,Unique,False,False,False,8,True,Keep,Unique record
+CRM00066,DUP0917,Unique,False,False,False,7,True,Keep,Unique record
+CRM00067,DUP0925,Unique,False,False,False,5,True,Keep,Unique record
+CRM00068,DUP0930,Unique,False,False,False,4,True,Keep,Unique record
+CRM00069,DUP0936,Unique,False,False,False,8,True,Keep,Unique record
+CRM00070,DUP0943,Unique,False,False,False,7,True,Keep,Unique record
+CRM00071,DUP0068,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00072,DUP0961,Unique,False,False,False,6,True,Keep,Unique record
+CRM00073,DUP0185,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00074,DUP0979,Unique,False,False,False,7,True,Keep,Unique record
+CRM00075,DUP0985,Unique,False,False,False,7,True,Keep,Unique record
+CRM00076,DUP0991,Unique,False,False,False,3,True,Keep,Unique record
+CRM00077,DUP0122,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00078,DUP1007,Unique,False,False,False,8,True,Keep,Unique record
+CRM00079,DUP1016,Unique,False,False,False,8,True,Keep,Unique record
+CRM00080,DUP1025,Unique,False,False,False,8,True,Keep,Unique record
+CRM00081,DUP1034,Unique,False,False,False,6,True,Keep,Unique record
+CRM00082,DUP1042,Unique,False,False,False,5,True,Keep,Unique record
+CRM00083,DUP1049,Unique,False,False,False,7,True,Keep,Unique record
+CRM00084,DUP1057,Unique,False,False,False,6,True,Keep,Unique record
+CRM00085,DUP0233,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00086,DUP0239,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00087,DUP0176,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00088,DUP1084,Unique,False,False,False,7,True,Keep,Unique record
+CRM00089,DUP1093,Unique,False,False,False,6,True,Keep,Unique record
+CRM00090,DUP1101,Unique,False,False,False,8,True,Keep,Unique record
+CRM00091,DUP1111,Unique,False,False,False,8,True,Keep,Unique record
+CRM00092,DUP1120,Unique,False,False,False,7,True,Keep,Unique record
+CRM00093,DUP1128,Unique,False,False,False,6,True,Keep,Unique record
+CRM00094,DUP1137,Unique,False,False,False,5,True,Keep,Unique record
+CRM00095,DUP0230,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00096,DUP0205,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00097,DUP0231,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00098,DUP1164,Unique,False,False,False,6,True,Keep,Unique record
+CRM00099,DUP1170,Unique,False,False,False,6,True,Keep,Unique record
+CRM00100,DUP0252,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00101,DUP0253,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00102,DUP0325,Unique,False,False,False,5,True,Keep,Unique record
+CRM00103,DUP0333,Unique,False,False,False,6,True,Keep,Unique record
+CRM00104,DUP0340,Unique,False,False,False,6,True,Keep,Unique record
+CRM00105,DUP0347,Unique,False,False,False,7,True,Keep,Unique record
+CRM00106,DUP0240,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00107,DUP0117,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00108,DUP0373,Unique,False,False,False,7,True,Keep,Unique record
+CRM00109,DUP0381,Unique,False,False,False,5,True,Keep,Unique record
+CRM00110,DUP0138,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00111,DUP0140,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00112,DUP0295,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00113,DUP0200,Fuzzy name + city match,False,False,True,4,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00114,DUP0411,Unique,False,False,False,7,True,Keep,Unique record
+CRM00115,DUP0419,Unique,False,False,False,6,True,Keep,Unique record
+CRM00116,DUP0426,Unique,False,False,False,7,True,Keep,Unique record
+CRM00117,DUP0435,Unique,False,False,False,4,True,Keep,Unique record
+CRM00118,DUP0137,Fuzzy name + city match,False,False,True,4,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00119,DUP0228,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00120,DUP0453,Unique,False,False,False,7,True,Keep,Unique record
+CRM00121,DUP0463,Unique,False,False,False,8,True,Keep,Unique record
+CRM00122,DUP0472,Unique,False,False,False,6,True,Keep,Unique record
+CRM00123,DUP0481,Unique,False,False,False,5,True,Keep,Unique record
+CRM00124,DUP0241,Fuzzy name + city match,False,False,True,5,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00125,DUP0011,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00126,DUP0503,Unique,False,False,False,7,True,Keep,Unique record
+CRM00127,DUP0505,Unique,False,False,False,6,True,Keep,Unique record
+CRM00128,DUP0082,Exact email match,True,False,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00129,DUP0118,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00130,DUP0510,Unique,False,False,False,6,True,Keep,Unique record
+CRM00131,DUP0055,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00132,DUP0514,Unique,False,False,False,6,True,Keep,Unique record
+CRM00133,DUP0517,Unique,False,False,False,6,True,Keep,Unique record
+CRM00134,DUP0518,Unique,False,False,False,7,True,Keep,Unique record
+CRM00135,DUP0523,Unique,False,False,False,7,True,Keep,Unique record
+CRM00136,DUP0525,Unique,False,False,False,6,True,Keep,Unique record
+CRM00137,DUP0527,Unique,False,False,False,8,True,Keep,Unique record
+CRM00138,DUP0076,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00139,DUP0227,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00140,DUP0529,Unique,False,False,False,7,True,Keep,Unique record
+CRM00141,DUP0531,Unique,False,False,False,6,True,Keep,Unique record
+CRM00142,DUP0126,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00143,DUP0168,Fuzzy name + city match,False,False,True,4,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00144,DUP0533,Unique,False,False,False,4,True,Keep,Unique record
+CRM00145,DUP0535,Unique,False,False,False,6,True,Keep,Unique record
+CRM00146,DUP0536,Unique,False,False,False,7,True,Keep,Unique record
+CRM00147,DUP0268,Exact phone match,False,True,False,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00148,DUP0539,Unique,False,False,False,8,True,Keep,Unique record
+CRM00149,DUP0154,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00150,DUP0543,Unique,False,False,False,7,True,Keep,Unique record
+CRM00151,DUP0056,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00152,DUP0544,Unique,False,False,False,7,True,Keep,Unique record
+CRM00153,DUP0545,Unique,False,False,False,6,True,Keep,Unique record
+CRM00154,DUP0141,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00155,DUP0546,Unique,False,False,False,7,True,Keep,Unique record
+CRM00156,DUP0547,Unique,False,False,False,6,True,Keep,Unique record
+CRM00157,DUP0021,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00158,DUP0548,Unique,False,False,False,7,True,Keep,Unique record
+CRM00159,DUP0016,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00160,DUP0286,Exact phone match,False,True,False,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00161,DUP0550,Unique,False,False,False,5,True,Keep,Unique record
+CRM00162,DUP0551,Unique,False,False,False,5,True,Keep,Unique record
+CRM00163,DUP0552,Unique,False,False,False,7,True,Keep,Unique record
+CRM00164,DUP0553,Unique,False,False,False,7,True,Keep,Unique record
+CRM00165,DUP0186,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00166,DUP0554,Unique,False,False,False,7,True,Keep,Unique record
+CRM00167,DUP0555,Unique,False,False,False,7,True,Keep,Unique record
+CRM00168,DUP0556,Unique,False,False,False,7,True,Keep,Unique record
+CRM00169,DUP0557,Unique,False,False,False,7,True,Keep,Unique record
+CRM00170,DUP0150,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00171,DUP0559,Unique,False,False,False,8,True,Keep,Unique record
+CRM00172,DUP0560,Unique,False,False,False,8,True,Keep,Unique record
+CRM00173,DUP0561,Unique,False,False,False,7,True,Keep,Unique record
+CRM00174,DUP0562,Unique,False,False,False,7,True,Keep,Unique record
+CRM00175,DUP0563,Unique,False,False,False,6,True,Keep,Unique record
+CRM00176,DUP0564,Unique,False,False,False,6,True,Keep,Unique record
+CRM00177,DUP0565,Unique,False,False,False,7,True,Keep,Unique record
+CRM00178,DUP0225,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00179,DUP0566,Unique,False,False,False,8,True,Keep,Unique record
+CRM00180,DUP0197,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00181,DUP0568,Unique,False,False,False,8,True,Keep,Unique record
+CRM00182,DUP0100,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00183,DUP0569,Unique,False,False,False,6,True,Keep,Unique record
+CRM00184,DUP0095,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00185,DUP0570,Unique,False,False,False,6,True,Keep,Unique record
+CRM00186,DUP0265,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00187,DUP0571,Unique,False,False,False,8,True,Keep,Unique record
+CRM00188,DUP0572,Unique,False,False,False,6,True,Keep,Unique record
+CRM00189,DUP0573,Unique,False,False,False,6,True,Keep,Unique record
+CRM00190,DUP0574,Unique,False,False,False,8,True,Keep,Unique record
+CRM00191,DUP0576,Unique,False,False,False,7,True,Keep,Unique record
+CRM00192,DUP0078,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00193,DUP0253,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00194,DUP0577,Unique,False,False,False,8,True,Keep,Unique record
+CRM00195,DUP0578,Unique,False,False,False,5,True,Keep,Unique record
+CRM00196,DUP0089,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00197,DUP0579,Unique,False,False,False,7,True,Keep,Unique record
+CRM00198,DUP0580,Unique,False,False,False,8,True,Keep,Unique record
+CRM00199,DUP0581,Unique,False,False,False,8,True,Keep,Unique record
+CRM00200,DUP0188,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00201,DUP0184,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00202,DUP0583,Unique,False,False,False,6,True,Keep,Unique record
+CRM00203,DUP0080,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00204,DUP0584,Unique,False,False,False,6,True,Keep,Unique record
+CRM00205,DUP0585,Unique,False,False,False,7,True,Keep,Unique record
+CRM00206,DUP0177,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00207,DUP0162,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00208,DUP0586,Unique,False,False,False,6,True,Keep,Unique record
+CRM00209,DUP0587,Unique,False,False,False,5,True,Keep,Unique record
+CRM00210,DUP0588,Unique,False,False,False,6,True,Keep,Unique record
+CRM00211,DUP0589,Unique,False,False,False,6,True,Keep,Unique record
+CRM00212,DUP0590,Unique,False,False,False,6,True,Keep,Unique record
+CRM00213,DUP0261,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00214,DUP0282,Exact phone match,False,True,False,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00215,DUP0591,Unique,False,False,False,8,True,Keep,Unique record
+CRM00216,DUP0592,Unique,False,False,False,7,True,Keep,Unique record
+CRM00217,DUP0593,Unique,False,False,False,5,True,Keep,Unique record
+CRM00218,DUP0594,Unique,False,False,False,7,True,Keep,Unique record
+CRM00219,DUP0595,Unique,False,False,False,8,True,Keep,Unique record
+CRM00220,DUP0596,Unique,False,False,False,5,True,Keep,Unique record
+CRM00221,DUP0598,Unique,False,False,False,7,True,Keep,Unique record
+CRM00222,DUP0599,Unique,False,False,False,7,True,Keep,Unique record
+CRM00223,DUP0109,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00224,DUP0600,Unique,False,False,False,8,True,Keep,Unique record
+CRM00225,DUP0226,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00226,DUP0187,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00227,DUP0601,Unique,False,False,False,6,True,Keep,Unique record
+CRM00228,DUP0602,Unique,False,False,False,8,True,Keep,Unique record
+CRM00229,DUP0603,Unique,False,False,False,5,True,Keep,Unique record
+CRM00230,DUP0604,Unique,False,False,False,7,True,Keep,Unique record
+CRM00231,DUP0606,Unique,False,False,False,5,True,Keep,Unique record
+CRM00232,DUP0607,Unique,False,False,False,6,True,Keep,Unique record
+CRM00233,DUP0608,Unique,False,False,False,6,True,Keep,Unique record
+CRM00234,DUP0609,Unique,False,False,False,5,True,Keep,Unique record
+CRM00235,DUP0250,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00236,DUP0610,Unique,False,False,False,6,True,Keep,Unique record
+CRM00237,DUP0611,Unique,False,False,False,7,True,Keep,Unique record
+CRM00238,DUP0131,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00239,DUP0612,Unique,False,False,False,7,True,Keep,Unique record
+CRM00240,DUP0301,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00241,DUP0106,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00242,DUP0613,Unique,False,False,False,6,True,Keep,Unique record
+CRM00243,DUP0614,Unique,False,False,False,7,True,Keep,Unique record
+CRM00244,DUP0615,Unique,False,False,False,7,True,Keep,Unique record
+CRM00245,DUP0616,Unique,False,False,False,7,True,Keep,Unique record
+CRM00246,DUP0617,Unique,False,False,False,6,True,Keep,Unique record
+CRM00247,DUP0618,Unique,False,False,False,8,True,Keep,Unique record
+CRM00248,DUP0619,Unique,False,False,False,7,True,Keep,Unique record
+CRM00249,DUP0620,Unique,False,False,False,8,True,Keep,Unique record
+CRM00250,DUP0621,Unique,False,False,False,5,True,Keep,Unique record
+CRM00251,DUP0084,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00252,DUP0622,Unique,False,False,False,6,True,Keep,Unique record
+CRM00253,DUP0035,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00254,DUP0147,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00255,DUP0130,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00256,DUP0190,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00257,DUP0623,Unique,False,False,False,7,True,Keep,Unique record
+CRM00258,DUP0624,Unique,False,False,False,5,True,Keep,Unique record
+CRM00259,DUP0262,Exact phone match,False,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00260,DUP0625,Unique,False,False,False,7,True,Keep,Unique record
+CRM00261,DUP0119,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00262,DUP0627,Unique,False,False,False,7,True,Keep,Unique record
+CRM00263,DUP0628,Unique,False,False,False,5,True,Keep,Unique record
+CRM00264,DUP0112,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00265,DUP0629,Unique,False,False,False,7,True,Keep,Unique record
+CRM00266,DUP0630,Unique,False,False,False,4,True,Keep,Unique record
+CRM00267,DUP0631,Unique,False,False,False,6,True,Keep,Unique record
+CRM00268,DUP0281,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00269,DUP0632,Unique,False,False,False,6,True,Keep,Unique record
+CRM00270,DUP0633,Unique,False,False,False,7,True,Keep,Unique record
+CRM00271,DUP0113,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00272,DUP0224,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00273,DUP0634,Unique,False,False,False,7,True,Keep,Unique record
+CRM00274,DUP0156,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00275,DUP0635,Unique,False,False,False,5,True,Keep,Unique record
+CRM00276,DUP0088,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00277,DUP0636,Unique,False,False,False,7,True,Keep,Unique record
+CRM00278,DUP0637,Unique,False,False,False,8,True,Keep,Unique record
+CRM00279,DUP0638,Unique,False,False,False,6,True,Keep,Unique record
+CRM00280,DUP0149,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00281,DUP0639,Unique,False,False,False,4,True,Keep,Unique record
+CRM00282,DUP0085,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00283,DUP0640,Unique,False,False,False,8,True,Keep,Unique record
+CRM00284,DUP0641,Unique,False,False,False,6,True,Keep,Unique record
+CRM00285,DUP0642,Unique,False,False,False,8,True,Keep,Unique record
+CRM00286,DUP0195,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00287,DUP0643,Unique,False,False,False,8,True,Keep,Unique record
+CRM00288,DUP0644,Unique,False,False,False,8,True,Keep,Unique record
+CRM00289,DUP0645,Unique,False,False,False,8,True,Keep,Unique record
+CRM00290,DUP0646,Unique,False,False,False,7,True,Keep,Unique record
+CRM00291,DUP0103,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00292,DUP0648,Unique,False,False,False,8,True,Keep,Unique record
+CRM00293,DUP0019,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00294,DUP0649,Unique,False,False,False,6,True,Keep,Unique record
+CRM00295,DUP0255,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00296,DUP0099,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00297,DUP0650,Unique,False,False,False,8,True,Keep,Unique record
+CRM00298,DUP0651,Unique,False,False,False,7,True,Keep,Unique record
+CRM00299,DUP0652,Unique,False,False,False,4,True,Keep,Unique record
+CRM00300,DUP0653,Unique,False,False,False,6,True,Keep,Unique record
+CRM00301,DUP0656,Unique,False,False,False,7,True,Keep,Unique record
+CRM00302,DUP0657,Unique,False,False,False,6,True,Keep,Unique record
+CRM00303,DUP0658,Unique,False,False,False,8,True,Keep,Unique record
+CRM00304,DUP0659,Unique,False,False,False,7,True,Keep,Unique record
+CRM00305,DUP0660,Unique,False,False,False,7,True,Keep,Unique record
+CRM00306,DUP0300,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00307,DUP0661,Unique,False,False,False,6,True,Keep,Unique record
+CRM00308,DUP0270,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00309,DUP0662,Unique,False,False,False,6,True,Keep,Unique record
+CRM00310,DUP0663,Unique,False,False,False,7,True,Keep,Unique record
+CRM00311,DUP0232,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00312,DUP0664,Unique,False,False,False,7,True,Keep,Unique record
+CRM00313,DUP0279,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00314,DUP0127,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00315,DUP0665,Unique,False,False,False,5,True,Keep,Unique record
+CRM00316,DUP0666,Unique,False,False,False,7,True,Keep,Unique record
+CRM00317,DUP0667,Unique,False,False,False,8,True,Keep,Unique record
+CRM00318,DUP0668,Unique,False,False,False,6,True,Keep,Unique record
+CRM00319,DUP0669,Unique,False,False,False,7,True,Keep,Unique record
+CRM00320,DUP0670,Unique,False,False,False,7,True,Keep,Unique record
+CRM00321,DUP0672,Unique,False,False,False,7,True,Keep,Unique record
+CRM00322,DUP0673,Unique,False,False,False,8,True,Keep,Unique record
+CRM00323,DUP0251,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00324,DUP0674,Unique,False,False,False,7,True,Keep,Unique record
+CRM00325,DUP0675,Unique,False,False,False,7,True,Keep,Unique record
+CRM00326,DUP0074,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00327,DUP0676,Unique,False,False,False,6,True,Keep,Unique record
+CRM00328,DUP0128,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00329,DUP0677,Unique,False,False,False,5,True,Keep,Unique record
+CRM00330,DUP0678,Unique,False,False,False,5,True,Keep,Unique record
+CRM00331,DUP0679,Unique,False,False,False,8,True,Keep,Unique record
+CRM00332,DUP0148,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00333,DUP0153,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00334,DUP0680,Unique,False,False,False,7,True,Keep,Unique record
+CRM00335,DUP0208,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00336,DUP0196,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00337,DUP0681,Unique,False,False,False,7,True,Keep,Unique record
+CRM00338,DUP0682,Unique,False,False,False,6,True,Keep,Unique record
+CRM00339,DUP0683,Unique,False,False,False,6,True,Keep,Unique record
+CRM00340,DUP0153,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00341,DUP0685,Unique,False,False,False,4,True,Keep,Unique record
+CRM00342,DUP0686,Unique,False,False,False,6,True,Keep,Unique record
+CRM00343,DUP0687,Unique,False,False,False,6,True,Keep,Unique record
+CRM00344,DUP0299,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00345,DUP0688,Unique,False,False,False,8,True,Keep,Unique record
+CRM00346,DUP0689,Unique,False,False,False,6,True,Keep,Unique record
+CRM00347,DUP0690,Unique,False,False,False,7,True,Keep,Unique record
+CRM00348,DUP0691,Unique,False,False,False,8,True,Keep,Unique record
+CRM00349,DUP0692,Unique,False,False,False,7,True,Keep,Unique record
+CRM00350,DUP0693,Unique,False,False,False,7,True,Keep,Unique record
+CRM00351,DUP0695,Unique,False,False,False,6,True,Keep,Unique record
+CRM00352,DUP0223,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00353,DUP0203,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00354,DUP0696,Unique,False,False,False,6,True,Keep,Unique record
+CRM00355,DUP0697,Unique,False,False,False,7,True,Keep,Unique record
+CRM00356,DUP0228,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00357,DUP0175,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00358,DUP0211,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00359,DUP0698,Unique,False,False,False,6,True,Keep,Unique record
+CRM00360,DUP0177,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00361,DUP0251,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00362,DUP0156,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00363,DUP0108,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00364,DUP0180,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00365,DUP0699,Unique,False,False,False,7,True,Keep,Unique record
+CRM00366,DUP0700,Unique,False,False,False,5,True,Keep,Unique record
+CRM00367,DUP0701,Unique,False,False,False,7,True,Keep,Unique record
+CRM00368,DUP0702,Unique,False,False,False,5,True,Keep,Unique record
+CRM00369,DUP0090,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00370,DUP0703,Unique,False,False,False,7,True,Keep,Unique record
+CRM00371,DUP0704,Unique,False,False,False,7,True,Keep,Unique record
+CRM00372,DUP0705,Unique,False,False,False,7,True,Keep,Unique record
+CRM00373,DUP0706,Unique,False,False,False,6,True,Keep,Unique record
+CRM00374,DUP0123,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00375,DUP0707,Unique,False,False,False,7,True,Keep,Unique record
+CRM00376,DUP0708,Unique,False,False,False,7,True,Keep,Unique record
+CRM00377,DUP0709,Unique,False,False,False,7,True,Keep,Unique record
+CRM00378,DUP0710,Unique,False,False,False,6,True,Keep,Unique record
+CRM00379,DUP0711,Unique,False,False,False,7,True,Keep,Unique record
+CRM00380,DUP0712,Unique,False,False,False,6,True,Keep,Unique record
+CRM00381,DUP0143,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00382,DUP0714,Unique,False,False,False,8,True,Keep,Unique record
+CRM00383,DUP0715,Unique,False,False,False,5,True,Keep,Unique record
+CRM00384,DUP0716,Unique,False,False,False,5,True,Keep,Unique record
+CRM00385,DUP0717,Unique,False,False,False,8,True,Keep,Unique record
+CRM00386,DUP0718,Unique,False,False,False,6,True,Keep,Unique record
+CRM00387,DUP0094,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00388,DUP0147,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00389,DUP0719,Unique,False,False,False,6,True,Keep,Unique record
+CRM00390,DUP0125,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00391,DUP0721,Unique,False,False,False,6,True,Keep,Unique record
+CRM00392,DUP0722,Unique,False,False,False,7,True,Keep,Unique record
+CRM00393,DUP0273,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00394,DUP0723,Unique,False,False,False,6,True,Keep,Unique record
+CRM00395,DUP0724,Unique,False,False,False,7,True,Keep,Unique record
+CRM00396,DUP0114,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00397,DUP0725,Unique,False,False,False,6,True,Keep,Unique record
+CRM00398,DUP0726,Unique,False,False,False,6,True,Keep,Unique record
+CRM00399,DUP0727,Unique,False,False,False,6,True,Keep,Unique record
+CRM00400,DUP0728,Unique,False,False,False,6,True,Keep,Unique record
+CRM00401,DUP0730,Unique,False,False,False,4,True,Keep,Unique record
+CRM00402,DUP0731,Unique,False,False,False,7,True,Keep,Unique record
+CRM00403,DUP0732,Unique,False,False,False,7,True,Keep,Unique record
+CRM00404,DUP0733,Unique,False,False,False,6,True,Keep,Unique record
+CRM00405,DUP0734,Unique,False,False,False,7,True,Keep,Unique record
+CRM00406,DUP0735,Unique,False,False,False,6,True,Keep,Unique record
+CRM00407,DUP0736,Unique,False,False,False,7,True,Keep,Unique record
+CRM00408,DUP0737,Unique,False,False,False,7,True,Keep,Unique record
+CRM00409,DUP0738,Unique,False,False,False,8,True,Keep,Unique record
+CRM00410,DUP0134,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00411,DUP0740,Unique,False,False,False,7,True,Keep,Unique record
+CRM00412,DUP0741,Unique,False,False,False,5,True,Keep,Unique record
+CRM00413,DUP0742,Unique,False,False,False,4,True,Keep,Unique record
+CRM00414,DUP0743,Unique,False,False,False,6,True,Keep,Unique record
+CRM00415,DUP0744,Unique,False,False,False,5,True,Keep,Unique record
+CRM00416,DUP0745,Unique,False,False,False,7,True,Keep,Unique record
+CRM00417,DUP0099,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00418,DUP0024,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00419,DUP0746,Unique,False,False,False,7,True,Keep,Unique record
+CRM00420,DUP0747,Unique,False,False,False,7,True,Keep,Unique record
+CRM00421,DUP0749,Unique,False,False,False,6,True,Keep,Unique record
+CRM00422,DUP0023,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00423,DUP0750,Unique,False,False,False,7,True,Keep,Unique record
+CRM00424,DUP0751,Unique,False,False,False,7,True,Keep,Unique record
+CRM00425,DUP0752,Unique,False,False,False,7,True,Keep,Unique record
+CRM00426,DUP0753,Unique,False,False,False,5,True,Keep,Unique record
+CRM00427,DUP0754,Unique,False,False,False,7,True,Keep,Unique record
+CRM00428,DUP0155,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00429,DUP0755,Unique,False,False,False,6,True,Keep,Unique record
+CRM00430,DUP0269,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00431,DUP0206,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00432,DUP0757,Unique,False,False,False,8,True,Keep,Unique record
+CRM00433,DUP0758,Unique,False,False,False,6,True,Keep,Unique record
+CRM00434,DUP0759,Unique,False,False,False,6,True,Keep,Unique record
+CRM00435,DUP0760,Unique,False,False,False,5,True,Keep,Unique record
+CRM00436,DUP0260,Exact phone match,False,True,False,4,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00437,DUP0127,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00438,DUP0761,Unique,False,False,False,4,True,Keep,Unique record
+CRM00439,DUP0182,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00440,DUP0222,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00441,DUP0762,Unique,False,False,False,8,True,Keep,Unique record
+CRM00442,DUP0098,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00443,DUP0763,Unique,False,False,False,6,True,Keep,Unique record
+CRM00444,DUP0018,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00445,DUP0764,Unique,False,False,False,8,True,Keep,Unique record
+CRM00446,DUP0765,Unique,False,False,False,7,True,Keep,Unique record
+CRM00447,DUP0766,Unique,False,False,False,8,True,Keep,Unique record
+CRM00448,DUP0767,Unique,False,False,False,7,True,Keep,Unique record
+CRM00449,DUP0768,Unique,False,False,False,8,True,Keep,Unique record
+CRM00450,DUP0769,Unique,False,False,False,6,True,Keep,Unique record
+CRM00451,DUP0771,Unique,False,False,False,5,True,Keep,Unique record
+CRM00452,DUP0772,Unique,False,False,False,7,True,Keep,Unique record
+CRM00453,DUP0773,Unique,False,False,False,7,True,Keep,Unique record
+CRM00454,DUP0774,Unique,False,False,False,6,True,Keep,Unique record
+CRM00455,DUP0775,Unique,False,False,False,6,True,Keep,Unique record
+CRM00456,DUP0776,Unique,False,False,False,4,True,Keep,Unique record
+CRM00457,DUP0777,Unique,False,False,False,6,True,Keep,Unique record
+CRM00458,DUP0778,Unique,False,False,False,4,True,Keep,Unique record
+CRM00459,DUP0779,Unique,False,False,False,6,True,Keep,Unique record
+CRM00460,DUP0780,Unique,False,False,False,7,True,Keep,Unique record
+CRM00461,DUP0782,Unique,False,False,False,7,True,Keep,Unique record
+CRM00462,DUP0059,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00463,DUP0001,Email and phone match,True,True,False,3,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00464,DUP0783,Unique,False,False,False,7,True,Keep,Unique record
+CRM00465,DUP0784,Unique,False,False,False,5,True,Keep,Unique record
+CRM00466,DUP0785,Unique,False,False,False,6,True,Keep,Unique record
+CRM00467,DUP0786,Unique,False,False,False,5,True,Keep,Unique record
+CRM00468,DUP0787,Unique,False,False,False,7,True,Keep,Unique record
+CRM00469,DUP0303,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00470,DUP0788,Unique,False,False,False,8,True,Keep,Unique record
+CRM00471,DUP0789,Unique,False,False,False,7,True,Keep,Unique record
+CRM00472,DUP0790,Unique,False,False,False,8,True,Keep,Unique record
+CRM00473,DUP0791,Unique,False,False,False,6,True,Keep,Unique record
+CRM00474,DUP0792,Unique,False,False,False,7,True,Keep,Unique record
+CRM00475,DUP0062,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00476,DUP0793,Unique,False,False,False,6,True,Keep,Unique record
+CRM00477,DUP0794,Unique,False,False,False,7,True,Keep,Unique record
+CRM00478,DUP0795,Unique,False,False,False,6,True,Keep,Unique record
+CRM00479,DUP0051,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00480,DUP0201,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00481,DUP0310,Exact phone match,False,True,False,4,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00482,DUP0255,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00483,DUP0797,Unique,False,False,False,5,True,Keep,Unique record
+CRM00484,DUP0798,Unique,False,False,False,8,True,Keep,Unique record
+CRM00485,DUP0799,Unique,False,False,False,8,True,Keep,Unique record
+CRM00486,DUP0800,Unique,False,False,False,7,True,Keep,Unique record
+CRM00487,DUP0801,Unique,False,False,False,6,True,Keep,Unique record
+CRM00488,DUP0802,Unique,False,False,False,8,True,Keep,Unique record
+CRM00489,DUP0803,Unique,False,False,False,6,True,Keep,Unique record
+CRM00490,DUP0804,Unique,False,False,False,6,True,Keep,Unique record
+CRM00491,DUP0806,Unique,False,False,False,7,True,Keep,Unique record
+CRM00492,DUP0807,Unique,False,False,False,6,True,Keep,Unique record
+CRM00493,DUP0132,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00494,DUP0808,Unique,False,False,False,7,True,Keep,Unique record
+CRM00495,DUP0809,Unique,False,False,False,6,True,Keep,Unique record
+CRM00496,DUP0810,Unique,False,False,False,6,True,Keep,Unique record
+CRM00497,DUP0811,Unique,False,False,False,6,True,Keep,Unique record
+CRM00498,DUP0050,Exact email match,True,False,False,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00499,DUP0812,Unique,False,False,False,8,True,Keep,Unique record
+CRM00500,DUP0026,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00501,DUP0191,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00502,DUP0814,Unique,False,False,False,7,True,Keep,Unique record
+CRM00503,DUP0815,Unique,False,False,False,4,True,Keep,Unique record
+CRM00504,DUP0816,Unique,False,False,False,6,True,Keep,Unique record
+CRM00505,DUP0817,Unique,False,False,False,7,True,Keep,Unique record
+CRM00506,DUP0818,Unique,False,False,False,5,True,Keep,Unique record
+CRM00507,DUP0819,Unique,False,False,False,8,True,Keep,Unique record
+CRM00508,DUP0224,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00509,DUP0091,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00510,DUP0165,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00511,DUP0821,Unique,False,False,False,7,True,Keep,Unique record
+CRM00512,DUP0822,Unique,False,False,False,7,True,Keep,Unique record
+CRM00513,DUP0823,Unique,False,False,False,7,True,Keep,Unique record
+CRM00514,DUP0824,Unique,False,False,False,6,True,Keep,Unique record
+CRM00515,DUP0825,Unique,False,False,False,7,True,Keep,Unique record
+CRM00516,DUP0826,Unique,False,False,False,8,True,Keep,Unique record
+CRM00517,DUP0111,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00518,DUP0827,Unique,False,False,False,5,True,Keep,Unique record
+CRM00519,DUP0828,Unique,False,False,False,7,True,Keep,Unique record
+CRM00520,DUP0829,Unique,False,False,False,6,True,Keep,Unique record
+CRM00521,DUP0830,Unique,False,False,False,5,True,Keep,Unique record
+CRM00522,DUP0831,Unique,False,False,False,8,True,Keep,Unique record
+CRM00523,DUP0832,Unique,False,False,False,6,True,Keep,Unique record
+CRM00524,DUP0116,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00525,DUP0210,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00526,DUP0054,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00527,DUP0833,Unique,False,False,False,7,True,Keep,Unique record
+CRM00528,DUP0083,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00529,DUP0834,Unique,False,False,False,6,True,Keep,Unique record
+CRM00530,DUP0835,Unique,False,False,False,6,True,Keep,Unique record
+CRM00531,DUP0836,Unique,False,False,False,6,True,Keep,Unique record
+CRM00532,DUP0837,Unique,False,False,False,7,True,Keep,Unique record
+CRM00533,DUP0040,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00534,DUP0838,Unique,False,False,False,6,True,Keep,Unique record
+CRM00535,DUP0839,Unique,False,False,False,7,True,Keep,Unique record
+CRM00536,DUP0124,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00537,DUP0840,Unique,False,False,False,7,True,Keep,Unique record
+CRM00538,DUP0841,Unique,False,False,False,7,True,Keep,Unique record
+CRM00539,DUP0164,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00540,DUP0178,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00541,DUP0048,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00542,DUP0843,Unique,False,False,False,3,True,Keep,Unique record
+CRM00543,DUP0844,Unique,False,False,False,8,True,Keep,Unique record
+CRM00544,DUP0136,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00545,DUP0845,Unique,False,False,False,8,True,Keep,Unique record
+CRM00546,DUP0145,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00547,DUP0846,Unique,False,False,False,7,True,Keep,Unique record
+CRM00548,DUP0847,Unique,False,False,False,7,True,Keep,Unique record
+CRM00549,DUP0848,Unique,False,False,False,5,True,Keep,Unique record
+CRM00550,DUP0849,Unique,False,False,False,7,True,Keep,Unique record
+CRM00551,DUP0851,Unique,False,False,False,8,True,Keep,Unique record
+CRM00552,DUP0852,Unique,False,False,False,7,True,Keep,Unique record
+CRM00553,DUP0009,Email and phone match,True,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00554,DUP0853,Unique,False,False,False,8,True,Keep,Unique record
+CRM00555,DUP0135,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00556,DUP0854,Unique,False,False,False,6,True,Keep,Unique record
+CRM00557,DUP0254,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00558,DUP0855,Unique,False,False,False,5,True,Keep,Unique record
+CRM00559,DUP0856,Unique,False,False,False,8,True,Keep,Unique record
+CRM00560,DUP0857,Unique,False,False,False,6,True,Keep,Unique record
+CRM00561,DUP0858,Unique,False,False,False,8,True,Keep,Unique record
+CRM00562,DUP0859,Unique,False,False,False,7,True,Keep,Unique record
+CRM00563,DUP0860,Unique,False,False,False,6,True,Keep,Unique record
+CRM00564,DUP0861,Unique,False,False,False,8,True,Keep,Unique record
+CRM00565,DUP0862,Unique,False,False,False,6,True,Keep,Unique record
+CRM00566,DUP0863,Unique,False,False,False,7,True,Keep,Unique record
+CRM00567,DUP0864,Unique,False,False,False,6,True,Keep,Unique record
+CRM00568,DUP0865,Unique,False,False,False,7,True,Keep,Unique record
+CRM00569,DUP0027,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00570,DUP0294,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00571,DUP0867,Unique,False,False,False,8,True,Keep,Unique record
+CRM00572,DUP0005,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00573,DUP0184,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00574,DUP0868,Unique,False,False,False,7,True,Keep,Unique record
+CRM00575,DUP0869,Unique,False,False,False,7,True,Keep,Unique record
+CRM00576,DUP0870,Unique,False,False,False,6,True,Keep,Unique record
+CRM00577,DUP0118,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00578,DUP0871,Unique,False,False,False,7,True,Keep,Unique record
+CRM00579,DUP0207,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00580,DUP0105,Fuzzy name + city match,False,False,True,5,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00581,DUP0873,Unique,False,False,False,6,True,Keep,Unique record
+CRM00582,DUP0874,Unique,False,False,False,7,True,Keep,Unique record
+CRM00583,DUP0875,Unique,False,False,False,8,True,Keep,Unique record
+CRM00584,DUP0236,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00585,DUP0136,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00586,DUP0171,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00587,DUP0876,Unique,False,False,False,6,True,Keep,Unique record
+CRM00588,DUP0101,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00589,DUP0022,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00590,DUP0877,Unique,False,False,False,6,True,Keep,Unique record
+CRM00591,DUP0174,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00592,DUP0878,Unique,False,False,False,6,True,Keep,Unique record
+CRM00593,DUP0033,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00594,DUP0879,Unique,False,False,False,4,True,Keep,Unique record
+CRM00595,DUP0880,Unique,False,False,False,5,True,Keep,Unique record
+CRM00596,DUP0881,Unique,False,False,False,8,True,Keep,Unique record
+CRM00597,DUP0148,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00598,DUP0013,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00599,DUP0882,Unique,False,False,False,6,True,Keep,Unique record
+CRM00600,DUP0215,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00601,DUP0231,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00602,DUP0151,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00603,DUP0130,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00604,DUP0885,Unique,False,False,False,6,True,Keep,Unique record
+CRM00605,DUP0129,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00606,DUP0010,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00607,DUP0224,Fuzzy name + city match,False,False,True,3,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00608,DUP0886,Unique,False,False,False,7,True,Keep,Unique record
+CRM00609,DUP0887,Unique,False,False,False,6,True,Keep,Unique record
+CRM00610,DUP0159,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00611,DUP0889,Unique,False,False,False,7,True,Keep,Unique record
+CRM00612,DUP0312,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00613,DUP0206,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00614,DUP0189,Fuzzy name + city match,False,False,True,5,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00615,DUP0155,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00616,DUP0890,Unique,False,False,False,6,True,Keep,Unique record
+CRM00617,DUP0891,Unique,False,False,False,8,True,Keep,Unique record
+CRM00618,DUP0229,Fuzzy name + city match,False,False,True,5,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00619,DUP0892,Unique,False,False,False,8,True,Keep,Unique record
+CRM00620,DUP0893,Unique,False,False,False,5,True,Keep,Unique record
+CRM00621,DUP0895,Unique,False,False,False,6,True,Keep,Unique record
+CRM00622,DUP0896,Unique,False,False,False,6,True,Keep,Unique record
+CRM00623,DUP0897,Unique,False,False,False,7,True,Keep,Unique record
+CRM00624,DUP0898,Unique,False,False,False,5,True,Keep,Unique record
+CRM00625,DUP0899,Unique,False,False,False,7,True,Keep,Unique record
+CRM00626,DUP0146,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00627,DUP0900,Unique,False,False,False,6,True,Keep,Unique record
+CRM00628,DUP0162,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00629,DUP0901,Unique,False,False,False,8,True,Keep,Unique record
+CRM00630,DUP0902,Unique,False,False,False,6,True,Keep,Unique record
+CRM00631,DUP0903,Unique,False,False,False,7,True,Keep,Unique record
+CRM00632,DUP0904,Unique,False,False,False,6,True,Keep,Unique record
+CRM00633,DUP0086,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00634,DUP0905,Unique,False,False,False,8,True,Keep,Unique record
+CRM00635,DUP0906,Unique,False,False,False,5,True,Keep,Unique record
+CRM00636,DUP0907,Unique,False,False,False,6,True,Keep,Unique record
+CRM00637,DUP0908,Unique,False,False,False,6,True,Keep,Unique record
+CRM00638,DUP0909,Unique,False,False,False,6,True,Keep,Unique record
+CRM00639,DUP0910,Unique,False,False,False,6,True,Keep,Unique record
+CRM00640,DUP0911,Unique,False,False,False,7,True,Keep,Unique record
+CRM00641,DUP0913,Unique,False,False,False,5,True,Keep,Unique record
+CRM00642,DUP0914,Unique,False,False,False,7,True,Keep,Unique record
+CRM00643,DUP0915,Unique,False,False,False,7,True,Keep,Unique record
+CRM00644,DUP0257,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00645,DUP0916,Unique,False,False,False,6,True,Keep,Unique record
+CRM00646,DUP0135,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00647,DUP0097,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00648,DUP0129,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00649,DUP0290,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00650,DUP0167,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00651,DUP0918,Unique,False,False,False,6,True,Keep,Unique record
+CRM00652,DUP0919,Unique,False,False,False,5,True,Keep,Unique record
+CRM00653,DUP0920,Unique,False,False,False,8,True,Keep,Unique record
+CRM00654,DUP0921,Unique,False,False,False,8,True,Keep,Unique record
+CRM00655,DUP0922,Unique,False,False,False,5,True,Keep,Unique record
+CRM00656,DUP0923,Unique,False,False,False,5,True,Keep,Unique record
+CRM00657,DUP0071,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00658,DUP0246,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00659,DUP0924,Unique,False,False,False,7,True,Keep,Unique record
+CRM00660,DUP0079,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00661,DUP0163,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00662,DUP0926,Unique,False,False,False,7,True,Keep,Unique record
+CRM00663,DUP0094,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00664,DUP0086,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00665,DUP0248,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00666,DUP0185,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00667,DUP0927,Unique,False,False,False,6,True,Keep,Unique record
+CRM00668,DUP0014,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00669,DUP0928,Unique,False,False,False,8,True,Keep,Unique record
+CRM00670,DUP0929,Unique,False,False,False,7,True,Keep,Unique record
+CRM00671,DUP0931,Unique,False,False,False,7,True,Keep,Unique record
+CRM00672,DUP0108,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00673,DUP0932,Unique,False,False,False,7,True,Keep,Unique record
+CRM00674,DUP0933,Unique,False,False,False,7,True,Keep,Unique record
+CRM00675,DUP0297,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00676,DUP0058,Exact email match,True,False,False,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00677,DUP0934,Unique,False,False,False,8,True,Keep,Unique record
+CRM00678,DUP0935,Unique,False,False,False,4,True,Keep,Unique record
+CRM00679,DUP0159,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00680,DUP0238,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00681,DUP0937,Unique,False,False,False,6,True,Keep,Unique record
+CRM00682,DUP0938,Unique,False,False,False,7,True,Keep,Unique record
+CRM00683,DUP0205,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00684,DUP0939,Unique,False,False,False,7,True,Keep,Unique record
+CRM00685,DUP0940,Unique,False,False,False,7,True,Keep,Unique record
+CRM00686,DUP0209,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00687,DUP0941,Unique,False,False,False,6,True,Keep,Unique record
+CRM00688,DUP0942,Unique,False,False,False,7,True,Keep,Unique record
+CRM00689,DUP0112,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00690,DUP0174,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00691,DUP0944,Unique,False,False,False,7,True,Keep,Unique record
+CRM00692,DUP0945,Unique,False,False,False,5,True,Keep,Unique record
+CRM00693,DUP0946,Unique,False,False,False,7,True,Keep,Unique record
+CRM00694,DUP0947,Unique,False,False,False,7,True,Keep,Unique record
+CRM00695,DUP0948,Unique,False,False,False,8,True,Keep,Unique record
+CRM00696,DUP0949,Unique,False,False,False,8,True,Keep,Unique record
+CRM00697,DUP0950,Unique,False,False,False,7,True,Keep,Unique record
+CRM00698,DUP0072,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00699,DUP0951,Unique,False,False,False,6,True,Keep,Unique record
+CRM00700,DUP0952,Unique,False,False,False,5,True,Keep,Unique record
+CRM00701,DUP0953,Unique,False,False,False,6,True,Keep,Unique record
+CRM00702,DUP0954,Unique,False,False,False,5,True,Keep,Unique record
+CRM00703,DUP0955,Unique,False,False,False,7,True,Keep,Unique record
+CRM00704,DUP0956,Unique,False,False,False,7,True,Keep,Unique record
+CRM00705,DUP0957,Unique,False,False,False,6,True,Keep,Unique record
+CRM00706,DUP0252,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00707,DUP0958,Unique,False,False,False,7,True,Keep,Unique record
+CRM00708,DUP0109,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00709,DUP0959,Unique,False,False,False,7,True,Keep,Unique record
+CRM00710,DUP0960,Unique,False,False,False,6,True,Keep,Unique record
+CRM00711,DUP0962,Unique,False,False,False,7,True,Keep,Unique record
+CRM00712,DUP0963,Unique,False,False,False,6,True,Keep,Unique record
+CRM00713,DUP0964,Unique,False,False,False,5,True,Keep,Unique record
+CRM00714,DUP0965,Unique,False,False,False,6,True,Keep,Unique record
+CRM00715,DUP0966,Unique,False,False,False,5,True,Keep,Unique record
+CRM00716,DUP0223,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00717,DUP0967,Unique,False,False,False,4,True,Keep,Unique record
+CRM00718,DUP0968,Unique,False,False,False,7,True,Keep,Unique record
+CRM00719,DUP0969,Unique,False,False,False,6,True,Keep,Unique record
+CRM00720,DUP0970,Unique,False,False,False,7,True,Keep,Unique record
+CRM00721,DUP0971,Unique,False,False,False,7,True,Keep,Unique record
+CRM00722,DUP0972,Unique,False,False,False,5,True,Keep,Unique record
+CRM00723,DUP0973,Unique,False,False,False,5,True,Keep,Unique record
+CRM00724,DUP0974,Unique,False,False,False,6,True,Keep,Unique record
+CRM00725,DUP0975,Unique,False,False,False,7,True,Keep,Unique record
+CRM00726,DUP0045,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00727,DUP0976,Unique,False,False,False,7,True,Keep,Unique record
+CRM00728,DUP0977,Unique,False,False,False,8,True,Keep,Unique record
+CRM00729,DUP0978,Unique,False,False,False,6,True,Keep,Unique record
+CRM00730,DUP0218,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00731,DUP0980,Unique,False,False,False,7,True,Keep,Unique record
+CRM00732,DUP0198,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00733,DUP0007,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00734,DUP0981,Unique,False,False,False,5,True,Keep,Unique record
+CRM00735,DUP0271,Exact phone match,False,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00736,DUP0982,Unique,False,False,False,7,True,Keep,Unique record
+CRM00737,DUP0983,Unique,False,False,False,6,True,Keep,Unique record
+CRM00738,DUP0173,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00739,DUP0984,Unique,False,False,False,6,True,Keep,Unique record
+CRM00740,DUP0198,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00741,DUP0067,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00742,DUP0157,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00743,DUP0986,Unique,False,False,False,7,True,Keep,Unique record
+CRM00744,DUP0987,Unique,False,False,False,5,True,Keep,Unique record
+CRM00745,DUP0988,Unique,False,False,False,6,True,Keep,Unique record
+CRM00746,DUP0248,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00747,DUP0989,Unique,False,False,False,5,True,Keep,Unique record
+CRM00748,DUP0274,Exact phone match,False,True,False,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00749,DUP0063,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00750,DUP0990,Unique,False,False,False,7,True,Keep,Unique record
+CRM00751,DUP0992,Unique,False,False,False,6,True,Keep,Unique record
+CRM00752,DUP0993,Unique,False,False,False,6,True,Keep,Unique record
+CRM00753,DUP0003,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00754,DUP0152,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00755,DUP0249,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00756,DUP0994,Unique,False,False,False,6,True,Keep,Unique record
+CRM00757,DUP0995,Unique,False,False,False,5,True,Keep,Unique record
+CRM00758,DUP0996,Unique,False,False,False,6,True,Keep,Unique record
+CRM00759,DUP0997,Unique,False,False,False,6,True,Keep,Unique record
+CRM00760,DUP0998,Unique,False,False,False,5,True,Keep,Unique record
+CRM00761,DUP0999,Unique,False,False,False,5,True,Keep,Unique record
+CRM00762,DUP1000,Unique,False,False,False,8,True,Keep,Unique record
+CRM00763,DUP1001,Unique,False,False,False,7,True,Keep,Unique record
+CRM00764,DUP0075,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00765,DUP1002,Unique,False,False,False,5,True,Keep,Unique record
+CRM00766,DUP1003,Unique,False,False,False,7,True,Keep,Unique record
+CRM00767,DUP1004,Unique,False,False,False,6,True,Keep,Unique record
+CRM00768,DUP1005,Unique,False,False,False,7,True,Keep,Unique record
+CRM00769,DUP1006,Unique,False,False,False,6,True,Keep,Unique record
+CRM00770,DUP0053,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00771,DUP0266,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00772,DUP1008,Unique,False,False,False,6,True,Keep,Unique record
+CRM00773,DUP1009,Unique,False,False,False,7,True,Keep,Unique record
+CRM00774,DUP1010,Unique,False,False,False,6,True,Keep,Unique record
+CRM00775,DUP1011,Unique,False,False,False,3,True,Keep,Unique record
+CRM00776,DUP1012,Unique,False,False,False,7,True,Keep,Unique record
+CRM00777,DUP1013,Unique,False,False,False,8,True,Keep,Unique record
+CRM00778,DUP1014,Unique,False,False,False,6,True,Keep,Unique record
+CRM00779,DUP1015,Unique,False,False,False,5,True,Keep,Unique record
+CRM00780,DUP0204,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00781,DUP0087,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00782,DUP1017,Unique,False,False,False,5,True,Keep,Unique record
+CRM00783,DUP1018,Unique,False,False,False,8,True,Keep,Unique record
+CRM00784,DUP1019,Unique,False,False,False,6,True,Keep,Unique record
+CRM00785,DUP1020,Unique,False,False,False,4,True,Keep,Unique record
+CRM00786,DUP1021,Unique,False,False,False,6,True,Keep,Unique record
+CRM00787,DUP0110,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00788,DUP1022,Unique,False,False,False,6,True,Keep,Unique record
+CRM00789,DUP1023,Unique,False,False,False,7,True,Keep,Unique record
+CRM00790,DUP1024,Unique,False,False,False,7,True,Keep,Unique record
+CRM00791,DUP1026,Unique,False,False,False,8,True,Keep,Unique record
+CRM00792,DUP1027,Unique,False,False,False,6,True,Keep,Unique record
+CRM00793,DUP0095,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00794,DUP1028,Unique,False,False,False,8,True,Keep,Unique record
+CRM00795,DUP1029,Unique,False,False,False,6,True,Keep,Unique record
+CRM00796,DUP1030,Unique,False,False,False,7,True,Keep,Unique record
+CRM00797,DUP1031,Unique,False,False,False,6,True,Keep,Unique record
+CRM00798,DUP0218,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00799,DUP1032,Unique,False,False,False,7,True,Keep,Unique record
+CRM00800,DUP0034,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00801,DUP1035,Unique,False,False,False,7,True,Keep,Unique record
+CRM00802,DUP0311,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00803,DUP1036,Unique,False,False,False,7,True,Keep,Unique record
+CRM00804,DUP1037,Unique,False,False,False,8,True,Keep,Unique record
+CRM00805,DUP1038,Unique,False,False,False,8,True,Keep,Unique record
+CRM00806,DUP1039,Unique,False,False,False,8,True,Keep,Unique record
+CRM00807,DUP1040,Unique,False,False,False,5,True,Keep,Unique record
+CRM00808,DUP1041,Unique,False,False,False,6,True,Keep,Unique record
+CRM00809,DUP0214,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00810,DUP0120,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00811,DUP0308,Exact phone match,False,True,False,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00812,DUP0220,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00813,DUP0307,Exact phone match,False,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00814,DUP1043,Unique,False,False,False,6,True,Keep,Unique record
+CRM00815,DUP0032,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00816,DUP1044,Unique,False,False,False,7,True,Keep,Unique record
+CRM00817,DUP1045,Unique,False,False,False,7,True,Keep,Unique record
+CRM00818,DUP1046,Unique,False,False,False,7,True,Keep,Unique record
+CRM00819,DUP1047,Unique,False,False,False,6,True,Keep,Unique record
+CRM00820,DUP1048,Unique,False,False,False,4,True,Keep,Unique record
+CRM00821,DUP1050,Unique,False,False,False,6,True,Keep,Unique record
+CRM00822,DUP1051,Unique,False,False,False,7,True,Keep,Unique record
+CRM00823,DUP1052,Unique,False,False,False,6,True,Keep,Unique record
+CRM00824,DUP0245,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00825,DUP1053,Unique,False,False,False,7,True,Keep,Unique record
+CRM00826,DUP1054,Unique,False,False,False,8,True,Keep,Unique record
+CRM00827,DUP1055,Unique,False,False,False,5,True,Keep,Unique record
+CRM00828,DUP0121,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00829,DUP1056,Unique,False,False,False,8,True,Keep,Unique record
+CRM00830,DUP0258,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00831,DUP1058,Unique,False,False,False,6,True,Keep,Unique record
+CRM00832,DUP1059,Unique,False,False,False,7,True,Keep,Unique record
+CRM00833,DUP0217,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00834,DUP1060,Unique,False,False,False,7,True,Keep,Unique record
+CRM00835,DUP1061,Unique,False,False,False,7,True,Keep,Unique record
+CRM00836,DUP1062,Unique,False,False,False,5,True,Keep,Unique record
+CRM00837,DUP1063,Unique,False,False,False,7,True,Keep,Unique record
+CRM00838,DUP0116,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00839,DUP0256,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00840,DUP1064,Unique,False,False,False,6,True,Keep,Unique record
+CRM00841,DUP1065,Unique,False,False,False,7,True,Keep,Unique record
+CRM00842,DUP1066,Unique,False,False,False,8,True,Keep,Unique record
+CRM00843,DUP1067,Unique,False,False,False,7,True,Keep,Unique record
+CRM00844,DUP1068,Unique,False,False,False,6,True,Keep,Unique record
+CRM00845,DUP1069,Unique,False,False,False,7,True,Keep,Unique record
+CRM00846,DUP0172,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00847,DUP1070,Unique,False,False,False,7,True,Keep,Unique record
+CRM00848,DUP1071,Unique,False,False,False,8,True,Keep,Unique record
+CRM00849,DUP0213,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00850,DUP1072,Unique,False,False,False,7,True,Keep,Unique record
+CRM00851,DUP1073,Unique,False,False,False,6,True,Keep,Unique record
+CRM00852,DUP1074,Unique,False,False,False,7,True,Keep,Unique record
+CRM00853,DUP0150,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00854,DUP1075,Unique,False,False,False,8,True,Keep,Unique record
+CRM00855,DUP0219,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00856,DUP1076,Unique,False,False,False,6,True,Keep,Unique record
+CRM00857,DUP0139,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00858,DUP0183,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00859,DUP1077,Unique,False,False,False,8,True,Keep,Unique record
+CRM00860,DUP1078,Unique,False,False,False,5,True,Keep,Unique record
+CRM00861,DUP1079,Unique,False,False,False,8,True,Keep,Unique record
+CRM00862,DUP0037,Email and phone match,True,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00863,DUP0244,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00864,DUP1080,Unique,False,False,False,6,True,Keep,Unique record
+CRM00865,DUP1081,Unique,False,False,False,6,True,Keep,Unique record
+CRM00866,DUP0052,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00867,DUP0138,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00868,DUP1082,Unique,False,False,False,8,True,Keep,Unique record
+CRM00869,DUP1083,Unique,False,False,False,8,True,Keep,Unique record
+CRM00870,DUP0220,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00871,DUP1085,Unique,False,False,False,7,True,Keep,Unique record
+CRM00872,DUP1086,Unique,False,False,False,7,True,Keep,Unique record
+CRM00873,DUP1087,Unique,False,False,False,7,True,Keep,Unique record
+CRM00874,DUP1088,Unique,False,False,False,7,True,Keep,Unique record
+CRM00875,DUP1089,Unique,False,False,False,7,True,Keep,Unique record
+CRM00876,DUP1090,Unique,False,False,False,6,True,Keep,Unique record
+CRM00877,DUP1091,Unique,False,False,False,6,True,Keep,Unique record
+CRM00878,DUP1092,Unique,False,False,False,7,True,Keep,Unique record
+CRM00879,DUP0166,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00880,DUP0158,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00881,DUP1094,Unique,False,False,False,6,True,Keep,Unique record
+CRM00882,DUP1095,Unique,False,False,False,7,True,Keep,Unique record
+CRM00883,DUP1096,Unique,False,False,False,7,True,Keep,Unique record
+CRM00884,DUP0216,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00885,DUP1097,Unique,False,False,False,7,True,Keep,Unique record
+CRM00886,DUP0234,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00887,DUP1098,Unique,False,False,False,7,True,Keep,Unique record
+CRM00888,DUP1099,Unique,False,False,False,5,True,Keep,Unique record
+CRM00889,DUP0163,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00890,DUP1100,Unique,False,False,False,6,True,Keep,Unique record
+CRM00891,DUP0151,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00892,DUP1102,Unique,False,False,False,6,True,Keep,Unique record
+CRM00893,DUP1103,Unique,False,False,False,6,True,Keep,Unique record
+CRM00894,DUP1104,Unique,False,False,False,6,True,Keep,Unique record
+CRM00895,DUP1105,Unique,False,False,False,5,True,Keep,Unique record
+CRM00896,DUP1106,Unique,False,False,False,6,True,Keep,Unique record
+CRM00897,DUP0292,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00898,DUP1107,Unique,False,False,False,7,True,Keep,Unique record
+CRM00899,DUP1108,Unique,False,False,False,6,True,Keep,Unique record
+CRM00900,DUP1109,Unique,False,False,False,7,True,Keep,Unique record
+CRM00901,DUP1112,Unique,False,False,False,8,True,Keep,Unique record
+CRM00902,DUP1113,Unique,False,False,False,5,True,Keep,Unique record
+CRM00903,DUP1114,Unique,False,False,False,5,True,Keep,Unique record
+CRM00904,DUP0020,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00905,DUP0238,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00906,DUP1115,Unique,False,False,False,7,True,Keep,Unique record
+CRM00907,DUP1116,Unique,False,False,False,5,True,Keep,Unique record
+CRM00908,DUP1117,Unique,False,False,False,7,True,Keep,Unique record
+CRM00909,DUP1118,Unique,False,False,False,5,True,Keep,Unique record
+CRM00910,DUP1119,Unique,False,False,False,6,True,Keep,Unique record
+CRM00911,DUP1121,Unique,False,False,False,5,True,Keep,Unique record
+CRM00912,DUP1122,Unique,False,False,False,7,True,Keep,Unique record
+CRM00913,DUP0047,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00914,DUP1123,Unique,False,False,False,6,True,Keep,Unique record
+CRM00915,DUP1124,Unique,False,False,False,7,True,Keep,Unique record
+CRM00916,DUP0291,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00917,DUP1125,Unique,False,False,False,7,True,Keep,Unique record
+CRM00918,DUP1126,Unique,False,False,False,6,True,Keep,Unique record
+CRM00919,DUP1127,Unique,False,False,False,6,True,Keep,Unique record
+CRM00920,DUP0202,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00921,DUP0277,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00922,DUP1129,Unique,False,False,False,5,True,Keep,Unique record
+CRM00923,DUP1130,Unique,False,False,False,7,True,Keep,Unique record
+CRM00924,DUP1131,Unique,False,False,False,4,True,Keep,Unique record
+CRM00925,DUP1132,Unique,False,False,False,6,True,Keep,Unique record
+CRM00926,DUP1133,Unique,False,False,False,6,True,Keep,Unique record
+CRM00927,DUP1134,Unique,False,False,False,6,True,Keep,Unique record
+CRM00928,DUP1135,Unique,False,False,False,4,True,Keep,Unique record
+CRM00929,DUP0201,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00930,DUP1136,Unique,False,False,False,7,True,Keep,Unique record
+CRM00931,DUP1138,Unique,False,False,False,7,True,Keep,Unique record
+CRM00932,DUP1139,Unique,False,False,False,7,True,Keep,Unique record
+CRM00933,DUP1140,Unique,False,False,False,8,True,Keep,Unique record
+CRM00934,DUP1141,Unique,False,False,False,8,True,Keep,Unique record
+CRM00935,DUP1142,Unique,False,False,False,3,True,Keep,Unique record
+CRM00936,DUP1143,Unique,False,False,False,8,True,Keep,Unique record
+CRM00937,DUP1144,Unique,False,False,False,5,True,Keep,Unique record
+CRM00938,DUP0006,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00939,DUP0117,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00940,DUP0031,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00941,DUP1145,Unique,False,False,False,6,True,Keep,Unique record
+CRM00942,DUP1146,Unique,False,False,False,6,True,Keep,Unique record
+CRM00943,DUP0102,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00944,DUP1147,Unique,False,False,False,5,True,Keep,Unique record
+CRM00945,DUP1148,Unique,False,False,False,7,True,Keep,Unique record
+CRM00946,DUP1149,Unique,False,False,False,5,True,Keep,Unique record
+CRM00947,DUP1150,Unique,False,False,False,6,True,Keep,Unique record
+CRM00948,DUP1151,Unique,False,False,False,7,True,Keep,Unique record
+CRM00949,DUP1152,Unique,False,False,False,4,True,Keep,Unique record
+CRM00950,DUP1153,Unique,False,False,False,5,True,Keep,Unique record
+CRM00951,DUP1154,Unique,False,False,False,8,True,Keep,Unique record
+CRM00952,DUP0065,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00953,DUP0235,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00954,DUP0172,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00955,DUP1155,Unique,False,False,False,5,True,Keep,Unique record
+CRM00956,DUP1156,Unique,False,False,False,7,True,Keep,Unique record
+CRM00957,DUP0205,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00958,DUP1157,Unique,False,False,False,8,True,Keep,Unique record
+CRM00959,DUP1158,Unique,False,False,False,7,True,Keep,Unique record
+CRM00960,DUP0092,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00961,DUP1159,Unique,False,False,False,6,True,Keep,Unique record
+CRM00962,DUP0234,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00963,DUP0209,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00964,DUP0169,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00965,DUP1160,Unique,False,False,False,6,True,Keep,Unique record
+CRM00966,DUP1161,Unique,False,False,False,8,True,Keep,Unique record
+CRM00967,DUP0030,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00968,DUP1162,Unique,False,False,False,5,True,Keep,Unique record
+CRM00969,DUP1163,Unique,False,False,False,6,True,Keep,Unique record
+CRM00970,DUP0087,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00971,DUP1165,Unique,False,False,False,6,True,Keep,Unique record
+CRM00972,DUP0111,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00973,DUP0164,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00974,DUP0060,Exact email match,True,False,False,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM00975,DUP1166,Unique,False,False,False,6,True,Keep,Unique record
+CRM00976,DUP1167,Unique,False,False,False,8,True,Keep,Unique record
+CRM00977,DUP0098,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00978,DUP1168,Unique,False,False,False,7,True,Keep,Unique record
+CRM00979,DUP1169,Unique,False,False,False,8,True,Keep,Unique record
+CRM00980,DUP0298,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00981,DUP1171,Unique,False,False,False,5,True,Keep,Unique record
+CRM00982,DUP1172,Unique,False,False,False,7,True,Keep,Unique record
+CRM00983,DUP1173,Unique,False,False,False,7,True,Keep,Unique record
+CRM00984,DUP0208,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00985,DUP1174,Unique,False,False,False,8,True,Keep,Unique record
+CRM00986,DUP0036,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00987,DUP1175,Unique,False,False,False,8,True,Keep,Unique record
+CRM00988,DUP1176,Unique,False,False,False,8,True,Keep,Unique record
+CRM00989,DUP1177,Unique,False,False,False,7,True,Keep,Unique record
+CRM00990,DUP1178,Unique,False,False,False,5,True,Keep,Unique record
+CRM00991,DUP1179,Unique,False,False,False,7,True,Keep,Unique record
+CRM00992,DUP1180,Unique,False,False,False,7,True,Keep,Unique record
+CRM00993,DUP1181,Unique,False,False,False,7,True,Keep,Unique record
+CRM00994,DUP1182,Unique,False,False,False,6,True,Keep,Unique record
+CRM00995,DUP1183,Unique,False,False,False,4,True,Keep,Unique record
+CRM00996,DUP0264,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM00997,DUP1184,Unique,False,False,False,7,True,Keep,Unique record
+CRM00998,DUP1185,Unique,False,False,False,8,True,Keep,Unique record
+CRM00999,DUP1186,Unique,False,False,False,6,True,Keep,Unique record
+CRM01000,DUP1187,Unique,False,False,False,5,True,Keep,Unique record
+CRM01001,DUP0305,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01002,DUP0318,Unique,False,False,False,4,True,Keep,Unique record
+CRM01003,DUP0319,Unique,False,False,False,6,True,Keep,Unique record
+CRM01004,DUP0320,Unique,False,False,False,6,True,Keep,Unique record
+CRM01005,DUP0321,Unique,False,False,False,6,True,Keep,Unique record
+CRM01006,DUP0322,Unique,False,False,False,6,True,Keep,Unique record
+CRM01007,DUP0100,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01008,DUP0293,Exact phone match,False,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01009,DUP0323,Unique,False,False,False,7,True,Keep,Unique record
+CRM01010,DUP0324,Unique,False,False,False,6,True,Keep,Unique record
+CRM01011,DUP0237,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01012,DUP0326,Unique,False,False,False,4,True,Keep,Unique record
+CRM01013,DUP0283,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01014,DUP0327,Unique,False,False,False,7,True,Keep,Unique record
+CRM01015,DUP0153,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01016,DUP0328,Unique,False,False,False,4,True,Keep,Unique record
+CRM01017,DUP0329,Unique,False,False,False,5,True,Keep,Unique record
+CRM01018,DUP0330,Unique,False,False,False,6,True,Keep,Unique record
+CRM01019,DUP0331,Unique,False,False,False,7,True,Keep,Unique record
+CRM01020,DUP0332,Unique,False,False,False,5,True,Keep,Unique record
+CRM01021,DUP0246,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01022,DUP0334,Unique,False,False,False,6,True,Keep,Unique record
+CRM01023,DUP0227,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01024,DUP0015,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01025,DUP0077,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01026,DUP0335,Unique,False,False,False,7,True,Keep,Unique record
+CRM01027,DUP0336,Unique,False,False,False,5,True,Keep,Unique record
+CRM01028,DUP0337,Unique,False,False,False,7,True,Keep,Unique record
+CRM01029,DUP0338,Unique,False,False,False,7,True,Keep,Unique record
+CRM01030,DUP0339,Unique,False,False,False,8,True,Keep,Unique record
+CRM01031,DUP0341,Unique,False,False,False,2,True,Keep,Unique record
+CRM01032,DUP0342,Unique,False,False,False,5,True,Keep,Unique record
+CRM01033,DUP0343,Unique,False,False,False,7,True,Keep,Unique record
+CRM01034,DUP0344,Unique,False,False,False,7,True,Keep,Unique record
+CRM01035,DUP0302,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01036,DUP0345,Unique,False,False,False,8,True,Keep,Unique record
+CRM01037,DUP0008,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01038,DUP0346,Unique,False,False,False,5,True,Keep,Unique record
+CRM01039,DUP0088,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01040,DUP0004,Email and phone match,True,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01041,DUP0348,Unique,False,False,False,6,True,Keep,Unique record
+CRM01042,DUP0349,Unique,False,False,False,5,True,Keep,Unique record
+CRM01043,DUP0350,Unique,False,False,False,6,True,Keep,Unique record
+CRM01044,DUP0351,Unique,False,False,False,5,True,Keep,Unique record
+CRM01045,DUP0352,Unique,False,False,False,4,True,Keep,Unique record
+CRM01046,DUP0353,Unique,False,False,False,8,True,Keep,Unique record
+CRM01047,DUP0354,Unique,False,False,False,8,True,Keep,Unique record
+CRM01048,DUP0144,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01049,DUP0355,Unique,False,False,False,7,True,Keep,Unique record
+CRM01050,DUP0232,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01051,DUP0356,Unique,False,False,False,6,True,Keep,Unique record
+CRM01052,DUP0357,Unique,False,False,False,7,True,Keep,Unique record
+CRM01053,DUP0134,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01054,DUP0358,Unique,False,False,False,7,True,Keep,Unique record
+CRM01055,DUP0359,Unique,False,False,False,5,True,Keep,Unique record
+CRM01056,DUP0166,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01057,DUP0360,Unique,False,False,False,6,True,Keep,Unique record
+CRM01058,DUP0361,Unique,False,False,False,6,True,Keep,Unique record
+CRM01059,DUP0362,Unique,False,False,False,8,True,Keep,Unique record
+CRM01060,DUP0363,Unique,False,False,False,8,True,Keep,Unique record
+CRM01061,DUP0364,Unique,False,False,False,8,True,Keep,Unique record
+CRM01062,DUP0365,Unique,False,False,False,8,True,Keep,Unique record
+CRM01063,DUP0366,Unique,False,False,False,7,True,Keep,Unique record
+CRM01064,DUP0304,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01065,DUP0367,Unique,False,False,False,7,True,Keep,Unique record
+CRM01066,DUP0368,Unique,False,False,False,7,True,Keep,Unique record
+CRM01067,DUP0369,Unique,False,False,False,8,True,Keep,Unique record
+CRM01068,DUP0370,Unique,False,False,False,8,True,Keep,Unique record
+CRM01069,DUP0371,Unique,False,False,False,5,True,Keep,Unique record
+CRM01070,DUP0372,Unique,False,False,False,6,True,Keep,Unique record
+CRM01071,DUP0207,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01072,DUP0374,Unique,False,False,False,4,True,Keep,Unique record
+CRM01073,DUP0375,Unique,False,False,False,7,True,Keep,Unique record
+CRM01074,DUP0376,Unique,False,False,False,8,True,Keep,Unique record
+CRM01075,DUP0246,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01076,DUP0377,Unique,False,False,False,3,True,Keep,Unique record
+CRM01077,DUP0378,Unique,False,False,False,7,True,Keep,Unique record
+CRM01078,DUP0379,Unique,False,False,False,8,True,Keep,Unique record
+CRM01079,DUP0133,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01080,DUP0380,Unique,False,False,False,5,True,Keep,Unique record
+CRM01081,DUP0092,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01082,DUP0285,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01083,DUP0382,Unique,False,False,False,8,True,Keep,Unique record
+CRM01084,DUP0383,Unique,False,False,False,5,True,Keep,Unique record
+CRM01085,DUP0384,Unique,False,False,False,6,True,Keep,Unique record
+CRM01086,DUP0385,Unique,False,False,False,6,True,Keep,Unique record
+CRM01087,DUP0386,Unique,False,False,False,5,True,Keep,Unique record
+CRM01088,DUP0387,Unique,False,False,False,5,True,Keep,Unique record
+CRM01089,DUP0388,Unique,False,False,False,7,True,Keep,Unique record
+CRM01090,DUP0389,Unique,False,False,False,7,True,Keep,Unique record
+CRM01091,DUP0114,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01092,DUP0236,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01093,DUP0257,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01094,DUP0390,Unique,False,False,False,8,True,Keep,Unique record
+CRM01095,DUP0391,Unique,False,False,False,8,True,Keep,Unique record
+CRM01096,DUP0104,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01097,DUP0392,Unique,False,False,False,6,True,Keep,Unique record
+CRM01098,DUP0393,Unique,False,False,False,7,True,Keep,Unique record
+CRM01099,DUP0394,Unique,False,False,False,7,True,Keep,Unique record
+CRM01100,DUP0395,Unique,False,False,False,5,True,Keep,Unique record
+CRM01101,DUP0097,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01102,DUP0038,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01103,DUP0315,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01104,DUP0081,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01105,DUP0126,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01106,DUP0313,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01107,DUP0396,Unique,False,False,False,7,True,Keep,Unique record
+CRM01108,DUP0397,Unique,False,False,False,6,True,Keep,Unique record
+CRM01109,DUP0171,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01110,DUP0398,Unique,False,False,False,5,True,Keep,Unique record
+CRM01111,DUP0276,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01112,DUP0399,Unique,False,False,False,7,True,Keep,Unique record
+CRM01113,DUP0049,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01114,DUP0400,Unique,False,False,False,7,True,Keep,Unique record
+CRM01115,DUP0401,Unique,False,False,False,6,True,Keep,Unique record
+CRM01116,DUP0402,Unique,False,False,False,6,True,Keep,Unique record
+CRM01117,DUP0158,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01118,DUP0403,Unique,False,False,False,5,True,Keep,Unique record
+CRM01119,DUP0404,Unique,False,False,False,7,True,Keep,Unique record
+CRM01120,DUP0190,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01121,DUP0175,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01122,DUP0012,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01123,DUP0405,Unique,False,False,False,7,True,Keep,Unique record
+CRM01124,DUP0406,Unique,False,False,False,7,True,Keep,Unique record
+CRM01125,DUP0178,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01126,DUP0267,Exact phone match,False,True,False,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01127,DUP0407,Unique,False,False,False,7,True,Keep,Unique record
+CRM01128,DUP0408,Unique,False,False,False,5,True,Keep,Unique record
+CRM01129,DUP0409,Unique,False,False,False,8,True,Keep,Unique record
+CRM01130,DUP0410,Unique,False,False,False,7,True,Keep,Unique record
+CRM01131,DUP0042,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01132,DUP0066,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01133,DUP0412,Unique,False,False,False,6,True,Keep,Unique record
+CRM01134,DUP0413,Unique,False,False,False,8,True,Keep,Unique record
+CRM01135,DUP0414,Unique,False,False,False,7,True,Keep,Unique record
+CRM01136,DUP0415,Unique,False,False,False,5,True,Keep,Unique record
+CRM01137,DUP0416,Unique,False,False,False,6,True,Keep,Unique record
+CRM01138,DUP0140,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01139,DUP0417,Unique,False,False,False,8,True,Keep,Unique record
+CRM01140,DUP0418,Unique,False,False,False,7,True,Keep,Unique record
+CRM01141,DUP0154,Fuzzy name + city match,False,False,True,4,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01142,DUP0100,Fuzzy name + city match,False,False,True,4,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01143,DUP0025,Email and phone match,True,True,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01144,DUP0420,Unique,False,False,False,7,True,Keep,Unique record
+CRM01145,DUP0421,Unique,False,False,False,7,True,Keep,Unique record
+CRM01146,DUP0314,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01147,DUP0422,Unique,False,False,False,3,True,Keep,Unique record
+CRM01148,DUP0423,Unique,False,False,False,7,True,Keep,Unique record
+CRM01149,DUP0424,Unique,False,False,False,6,True,Keep,Unique record
+CRM01150,DUP0425,Unique,False,False,False,8,True,Keep,Unique record
+CRM01151,DUP0427,Unique,False,False,False,6,True,Keep,Unique record
+CRM01152,DUP0428,Unique,False,False,False,7,True,Keep,Unique record
+CRM01153,DUP0429,Unique,False,False,False,8,True,Keep,Unique record
+CRM01154,DUP0430,Unique,False,False,False,8,True,Keep,Unique record
+CRM01155,DUP0431,Unique,False,False,False,5,True,Keep,Unique record
+CRM01156,DUP0306,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01157,DUP0432,Unique,False,False,False,7,True,Keep,Unique record
+CRM01158,DUP0199,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01159,DUP0433,Unique,False,False,False,8,True,Keep,Unique record
+CRM01160,DUP0434,Unique,False,False,False,7,True,Keep,Unique record
+CRM01161,DUP0436,Unique,False,False,False,7,True,Keep,Unique record
+CRM01162,DUP0437,Unique,False,False,False,7,True,Keep,Unique record
+CRM01163,DUP0438,Unique,False,False,False,5,True,Keep,Unique record
+CRM01164,DUP0439,Unique,False,False,False,6,True,Keep,Unique record
+CRM01165,DUP0440,Unique,False,False,False,7,True,Keep,Unique record
+CRM01166,DUP0441,Unique,False,False,False,7,True,Keep,Unique record
+CRM01167,DUP0442,Unique,False,False,False,6,True,Keep,Unique record
+CRM01168,DUP0161,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01169,DUP0296,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01170,DUP0069,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01171,DUP0110,Fuzzy name + city match,False,False,True,6,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01172,DUP0289,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01173,DUP0443,Unique,False,False,False,5,True,Keep,Unique record
+CRM01174,DUP0161,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01175,DUP0444,Unique,False,False,False,6,True,Keep,Unique record
+CRM01176,DUP0445,Unique,False,False,False,7,True,Keep,Unique record
+CRM01177,DUP0142,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01178,DUP0446,Unique,False,False,False,6,True,Keep,Unique record
+CRM01179,DUP0447,Unique,False,False,False,6,True,Keep,Unique record
+CRM01180,DUP0448,Unique,False,False,False,8,True,Keep,Unique record
+CRM01181,DUP0093,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01182,DUP0284,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01183,DUP0449,Unique,False,False,False,7,True,Keep,Unique record
+CRM01184,DUP0450,Unique,False,False,False,8,True,Keep,Unique record
+CRM01185,DUP0041,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01186,DUP0222,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01187,DUP0002,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01188,DUP0226,Fuzzy name + city match,False,False,True,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01189,DUP0451,Unique,False,False,False,8,True,Keep,Unique record
+CRM01190,DUP0452,Unique,False,False,False,7,True,Keep,Unique record
+CRM01191,DUP0454,Unique,False,False,False,8,True,Keep,Unique record
+CRM01192,DUP0455,Unique,False,False,False,7,True,Keep,Unique record
+CRM01193,DUP0141,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01194,DUP0456,Unique,False,False,False,4,True,Keep,Unique record
+CRM01195,DUP0457,Unique,False,False,False,5,True,Keep,Unique record
+CRM01196,DUP0458,Unique,False,False,False,6,True,Keep,Unique record
+CRM01197,DUP0459,Unique,False,False,False,4,True,Keep,Unique record
+CRM01198,DUP0043,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01199,DUP0460,Unique,False,False,False,8,True,Keep,Unique record
+CRM01200,DUP0461,Unique,False,False,False,7,True,Keep,Unique record
+CRM01201,DUP0084,Fuzzy name + city match,False,False,True,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01202,DUP0464,Unique,False,False,False,8,True,Keep,Unique record
+CRM01203,DUP0465,Unique,False,False,False,5,True,Keep,Unique record
+CRM01204,DUP0466,Unique,False,False,False,7,True,Keep,Unique record
+CRM01205,DUP0467,Unique,False,False,False,8,True,Keep,Unique record
+CRM01206,DUP0468,Unique,False,False,False,7,True,Keep,Unique record
+CRM01207,DUP0469,Unique,False,False,False,7,True,Keep,Unique record
+CRM01208,DUP0197,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01209,DUP0470,Unique,False,False,False,5,True,Keep,Unique record
+CRM01210,DUP0471,Unique,False,False,False,4,True,Keep,Unique record
+CRM01211,DUP0183,Fuzzy name + city match,False,False,True,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01212,DUP0473,Unique,False,False,False,8,True,Keep,Unique record
+CRM01213,DUP0474,Unique,False,False,False,6,True,Keep,Unique record
+CRM01214,DUP0475,Unique,False,False,False,4,True,Keep,Unique record
+CRM01215,DUP0124,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01216,DUP0476,Unique,False,False,False,6,True,Keep,Unique record
+CRM01217,DUP0477,Unique,False,False,False,6,True,Keep,Unique record
+CRM01218,DUP0478,Unique,False,False,False,5,True,Keep,Unique record
+CRM01219,DUP0479,Unique,False,False,False,8,True,Keep,Unique record
+CRM01220,DUP0480,Unique,False,False,False,6,True,Keep,Unique record
+CRM01221,DUP0096,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01222,DUP0482,Unique,False,False,False,7,True,Keep,Unique record
+CRM01223,DUP0216,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01224,DUP0483,Unique,False,False,False,8,True,Keep,Unique record
+CRM01225,DUP0484,Unique,False,False,False,8,True,Keep,Unique record
+CRM01226,DUP0485,Unique,False,False,False,7,True,Keep,Unique record
+CRM01227,DUP0263,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01228,DUP0486,Unique,False,False,False,7,True,Keep,Unique record
+CRM01229,DUP0487,Unique,False,False,False,7,True,Keep,Unique record
+CRM01230,DUP0225,Fuzzy name + city match,False,False,True,7,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01231,DUP0488,Unique,False,False,False,7,True,Keep,Unique record
+CRM01232,DUP0489,Unique,False,False,False,6,True,Keep,Unique record
+CRM01233,DUP0490,Unique,False,False,False,8,True,Keep,Unique record
+CRM01234,DUP0491,Unique,False,False,False,6,True,Keep,Unique record
+CRM01235,DUP0088,Fuzzy name + city match,False,False,True,8,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01236,DUP0492,Unique,False,False,False,5,True,Keep,Unique record
+CRM01237,DUP0493,Unique,False,False,False,6,True,Keep,Unique record
+CRM01238,DUP0316,Exact phone match,False,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01239,DUP0494,Unique,False,False,False,7,True,Keep,Unique record
+CRM01240,DUP0046,Exact email match,True,False,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01241,DUP0495,Unique,False,False,False,6,True,Keep,Unique record
+CRM01242,DUP0496,Unique,False,False,False,7,True,Keep,Unique record
+CRM01243,DUP0497,Unique,False,False,False,4,True,Keep,Unique record
+CRM01244,DUP0498,Unique,False,False,False,4,True,Keep,Unique record
+CRM01245,DUP0499,Unique,False,False,False,8,True,Keep,Unique record
+CRM01246,DUP0500,Unique,False,False,False,8,True,Keep,Unique record
+CRM01247,DUP0029,Email and phone match,True,True,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01248,DUP0501,Unique,False,False,False,7,True,Keep,Unique record
+CRM01249,DUP0221,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01250,DUP0502,Unique,False,False,False,6,True,Keep,Unique record
+CRM01251,DUP0066,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01252,DUP0196,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01253,DUP0001,Email and phone match,True,True,False,4,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01254,DUP0150,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01255,DUP0309,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01256,DUP0311,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01257,DUP0180,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01258,DUP0202,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01259,DUP0504,Unique,False,False,False,7,True,Keep,Unique record
+CRM01260,DUP0279,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01261,DUP0211,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01262,DUP0165,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01263,DUP0152,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01264,DUP0008,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01265,DUP0225,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01266,DUP0137,Fuzzy name + city match,False,False,True,4,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01267,DUP0009,Email and phone match,True,True,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01268,DUP0263,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01269,DUP0063,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01270,DUP0313,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01271,DUP0015,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01272,DUP0506,Unique,False,False,False,5,True,Keep,Unique record
+CRM01273,DUP0286,Exact phone match,False,True,False,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01274,DUP0077,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01275,DUP0187,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01276,DUP0507,Unique,False,False,False,7,True,Keep,Unique record
+CRM01277,DUP0265,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01278,DUP0017,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01279,DUP0295,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01280,DUP0281,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01281,DUP0301,Exact phone match,False,True,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01282,DUP0267,Exact phone match,False,True,False,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01283,DUP0060,Exact email match,True,False,False,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01284,DUP0290,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01285,DUP0230,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01286,DUP0508,Unique,False,False,False,7,True,Keep,Unique record
+CRM01287,DUP0509,Unique,False,False,False,6,True,Keep,Unique record
+CRM01288,DUP0259,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01289,DUP0219,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01290,DUP0030,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01291,DUP0048,Exact email match,True,False,False,7,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01292,DUP0270,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01293,DUP0266,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01294,DUP0213,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01295,DUP0299,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01296,DUP0061,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01297,DUP0003,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01298,DUP0273,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01299,DUP0237,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01300,DUP0065,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01301,DUP0080,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01302,DUP0078,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01303,DUP0131,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01304,DUP0512,Unique,False,False,False,5,True,Keep,Unique record
+CRM01305,DUP0024,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01306,DUP0048,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01307,DUP0245,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01308,DUP0513,Unique,False,False,False,6,True,Keep,Unique record
+CRM01309,DUP0280,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01310,DUP0265,Exact phone match,False,True,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01311,DUP0278,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01312,DUP0515,Unique,False,False,False,6,True,Keep,Unique record
+CRM01313,DUP0114,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01314,DUP0516,Unique,False,False,False,5,True,Keep,Unique record
+CRM01315,DUP0191,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01316,DUP0007,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01317,DUP0055,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01318,DUP0167,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01319,DUP0292,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01320,DUP0244,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01321,DUP0168,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01322,DUP0013,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01323,DUP0285,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01324,DUP0082,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01325,DUP0056,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01326,DUP0200,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01327,DUP0184,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01328,DUP0052,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01329,DUP0153,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01330,DUP0051,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01331,DUP0519,Unique,False,False,False,6,True,Keep,Unique record
+CRM01332,DUP0520,Unique,False,False,False,6,True,Keep,Unique record
+CRM01333,DUP0282,Exact phone match,False,True,False,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01334,DUP0521,Unique,False,False,False,7,True,Keep,Unique record
+CRM01335,DUP0049,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01336,DUP0093,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01337,DUP0522,Unique,False,False,False,6,True,Keep,Unique record
+CRM01338,DUP0115,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01339,DUP0163,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01340,DUP0132,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01341,DUP0029,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01342,DUP0068,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01343,DUP0173,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01344,DUP0021,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01345,DUP0524,Unique,False,False,False,5,True,Keep,Unique record
+CRM01346,DUP0070,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01347,DUP0032,Email and phone match,True,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01348,DUP0271,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01349,DUP0045,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01350,DUP0296,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01351,DUP0291,Exact phone match,False,True,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01352,DUP0307,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01353,DUP0203,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01354,DUP0216,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01355,DUP0087,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01356,DUP0064,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01357,DUP0526,Unique,False,False,False,6,True,Keep,Unique record
+CRM01358,DUP0102,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01359,DUP0269,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01360,DUP0264,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01361,DUP0182,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01362,DUP0035,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01363,DUP0131,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01364,DUP0283,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01365,DUP0293,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01366,DUP0090,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01367,DUP0247,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01368,DUP0233,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01369,DUP0287,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01370,DUP0297,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01371,DUP0212,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01372,DUP0012,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01373,DUP0120,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01374,DUP0305,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01375,DUP0300,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01376,DUP0268,Exact phone match,False,True,False,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01377,DUP0071,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01378,DUP0170,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01379,DUP0181,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01380,DUP0040,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01381,DUP0261,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01382,DUP0262,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01383,DUP0025,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01384,DUP0528,Unique,False,False,False,5,True,Keep,Unique record
+CRM01385,DUP0043,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01386,DUP0133,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01387,DUP0304,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01388,DUP0059,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01389,DUP0053,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01390,DUP0096,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01391,DUP0062,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01392,DUP0229,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01393,DUP0314,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01394,DUP0294,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01395,DUP0530,Unique,False,False,False,7,True,Keep,Unique record
+CRM01396,DUP0047,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01397,DUP0308,Exact phone match,False,True,False,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01398,DUP0028,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01399,DUP0179,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01400,DUP0288,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01401,DUP0042,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01402,DUP0272,Exact phone match,False,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01403,DUP0079,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01404,DUP0104,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01405,DUP0072,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01406,DUP0065,Exact email match,True,False,False,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01407,DUP0177,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01408,DUP0310,Exact phone match,False,True,False,4,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01409,DUP0039,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01410,DUP0011,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01411,DUP0532,Unique,False,False,False,7,True,Keep,Unique record
+CRM01412,DUP0160,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01413,DUP0275,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01414,DUP0125,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01415,DUP0016,Email and phone match,True,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01416,DUP0289,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01417,DUP0315,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01418,DUP0101,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01419,DUP0123,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01420,DUP0312,Exact phone match,False,True,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01421,DUP0298,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01422,DUP0242,Fuzzy name + city match,False,False,True,5,False,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01423,DUP0088,Fuzzy name + city match,False,False,True,7,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01424,DUP0057,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01425,DUP0074,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01426,DUP0046,Exact email match,True,False,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01427,DUP0242,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01428,DUP0316,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01429,DUP0193,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01430,DUP0081,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01431,DUP0534,Unique,False,False,False,5,True,Keep,Unique record
+CRM01432,DUP0067,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01433,DUP0014,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01434,DUP0306,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01435,DUP0246,Fuzzy name + city match,False,False,True,6,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01436,DUP0050,Exact email match,True,False,False,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01437,DUP0083,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01438,DUP0081,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01439,DUP0069,Exact email match,True,False,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01440,DUP0254,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01441,DUP0073,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01442,DUP0122,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01443,DUP0107,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01444,DUP0010,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01445,DUP0217,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01446,DUP0103,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01447,DUP0241,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01448,DUP0169,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01449,DUP0110,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01450,DUP0075,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01451,DUP0058,Exact email match,True,False,False,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01452,DUP0044,Exact email match,True,False,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01453,DUP0054,Exact email match,True,False,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01454,DUP0036,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01455,DUP0537,Unique,False,False,False,6,True,Keep,Unique record
+CRM01456,DUP0303,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01457,DUP0031,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01458,DUP0157,Fuzzy name + city match,False,False,True,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01459,DUP0215,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01460,DUP0105,Fuzzy name + city match,False,False,True,3,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01461,DUP0302,Exact phone match,False,True,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01462,DUP0276,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01463,DUP0076,Exact email match,True,False,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01464,DUP0119,Fuzzy name + city match,False,False,True,4,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01465,DUP0005,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01466,DUP0041,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01467,DUP0538,Unique,False,False,False,6,True,Keep,Unique record
+CRM01468,DUP0189,Fuzzy name + city match,False,False,True,3,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01469,DUP0142,Fuzzy name + city match,False,False,True,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01470,DUP0258,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01471,DUP0033,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01472,DUP0026,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01473,DUP0139,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01474,DUP0023,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01475,DUP0091,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01476,DUP0038,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01477,DUP0315,Exact phone match,False,True,False,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01478,DUP0006,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01479,DUP0540,Unique,False,False,False,5,True,Keep,Unique record
+CRM01480,DUP0274,Exact phone match,False,True,False,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01481,DUP0284,Exact phone match,False,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01482,DUP0002,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01483,DUP0037,Email and phone match,True,True,False,6,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01484,DUP0192,Fuzzy name + city match,False,False,True,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01485,DUP0260,Exact phone match,False,True,False,5,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01486,DUP0027,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01487,DUP0541,Unique,False,False,False,6,True,Keep,Unique record
+CRM01488,DUP0542,Unique,False,False,False,7,True,Keep,Unique record
+CRM01489,DUP0070,Exact email match,True,False,False,8,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01490,DUP0210,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01491,DUP0243,Fuzzy name + city match,False,False,True,4,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01492,DUP0113,Fuzzy name + city match,False,False,True,5,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01493,DUP0018,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01494,DUP0198,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01495,DUP0034,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01496,DUP0254,Fuzzy name + city match,False,False,True,5,False,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01497,DUP0199,Fuzzy name + city match,False,False,True,6,True,Remove,"Removed lower-ranked duplicate after email, phone, or name-city match"
+CRM01498,DUP0277,Exact phone match,False,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01499,DUP0019,Email and phone match,True,True,False,8,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"
+CRM01500,DUP0004,Email and phone match,True,True,False,7,True,Keep,"Kept best record using valid contact fields, completeness score, updated date, event data, partner status, and testimonial/referral data"

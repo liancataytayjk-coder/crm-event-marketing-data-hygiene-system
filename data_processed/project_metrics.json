@@ -1,0 +1,13 @@
+{
+  "raw_crm_records": 1500,
+  "cleaned_unique_contacts": 1187,
+  "duplicates_removed": 313,
+  "invalid_emails": 469,
+  "invalid_phones": 283,
+  "contactable_leads": 1124,
+  "event_registrations": 512,
+  "event_attendees": 107,
+  "referral_submissions": 345,
+  "referrals_prepared": 310,
+  "testimonials_approved": 89
+}

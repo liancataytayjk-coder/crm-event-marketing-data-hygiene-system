@@ -1,0 +1,1188 @@
+segment,city,region,assigned_sales_rep,agent_name,clean_mobile_number,clean_email,partner_status,production_tier,call_priority,recommended_script_angle
+Emerging Producer,,Calabarzon,Rep D,Beah Castillo,+639414276986,bea.castillo.1240@mail.test,Non-Partner,Emerging Producer,High Priority,Invite to next event
+Emerging Producer,,Central Luzon,Rep E,Rafa Flores,+639362881992,rafa.flores.832@example.com,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Angeles,Central Luzon,Rep B,Nina Navarro,+639970699040,nina.navarro.70@events.example,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Angeles,Central Luzon,Rep A,Mika Rivera,+639799281807,mika.rivera.137@events.example,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Angeles,Central Luzon,Rep D,Rafa Navarro,+639124231909,rafa.navarro.499@events.example,Partner,Emerging Producer,High Priority,Ask for referral
+Emerging Producer,Angeles,Central Luzon,Rep A,Kaye Reyes,+639982346920,kaye.reyes.790@events.example,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Bacolod,Western Visayas,Rep A,Lia Flores,+639972531171,lia.flores.121@broker.test,Prospect,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Bacolod,Western Visayas,Rep F,Kaye Garcia,+639892338912,kaye.garcia.222@example.com,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Bacolod,Western Visayas,Rep D,Paolo Navarro,+639270155883,paolo.navarro.953@events.example,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Bacolod,Western Visayas,Rep D,Mara Cruz,+639308736614,mara.cruz.1134@broker.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Baguio,CAR,Rep D,Jose Ramos,+639522353503,jose.ramos.3@mail.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Baguio,CAR,Rep D,Marco Ramos R.,+639201179887,marco.ramosr..7@events.example,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Baguio,CAR,Rep B,Ramon Dela Cruz,+639566858304,ramon.delacruz.204@property.invalid,Unknown,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Baguio,CAR,Rep D,Paolo Rivera,+639731104138,paolo.rivera.378@events.example,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Baguio,CAR,Rep A,Jose Dela Cruz,+639928440979,jose.delacruz.769@events.example,Non-Partner,Emerging Producer,High Priority,Invite to next event
+Emerging Producer,Baguio,CAR,Rep A,Paolo Santos,+639710103359,paolo.santos.1129@broker.test,Prospect,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Baguio,CAR,Rep D,Rafa Cruz,+639855896682,rafacruz.1102@broker.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Cebu City,Central Visayas,Rep D,Mika Torres,+639905233459,mika.torres.309@mail.test,Non-Partner,Emerging Producer,High Priority,Request testimonial permission
+Emerging Producer,Cebu City,Central Visayas,Rep B,Nina Reyes,+639346379690,nina.reyes.600@broker.test,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Cebu City,Central Visayas,Rep D,Paolo Torres,+639892203632,paolo.torres.752@property.invalid,Non-Partner,Emerging Producer,High Priority,Invite to next event
+Emerging Producer,Cebu City,Central Visayas,Rep D,Ramon Santos,+639804067939,ramonsantos.1059@example.com,Partner,Emerging Producer,High Priority,Re-engage no-show registrant
+Emerging Producer,Cebu City,Central Visayas,Rep F,Enzo Reyes,+639794418875,enzo.reyes.1065@example.com,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Cebu City,Central Visayas,Rep B,Lia (Mhay) Reyes,+639761755817,lia(mhay).reyes.1067@mail.test,Partner,Emerging Producer,High Priority,Ask for referral
+Emerging Producer,Cebu City,Central Visayas,Rep E,Luis Santos,+639538041427,,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Davao City,Davao Region,Rep D,Carlo Aquino,+639606885746,carlo.aquino.1096@example.com,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Davao City,Davao Region,Rep E,Luis Dela Cruz,+639391444857,none@none.com,Prospect,Emerging Producer,High Priority,Request testimonial permission
+Emerging Producer,Davao City,Davao Region,Rep F,Kaye Garcia,+639723633595,kaye.garcia.15@example.com,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Iloilo City,Western Visayas,Rep C,Gela Ramos,+639977100275,gela.ramos.385@mail.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Iloilo City,Western Visayas,Rep A,Mara (Bong) Cruz,+639202023626,mara(bong).cruz.676@broker.test,Unknown,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Imus,Calabarzon,Rep E,Dina Cruz,+639322284397,dina.cruz.237@property.invalid,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Imus,Calabarzon,Rep C,Noel Bautista,+639455081996,noel.bautista.956@property.invalid,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Imus,Calabarzon,Rep E,Bea Reyes A.,+639127083181,bea.reyesa..1191@example.com,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Imus,Calabarzon,Rep D,Dina Reyes,+639293821089,dina.reyes.1219@mail.test,Prospect,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Imus,Calabarzon,Rep E,Dinah Cruz,+639519272536,dina.cruz.237@property.invalid,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Makati,NCR,Rep A,Ana Rivera,+639516757984,ana.rivera.704@broker.test,Unknown,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Makati,NCR,Rep C,Lia Castillo M.,+639412110393,lia.castillom..803@property.invalid,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Makati,NCR,Rep B,Noel Cruz,+639638923240,noel.cruz.870@property.invalid,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Makati,NCR,Rep A,Paolo Dela Cruz,,paolo.delacruz.962@mail.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Makati,NCR,Rep A,Luis Torres,+639598239021,luis.torres.981@property.invalid,Unknown,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Makati,NCR,Rep B,Mika Flores,+639799055978,mika.flores.1158@broker.test,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Mandaue,Central Visayas,Rep F,Bea Reyes,0286144617,bea.reyes.156@example.com,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Mandaue,Central Visayas,Rep B,Jose Mendoza,+639860561434,jose.mendoza.324@events.example,Partner,Emerging Producer,High Priority,Request testimonial permission
+Emerging Producer,Mandaue,Central Visayas,Rep A,Iris Mendoza,+639474397266,iris.mendoza.556@property.invalid,Partner,Emerging Producer,High Priority,Ask for referral
+Emerging Producer,Mandaue,Central Visayas,Rep B,Lia Rivera,+639879664424,lia.rivera.674@broker.test,Unknown,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Mandaue,Central Visayas,Rep E,Rafa Torres,+639484164669,rafa.torres.959@property.invalid,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Mandaue,Central Visayas,Rep A,Carlo Garcia M.,+639236313285,carlo.garcia.1348@example.com,Prospect,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Mandaue,Central Visayas,Rep A,Carlo Garcia M.,+639809237343,,Prospect,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Mandaue,Central Visayas,Rep E,Rahfa Torres,+639590149298,rafa.torres.959@property.invalid,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Pasig,NCR,Rep F,Mara Navarro,+639225750012,mara.navarro.292@broker.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Pasig,NCR,Rep F,Luis Ramos,+639163734721,luis.ramos.951@mail.test,Partner,Emerging Producer,High Priority,Re-engage no-show registrant
+Emerging Producer,Pasig,NCR,Rep A,Kahye Castillo M.,+639680944833,kaye.castillom..526@mail.test,Partner,Emerging Producer,High Priority,Request testimonial permission
+Emerging Producer,Quezon City,NCR,Rep F,Bea Reyes,+639687183820,bea.reyes.90@example.com,Prospect,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Quezon City,NCR,Rep E,Paolo Santos,+639260257212,paolo.santos.92@example.com,Non-Partner,Emerging Producer,High Priority,Request testimonial permission
+Emerging Producer,Quezon City,NCR,Rep E,Gela Mendoza,+639476069810,gela.mendoza.160@example.com,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Quezon City,NCR,Rep C,Ana Ramos,+639996541940,ana.ramos.350@broker.test,Unknown,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Quezon City,NCR,Rep F,Nina Villanueva A.,+639764550978,nina.villanuevaa..898broker.test,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Quezon City,NCR,Rep B,Lia Reyes,,lia.reyes.911@mail.test,Unknown,Emerging Producer,High Priority,Invite to next event
+Emerging Producer,Quezon City,NCR,Rep D,Gela Ramos,+639408094002,gela.ramos.1122@events.example,Partner,Emerging Producer,High Priority,Ask for referral
+Emerging Producer,San Fernando,Central Luzon,Rep D,Toni Villanueva,+639170452207,toni.villanueva.317@mail.test,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,San Fernando,Central Luzon,Rep D,Paolo (Mhay) Santos,+639373858069,paolo(mhay).santos.599@broker.test,Unknown,Emerging Producer,High Priority,Re-engage no-show registrant
+Emerging Producer,San Fernando,Central Luzon,Rep B,Marco Garcia,+639514904103,marco.garcia.653@broker.test,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,San Fernando,Central Luzon,Rep B,Carlo Bautista,+639389631963,na@email.com,Non-Partner,Emerging Producer,High Priority,Re-engage no-show registrant
+Emerging Producer,San Fernando,Central Luzon,Rep A,Rahfa Navarro,+639318079572,rafa.navarro.192@broker.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Santa Rosa,Calabarzon,Rep F,Ramon Flores,,ramon.flores.59@events.example,Partner,Emerging Producer,High Priority,Re-engage no-show registrant
+Emerging Producer,Santa Rosa,Calabarzon,Rep B,Jose Santos,+639482422771,jose.santos.461@property.invalid,Prospect,Emerging Producer,High Priority,Invite to next event
+Emerging Producer,Santa Rosa,Calabarzon,Rep B,Marco Rivera,+639940952348,marco.rivera.1068@events.example,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Santa Rosa,Calabarzon,Rep F,Rafa Bautista,+639335821826,rafa.bautista.1176@example.com,Unknown,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Santa Rosa,Calabarzon,Rep B,Mara Reyes,+639196158927,mara.reyes.157@mail.test,Prospect,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Taguig,NCR,Rep B,Jose (Cj) Mendoza,+639165947070,jose(cj).mendoza.320@property.invalid,Non-Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Taguig,NCR,Rep F,Ramon Aquino,+639194126723,ramon.aquino.993@mail.test,Partner,Emerging Producer,High Priority,Follow up after attended event
+Emerging Producer,Taguig,NCR,Rep A,Bea Villanueva,0281917885,bea.villanueva.1055@example.com,Partner,Emerging Producer,High Priority,Ask for referral
+Emerging Producer,,Ncr,Rep A,Carlo Rivera,0287927172,carlo.rivera.944@mail.test,Non-Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Bacolod,Western Visayas,Rep B,Enzo Navarro,+639645367854,enzo.navarro.354events.example,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Bacolod,Western Visayas,Rep B,Jose Ramos,+639193229564,jose.ramos.684@property.invalid,Non-Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Bacolod,Western Visayas,Rep E,Ramon Dela Cruz,+639438741851,test@test.com,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Baguio,CAR,Rep E,Carlo Cruz,+639991313499,carlo.cruz.609@mail.test,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Cagayan De Oro,Northern Mindanao,Rep A,Carlo Flores,+639719656376,carlo.flores.46@mail.test,Prospect,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Cagayan De Oro,Northern Mindanao,Rep B,Luis Garcia,+639588510815,luis.garcia.405@events.example,Prospect,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Cagayan De Oro,Northern Mindanao,Rep B,Gela Reyes,+639902236656,gela.reyes.806@broker.test,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Cagayan De Oro,Northern Mindanao,Rep D,Bea Navarro,+639717402395,bea.navarro.1165@events.example,Non-Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Cebu City,Central Visayas,Rep B,Marco Cruz,+639270159816,marcocruz.486@mail.test,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Cebu City,Central Visayas,Rep B,Jose Cruz,+639268461361,jose.cruz.891@example.com,Non-Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Cebu City,Central Visayas,Rep E,Jose Castillo,+639218845891,jose.castillo.961@example.com,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Cebu City,Central Visayas,Rep A,Noel Delah Cruz,+639672534262,noel.delacruz.71@events.example,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Cebu City,Central Visayas,Rep F,Toni Santos,+639627455035,toni.santos.1185@broker.test,Prospect,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Davao City,Davao Region,Rep C,Noel Santos,+639466678968,noel.santos.548@example.com,Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Iloilo City,Western Visayas,Rep F,Nina Reyes R.,+639911630382,nina.reyesr..162@broker.test,Unknown,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Iloilo City,Western Visayas,Rep A,Mika Ramos,+639123012660,mika.ramos.480@events.example,Non-Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Iloilo City,Western Visayas,Rep B,Enzo (Mhay) Bautista,+639846978045,enzo(mhay).bautista.535@events.example,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Iloilo City,Western Visayas,Rep B,Enzo Garcia,+639365922920,enzo.garcia.890@broker.test,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Iloilo City,Western Visayas,Rep E,Marco Dela Cruz,+639167482997,marco.dela.1268@property.invalid,Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Imus,Calabarzon,Rep C,Carlo Rivera,+639294196915,carlo.rivera.35@property.invalid,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Imus,Calabarzon,Rep A,Enzo Torres,+639591253029,enzo.torres.289@mail.test,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Imus,Calabarzon,Rep F,Dina Rivera,+639306824111,dina.rivera.751@property.invalid,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Makati,NCR,Rep D,Toni Ramos,+639417266405,toni.ramos.215@example.com,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Makati,NCR,Rep E,Ana (Jun) Ramos,+639817627447,ana(jun).ramos.727@example.com,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Makati,NCR,Rep E,Jose Villanueva,+639840275819,jose.villanueva.1009@mail.test,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Makati,NCR,Rep E,Ana Garcia,+639710582488,ana.garcia.1148@events.example,Unknown,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Mandaue,Central Visayas,Rep E,Jose (Cj) Garcia,+639224392363,jose(cj).garcia.1073@mail.test,Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Mandaue,Central Visayas,Rep D,Marco Dela Cruz,+639663149772,marco.delacruz.1192@events.example,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Pasig,NCR,Rep A,Luis Rivera R.,+639206940511,luis.riverar..471@example.com,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Pasig,NCR,Rep D,Luis (Mhay) Villanueva,+639310430778,luis(mhay).villanueva.808@example.com,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Quezon City,NCR,Rep F,Rafa Reyes,+639610534743,rafa.reyes.23@broker.test,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,San Fernando,Central Luzon,Rep C,Luis Rivera,+639727320437,luis.rivera.17@events.example,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Santa Rosa,Calabarzon,Rep A,Carlo Bautista,+639824685323,,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Santa Rosa,Calabarzon,Rep D,Iris (Jun) Aquino,+639742052217,iris(jun).aquino.627@property.invalid,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Santa Rosa,Calabarzon,Rep D,Ramon Garcia,+639618515071,,Non-Partner,Emerging Producer,Low Priority,Invite to next event
+Emerging Producer,Santa Rosa,Calabarzon,Rep A,Jose Torres A.,+639850732531,jose.torresa..1151@mail.test,Unknown,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Santa Rosa,Calabarzon,Rep A,Cahrlo Bautista,+639268741842,,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Taguig,NCR,Rep A,Noel (Jun) Castillo,0284346902,noel(jun).castillo.342@example.com,Partner,Emerging Producer,Low Priority,Ask for referral
+Emerging Producer,Taguig,NCR,Rep B,Ana (Bong) Reyes,+639335173610,ana(bong).reyes.420@events.example,Partner,Emerging Producer,Low Priority,Request testimonial permission
+Emerging Producer,Bacolod,Western Visayas,Rep B,Luis Santos,9597849,luis.santos.827@property.invalid,Partner,Emerging Producer,Manual Review,Validate contact details first
+Emerging Producer,Bacolod,Western Visayas,Rep A,Nina Aquino,,nina.aquino.1072@property.invalid,Unknown,Emerging Producer,Manual Review,Validate contact details first
+Emerging Producer,Iloilo City,Western Visayas,Rep C,Dina Rivera,0289916071,dina.rivera.302events.example,Non-Partner,Emerging Producer,Manual Review,Validate contact details first
+Emerging Producer,Imus,Calabarzon,Rep B,Paolo Bautista,9725048,paolo.bautista.994@property.invalid,Non-Partner,Emerging Producer,Manual Review,Validate contact details first
+Emerging Producer,Quezon City,NCR,Rep B,Enzo Ramos,,na@email.com,Unknown,Emerging Producer,Manual Review,Validate contact details first
+Emerging Producer,Santa Rosa,Calabarzon,Rep B,Mika Rivera,0286757069,mika.rivera.780@property.invalid,Partner,Emerging Producer,Manual Review,Validate contact details first
+Emerging Producer,,Northern Mindanao,Rep C,Rafa Cruz,+639334498229,rafa.cruz.229@property.invalid,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,Angeles,Central Luzon,Rep A,Enzo Aquino,+639748983775,enzo.aquino.1113@events.example,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,Cagayan De Oro,Northern Mindanao,Rep D,Mara Rivera,+639491965329,mara.rivera.589@example.com,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,Cagayan De Oro,Northern Mindanao,Rep D,Mahra Rivera,+639504014216,mara.rivera.589@example.com,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,Cagayan De Oro,Northern Mindanao,Rep D,Mara Rivera,+639491965329,mara.rivera.1369@example.com,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,Cebu City,Central Visayas,Rep C,Paolo (Jun) Cruz,+639171295570,paolo(jun).cruz.460@example.com,Non-Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,Cebu City,Central Visayas,Rep A,Jose Mendoza,+639702148055,jose.mendoza.685@events.example,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,Imus,Calabarzon,Rep B,Lia Bautista,,lia.bautista.221@example.com,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Emerging Producer,San Fernando,Central Luzon,Rep D,Rafa (Jun) Dela Cruz,,rafa(jun).delacruz.662@mail.test,Partner,Emerging Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,,Central Visayas,Rep A,Gela Flores,+639745299899,gela.flores.969@broker.test,Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,,Ncr,Rep E,Ana Bautista,+639729860899,ana.bautista.1069@example.com,Unknown,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Angeles,Central Luzon,Rep E,Gelah Mendoza,+639807177097,gela.mendoza.110@property.invalid,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Bacolod,Western Visayas,Rep E,Rafa Dela Cruz,+639302844153,rafa.delacruz.103@property.invalid,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Bacolod,Western Visayas,Rep C,Marco Flores,+639516496046,marco.flores.256@mail.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Bacolod,Western Visayas,Rep F,Ramon Reyes,+639554340400,ramon.reyes.1090@property.invalid,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Bacolod,Western Visayas,Rep D,Marco Cruz,+639466195012,marco.cruz.422@events.example,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Baguio,CAR,Rep F,Bea Santos A.,+639798283655,bea.santosa..485@broker.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep B,Jose Rivera,,jose.rivera.983@events.example,Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep F,Liah Mendoza,+639786138905,lia.mendoza.151@mail.test,Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep B,Jose Delah Cruz,+639108755989,jose.delacruz.770@broker.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Cebu City,Central Visayas,Rep B,Marco Villanueva,+639676007366,marco.villanueva.286@broker.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Cebu City,Central Visayas,Rep D,Paolo Navarro,9803624,paolo.navarro.399@example.com,Unknown,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Cebu City,Central Visayas,Rep D,Kaye Castillo,+639542773703,kayecastillo.1033@events.example,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Cebu City,Central Visayas,Rep A,Jose Santos,+639954497490,jose.santos.1140@mail.test,Partner,Mid Producer,High Priority,Ask for referral
+Mid Producer,Davao City,Davao Region,Rep D,Mara Castillo R.,0288304328,mara.castillor..218@events.example,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Davao City,Davao Region,Rep A,Toni Flores,+639772465474,toni.flores.814@example.com,Unknown,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Davao City,Davao Region,Rep F,Toni (Cj) Ramos,+639879760311,toni(cj).ramos.1051@broker.test,Non-Partner,Mid Producer,High Priority,Invite to next event
+Mid Producer,Davao City,Davao Region,Rep E,Ramon Santos,+639544650820,ramon.santos.1180@example.com,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Davao City,Davao Region,Rep A,Mika Bautista,+639156334102,mika.bautista.336@property.invalid,Prospect,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Iloilo City,Western Visayas,Rep C,Kaye (Mhay) Aquino A.,+639287838504,kaye(mhay).aquinoa..74@property.invalid,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Iloilo City,Western Visayas,Rep B,Marco Garcia,,marco.garcia.453@events.example,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Iloilo City,Western Visayas,Rep C,Enzo Mendoza,+639825514376,enzo.mendoza.536@events.example,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Iloilo City,Western Visayas,Rep D,Dina Torres,+639607504217,dina.torres.577@example.com,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Iloilo City,Western Visayas,Rep D,Luis Mendoza,+639119151713,luis.mendoza.933@broker.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Iloilo City,Western Visayas,Rep A,Bea Ramos,+639515521213,bea.ramos.1153@example.com,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Imus,Calabarzon,Rep C,Marco Garcia,+639648476325,marco.garcia.135@mail.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Imus,Calabarzon,Rep F,Toni Villanueva,+639634360706,toni.villanueva.136@property.invalid,Non-Partner,Mid Producer,High Priority,Invite to next event
+Mid Producer,Imus,Calabarzon,Rep C,Ana Dela Cruz,+639380495983,ana.delacruz.633@events.example,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Imus,Calabarzon,Rep B,Jose Flores,+639247421124,jose.flores.754@example.com,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Imus,Calabarzon,Rep A,Noel (Mhay) Villanueva,+639985301362,noel(mhay).villanueva.762@example.com,Prospect,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Makati,NCR,Rep F,Kaye Castillo,+639415103946,kaye.castillo.596@broker.test,Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Makati,NCR,Rep F,Dina Reyes,+639995181259,dina.reyes.829@mail.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Makati,NCR,Rep A,Gela Torres,+639304538415,,Partner,Mid Producer,High Priority,Ask for referral
+Mid Producer,Mandaue,Central Visayas,Rep F,Mara Castillo,+639518272599,mara.castillo.39@property.invalid,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Mandaue,Central Visayas,Rep D,Nina Dela Cruz,+639248063845,ninadelacruz.205@property.invalid,Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Mandaue,Central Visayas,Rep C,Jose Reyes,+639748438973,jose.reyes.283@example.com,Non-Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Mandaue,Central Visayas,Rep D,Marco Cruz,+639419776718,marco.cruz.288@mail.test,Prospect,Mid Producer,High Priority,Invite to next event
+Mid Producer,Mandaue,Central Visayas,Rep B,Bea Mendoza,+639485835513,bea.mendoza.623@example.com,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Mandaue,Central Visayas,Rep D,Mika (Cj) Ramos,0281264208,mika(cj).ramos.965@events.example,Non-Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Mandaue,Central Visayas,Rep B,Mika Flores,+639916866256,mika.flores.1106@property.invalid,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Mandaue,Central Visayas,Rep D,Ninah Dela Cruz,+639678141451,ninadelacruz.205@property.invalid,Partner,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Pasig,NCR,Rep A,Enzo Navarro,+639341443232,enzo.navarro.142@events.example,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Pasig,NCR,Rep C,Ana Santos,+639125634223,ana.santos.753@mail.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Quezon City,NCR,Rep B,Nina Dela Cruz,+639235304952,nina.delacruz.522@events.example,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Quezon City,NCR,Rep B,Ramon Flores,+639936141567,ramon.flores.527@broker.test,Non-Partner,Mid Producer,High Priority,Invite to next event
+Mid Producer,Quezon City,NCR,Rep F,Lia Reyes M.,+639604427293,lia.reyesm..643@events.example,Partner,Mid Producer,High Priority,Request testimonial permission
+Mid Producer,Quezon City,NCR,Rep F,Dina Villanueva,+639670901873,dina.villanueva.1233@example.com,Prospect,Mid Producer,High Priority,Re-engage no-show registrant
+Mid Producer,Quezon City,NCR,Rep A,Toni (Mhahy) Cruz,+639700305820,toni(mhay).cruz.1104@mail.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Quezon City,NCR,Rep E,Ana (Cj) Mendoza,+639144653127,ana(cj).mendoza.528@property.invalid,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,San Fernando,Central Luzon,Rep A,Noel (Jun) Aquino,+639263876502,noel(jun).aquino.472@mail.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,San Fernando,Central Luzon,Rep E,Gela Mendoza,+639795667569,gelamendoza.629@mail.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,San Fernando,Central Luzon,Rep A,Jose Flores,+639569892694,jose.flores.804@mail.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,San Fernando,Central Luzon,Rep E,Ramon Castillo,+639516080174,ramon.castillo.824mail.test,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,San Fernando,Central Luzon,Rep E,Rafa Torres,0282332287,rafa.torres.203@broker.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Santa Rosa,Calabarzon,Rep C,Luis Rivera,+639320847782,luis.rivera.32@mail.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Santa Rosa,Calabarzon,Rep A,Bea Ramos,+639239461992,bea.ramos.182events.example,Non-Partner,Mid Producer,High Priority,Invite to next event
+Mid Producer,Santa Rosa,Calabarzon,Rep B,Enzo Rivera,+639902722922,enzo.rivera.262@example.com,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Santa Rosa,Calabarzon,Rep B,Bea (Cj) Castillo,0282868696,bea(cj).castillo.298@mail.test,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Santa Rosa,Calabarzon,Rep B,Carlo (Bong) Rivera,+639823475618,carlo(bong).rivera.488@events.example,Non-Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Santa Rosa,Calabarzon,Rep D,Jose (Mhay) Torres,+639341179621,jose(mhay).torres.901@mail.test,Prospect,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Taguig,NCR,Rep E,Carlo Ramos,+639411154657,carlo.ramos.877@property.invalid,Partner,Mid Producer,High Priority,Follow up after attended event
+Mid Producer,Taguig,NCR,Rep F,Nina Bautista,+639505362463,nina.bautista.963@events.example,Partner,Mid Producer,High Priority,Ask for referral
+Mid Producer,Bacolod,Western Visayas,Rep D,Ramon Cruz,,,Prospect,Mid Producer,Manual Review,Validate contact details first
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep F,Lia Mendoza,0284025314,na@email.com,Partner,Mid Producer,Manual Review,Validate contact details first
+Mid Producer,Davao City,Davao Region,Rep C,Rafa Dela Cruz,0285389071,rafa.delacruz.465example.com,Partner,Mid Producer,Manual Review,Validate contact details first
+Mid Producer,Quezon City,NCR,Rep D,Marco Ramos,9289082,marco.ramos.56@property.invalid,Non-Partner,Mid Producer,Manual Review,Validate contact details first
+Mid Producer,Quezon City,NCR,Rep D,Lia Dela Cruz,,lia.delacruz.421@property.invalid,Non-Partner,Mid Producer,Manual Review,Validate contact details first
+Mid Producer,San Fernando,Central Luzon,Rep C,Marco Santos,,na@email.com,Partner,Mid Producer,Manual Review,Validate contact details first
+Mid Producer,Santa Rosa,Calabarzon,Rep B,Kaye Santos R.,9553868,kaye.santosr..433@property.invalid,Partner,Mid Producer,Manual Review,Validate contact details first
+Mid Producer,,Central Luzon,Rep B,Jose Santos,+639475128923,jose.santos.673@broker.test,Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,,Davao Region,Rep A,Toni Dela Cruz,+639812767154,toni.delacruz.1164@broker.test,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Angeles,Central Luzon,Rep E,Dina (Bong) Villanueva,+639346214797,dina(bong).villanueva.257@events.example,Non-Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Angeles,Central Luzon,Rep F,Luis Navarro,+639684401930,luis.navarro.360@example.com,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Angeles,Central Luzon,Rep B,Iris Bautista,9559059,iris.bautista.821@broker.test,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Bacolod,Western Visayas,Rep C,Paolo Aquino,+639613380237,paolo.aquino.97@mail.test,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Bacolod,Western Visayas,Rep F,Noel Reyes,+639283519078,noel.reyes.1188@example.com,Non-Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Baguio,CAR,Rep F,Iris Santos,+639842058879,iris.santos.619@events.example,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Baguio,CAR,Rep E,Ana Flores,+639306585851,anaflores.691@events.example,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Baguio,CAR,Rep C,Gela Cruz,,gela.cruz.865@broker.test,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Baguio,CAR,Rep C,Dina Garcia,+639779208916,dina.garcia.1026@events.example,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Baguio,CAR,Rep B,Ramon Reyes,+639525108254,ramon.reyes.1084@property.invalid,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep E,Gela Rivera M.,+639967182764,gela.riveram..164@broker.test,Non-Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep A,Dina Cruz,+639476289931,dina.cruz.271@property.invalid,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep F,Bea Ramos,+639621371147,bea.ramos.417@broker.test,Non-Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep A,Lia Dela Cruz,+639963222701,lia.delacruz.571@example.com,Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep F,Mika (Bong) Torres,+639592007321,mika(bong).torres.881@events.example,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Cagayan De Oro,Northern Mindanao,Rep C,Enzo Cruz,+639630116520,enzo.cruz.1421@property.invalid,Non-Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Cebu City,Central Visayas,Rep D,Jose Dela Cruz,+639998969171,jose.delacruz.521mail.test,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Cebu City,Central Visayas,Rep E,Mika (Jun) Cruz,,mika(jun).cruz.576@example.com,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Cebu City,Central Visayas,Rep C,Toni Santos,+639424765489,toni.santos.839@property.invalid,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Cebu City,Central Visayas,Rep F,Luis Navarro,+639166142865,luis.navarro.1225@mail.test,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Cebu City,Central Visayas,Rep D,Jose Delah Cruz,+639856328935,jose.delacruz.521mail.test,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Cebu City,Central Visayas,Rep F,Noel Garcia,+639878400783,noel.garcia.253@events.example,Unknown,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Davao City,Davao Region,Rep E,Ana Rivera,+639249839455,ana.rivera.1235@mail.test,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Iloilo City,Western Visayas,Rep C,Mika Aquino,+639325326006,mika.aquino.826@events.example,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Iloilo City,Western Visayas,Rep F,Paolo Ramos,+639542587022,paolo.ramos.852@property.invalid,Non-Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Imus,Calabarzon,Rep F,Enzo (Jun) Torres,+639952756961,enzo(jun).torres.261@broker.test,Unknown,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Imus,Calabarzon,Rep A,Bea Villanueva,+639449644658,bea.villanueva.408events.example,Non-Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Imus,Calabarzon,Rep C,Iris Torres,+639777658938,iris.torres.998@events.example,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Makati,NCR,Rep F,Marco Flores,+639333424251,marco.flores.501@example.com,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Makati,NCR,Rep D,Bea Dela Cruz,,bea.dela.1390@example.com,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Mandaue,Central Visayas,Rep B,Carlo Bautista,,carlo.bautista.236@broker.test,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Mandaue,Central Visayas,Rep D,Ana Santos,+639938422380,ana.santos.260@mail.test,Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Mandaue,Central Visayas,Rep E,Rafa Rivera,+639800901707,rafa.rivera.587@mail.test,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Mandaue,Central Visayas,Rep F,Ana Dela Cruz,+639868746767,ana.delacruz.987@events.example,Non-Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Pasig,NCR,Rep F,Mika Navarro,+639923323179,mika.navarro.909@example.com,Unknown,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,San Fernando,Central Luzon,Rep A,Nina Dela Cruz,+639942818572,nina.delacruz.42@example.com,Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,San Fernando,Central Luzon,Rep F,Paolo Garcia R.,+639443924655,paolo.garciar..155@mail.test,Prospect,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,San Fernando,Central Luzon,Rep D,Enzo Bautista,+639814227112,enzo.bautista.512@example.com,Non-Partner,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,San Fernando,Central Luzon,Rep F,Mika Castillo,+639524135057,mika.castillo.547@property.invalid,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,San Fernando,Central Luzon,Rep A,Gela Flores,+639183141715,gelaflores.585@example.com,Non-Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,San Fernando,Central Luzon,Rep C,Noel Mendoza,+639892274482,noel.mendoza.1256@example.com,Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,San Fernando,Central Luzon,Rep F,Nina Ramos,+639505238105,nina.ramos.815@events.example,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Santa Rosa,Calabarzon,Rep B,Toni Flores R.,+639733109329,,Prospect,Mid Producer,Medium Priority,Invite to next event
+Mid Producer,Santa Rosa,Calabarzon,Rep B,Dina Aquino,+639237766493,dina.aquino.1063@example.com,Non-Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Santa Rosa,Calabarzon,Rep B,Enzo Reyes,+639164097049,enzo.reyes.1382@broker.test,Partner,Mid Producer,Medium Priority,Ask for referral
+Mid Producer,Taguig,NCR,Rep D,Enzo Aquino,+639735848638,enzo.aquino.58@broker.test,Non-Partner,Mid Producer,Medium Priority,Request testimonial permission
+Mid Producer,Taguig,NCR,Rep A,Iris Bautista,+639768561833,iris.bautista.523@property.invalid,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Taguig,NCR,Rep A,Ramon Flores,+639989619944,ramon.flores.854@broker.test,Partner,Mid Producer,Medium Priority,Re-engage no-show registrant
+Mid Producer,Taguig,NCR,Rep D,Enzo Bautista,+639912028964,enzo.bautista.1094@events.example,Partner,Mid Producer,Medium Priority,Ask for referral
+New / Low Production,,Calabarzon,Rep C,Kaye Mendoza,+639859109692,kaye.mendoza.692@property.invalid,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,,Central Luzon,Rep F,Bea Cruz,,bea.cruz.458@broker.test,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,,Central Visayas,Rep A,Dina Flores,+639728014280,dina.flores.330@property.invalid,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,,Davao Region,Rep F,Lia Ramos,+639643785536,lia.ramos.656@events.example,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,,Ncr,Rep C,Iris Dela Cruz,+639110756591,iris.delacruz.711@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,,Western Visayas,Rep C,Gela Aquino,+639864839240,gela.aquino.20@broker.test,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Angeles,Central Luzon,Rep E,Kaye Mendoza,+639326020897,,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Angeles,Central Luzon,Rep E,Kaye (Bong) Santos,+639920590303,kaye(bong).santos.513@property.invalid,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Angeles,Central Luzon,Rep F,Kaye Torres,+639842507739,kaye.torres.539@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Angeles,Central Luzon,Rep D,Toni Mendoza,,toni.mendoza.760@mail.test,Unknown,New / Low Production,High Priority,Invite to next event
+New / Low Production,Angeles,Central Luzon,Rep C,Noel Castillo,+639754027644,noel.castillo.934@example.com,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Angeles,Central Luzon,Rep B,Ana Castillo,+639173061709,ana.castillo.1119@property.invalid,Prospect,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Angeles,Central Luzon,Rep B,Toni Rivera,+639434858459,toni.rivera.1149@broker.test,Unknown,New / Low Production,High Priority,Request testimonial permission
+New / Low Production,Angeles,Central Luzon,Rep D,Jose Rivera,+639260702892,jose.rivera.1242@mail.test,Non-Partner,New / Low Production,High Priority,Request testimonial permission
+New / Low Production,Bacolod,Western Visayas,Rep A,Lia Aquino,+639867909555,lia.aquino.55@property.invalid,Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Bacolod,Western Visayas,Rep F,Toni Villanueva,,toni.villanueva.132@broker.test,Non-Partner,New / Low Production,High Priority,Invite to next event
+New / Low Production,Bacolod,Western Visayas,Rep D,Dina Navarro,+639286831359,dina.navarro.559@mail.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Bacolod,Western Visayas,Rep E,Lia Navarro,+639760543128,lia.navarro.728@events.example,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Bacolod,Western Visayas,Rep C,Marco Aquino,+639225908498,marco.aquino.868@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Bacolod,Western Visayas,Rep A,Nina Bautista,+639358052590,nina.bautista.60@property.invalid,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Bacolod,Western Visayas,Rep A,Toni Garcia,,toni.garcia.128@mail.test,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Bacolod,Western Visayas,Rep B,Iris Flores,+639807285478,iris.flores.668@example.com,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Baguio,CAR,Rep B,Ramon (Jun) Villanueva,+639647606241,ramon(jun).villanueva.441@broker.test,Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Baguio,CAR,Rep A,Lia Reyes,+639942278686,lia.reyes.586@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Baguio,CAR,Rep B,Iris Cruz,+639731338369,iris.cruz.709@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Baguio,CAR,Rep C,Marco Cruz,+639228870491,marco.cruz.861@events.example,Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Baguio,CAR,Rep D,Mara Ramos,,mara.ramos.1167@mail.test,Partner,New / Low Production,High Priority,Ask for referral
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep E,Noel (Cj) Rivera,+639944632239,noel(cj).rivera.179@mail.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep F,Mika Flores,9556424,mika.flores.185@mail.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep C,Nina (Cj) Mendoza,+639194328192,,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep D,Lia Bautista,+639699456819,lia.bautista.879@mail.test,Non-Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep E,Rafa Castillo,+639837693221,rafa.castillo.1011@broker.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep A,Toni Mendoza,+639553154337,toni.mendoza.1319property.invalid,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep E,Iris Bautista,+639182146538,iris.bautista.598@mail.test,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep E,Nina Flores,+639380833617,nina.flores.1247@events.example,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep D,Noel Torres,+639631830315,noel.torres.95@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep D,Nina Ramos,+639969208254,nina.ramos.224@events.example,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep E,Noel Navarro,+639874324672,noel.navarro.272@property.invalid,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep A,Carlo Rivera,+639514893990,,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep F,Ana Reyes,+639565354855,ana.reyes.1205@example.com,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep D,Ana Castillo,+639365585263,ana.castillo.1260@broker.test,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep E,Iris Ramos,9559841,iris.ramos.866@mail.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Cebu City,Central Visayas,Rep E,Mika Mendoza,+639517387534,mika.mendoza.64@mail.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Davao City,Davao Region,Rep B,Ana Garcia,+639474051072,ana.garcia.52@events.example,Non-Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Davao City,Davao Region,Rep E,Rafa Garcia,+639525038325,rafa.garcia.75@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Davao City,Davao Region,Rep A,Mika Rivera,+639607150723,mika.rivera.353@example.com,Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Davao City,Davao Region,Rep A,Bea Santos,+639703810953,bea.santos.423property.invalid,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Davao City,Davao Region,Rep E,Iris (Cj) Torres,9829788,iris(cj).torres.443@example.com,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Davao City,Davao Region,Rep D,Marco Cruz,+639854957360,marco.cruz.1150@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Iloilo City,Western Visayas,Rep B,Gela Torres,+639832327144,gela.torres.154@mail.test,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Iloilo City,Western Visayas,Rep C,Carlo Reyes,+639224709973,carlo.reyes.173@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Iloilo City,Western Visayas,Rep C,Mika Castillo,+639899325740,mika.castillo.180@example.com,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Iloilo City,Western Visayas,Rep A,Enzo Torres,+639569919375,enzo.torres.415@property.invalid,Partner,New / Low Production,High Priority,Ask for referral
+New / Low Production,Iloilo City,Western Visayas,Rep D,Ana Torres,9905425,ana.torres.566@example.com,Prospect,New / Low Production,High Priority,Invite to next event
+New / Low Production,Iloilo City,Western Visayas,Rep F,Ramon Reyes,+639619961025,ramon.reyes.875@events.example,Non-Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Iloilo City,Western Visayas,Rep E,Noel Flores,+639137220956,noel.flores.1186@example.com,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Iloilo City,Western Visayas,Rep C,Mara Mendoza,,mara.mendoza.1229@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Iloilo City,Western Visayas,Rep D,Enzo Cruz,+639435240106,enzo.cruz.606@events.example,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Imus,Calabarzon,Rep F,Mara Santos,+639974477901,mara.santos.211@property.invalid,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Imus,Calabarzon,Rep A,Ana Villanueva,+639179963417,ana.villanueva.297@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Imus,Calabarzon,Rep D,Jose Mendoza,0283855718,jose.mendoza.776@mail.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Imus,Calabarzon,Rep E,Luis (Bong) Mendoza,,luis(bong).mendoza.850@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Imus,Calabarzon,Rep E,Mara Ramos,+639510595668,mara.ramos.858@broker.test,Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Imus,Calabarzon,Rep C,Ana Reyes A.,+639826272729,ana.reyesa..999@events.example,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Imus,Calabarzon,Rep A,Bea Ramos,+639139779216,bea.ramos.1066@events.example,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Makati,NCR,Rep F,Paolo Bautista,,paolo.bautista.68@broker.test,Unknown,New / Low Production,High Priority,Invite to next event
+New / Low Production,Makati,NCR,Rep D,Kaye Flores M.,+639673778566,,Non-Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Makati,NCR,Rep A,Mara Bautista,+639213348842,mara.bautista.392@property.invalid,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Makati,NCR,Rep D,Marco Reyes,+639409065447,marco.reyes.677@example.com,Prospect,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Makati,NCR,Rep C,Iris Santos,+639959828134,,Non-Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Makati,NCR,Rep C,Dina Bautista,,dina.bautista.1057@events.example,Non-Partner,New / Low Production,High Priority,Request testimonial permission
+New / Low Production,Makati,NCR,Rep B,Iris Torres,+639934867235,iris.torres.1095@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Makati,NCR,Rep F,Paolo Ramos,+639185886371,paolo.ramos.771@property.invalid,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Mandaue,Central Visayas,Rep F,Marco Santos,9585670,marco.santos.41@mail.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Mandaue,Central Visayas,Rep F,Rafa Ramos,+639639298049,,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Mandaue,Central Visayas,Rep A,Nina Villanueva,+639535553172,nina.villanueva.402@events.example,Non-Partner,New / Low Production,High Priority,Invite to next event
+New / Low Production,Mandaue,Central Visayas,Rep B,Noel Castillo,+639687563733,noel.castillo.403@events.example,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Mandaue,Central Visayas,Rep D,Enzo Castillo,+639798929500,enzo.castillo.810@events.example,Partner,New / Low Production,High Priority,Ask for referral
+New / Low Production,Mandaue,Central Visayas,Rep B,Bea Villanueva,+639613436728,,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Mandaue,Central Visayas,Rep F,Kaye Dela Cruz,+639317115166,kaye.delacruz.1036@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Mandaue,Central Visayas,Rep C,Marco Aquino A.,9697678,marco.aquinoa..1216@mail.test,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Pasig,NCR,Rep D,Noel Torres,+639701923926,,Non-Partner,New / Low Production,High Priority,Invite to next event
+New / Low Production,Pasig,NCR,Rep D,Bea Mendoza,9233786,bea.mendoza.640@broker.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Pasig,NCR,Rep F,Bea Castillo,+639664534683,bea.castillo.663@property.invalid,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Pasig,NCR,Rep C,Bea Aquino M.,+639690041837,bea.aquinom..697@example.com,Partner,New / Low Production,High Priority,Ask for referral
+New / Low Production,Pasig,NCR,Rep B,Bea (Bong) Bautista,+639535626844,bea(bong).bautista.724@property.invalid,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Pasig,NCR,Rep B,Bea (Jun) Dela Cruz,+639515428706,,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Quezon City,NCR,Rep C,Marco Navarro,,marco.navarro.530@example.com,Partner,New / Low Production,High Priority,Request testimonial permission
+New / Low Production,Quezon City,NCR,Rep E,Nina Rivera,+639907375964,nina.rivera.884events.example,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Quezon City,NCR,Rep F,Bea Villanueva,0284994339,bea.villanueva.1157@events.example,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Quezon City,NCR,Rep B,Bea Ramos,+639923125729,bea.ramos.1189@mail.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Quezon City,NCR,Rep B,Noel Navarro,+639588982650,noel.navarro.1230@events.example,Partner,New / Low Production,High Priority,Ask for referral
+New / Low Production,San Fernando,Central Luzon,Rep F,Luis Mendoza A.,+639435713347,luis.mendozaa..507@events.example,Non-Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,San Fernando,Central Luzon,Rep E,Enzo (Jun) Villanueva,+639971083746,enzo(jun).villanueva.856@property.invalid,Prospect,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,San Fernando,Central Luzon,Rep C,Gela Navarro,+639987693740,gela.navarro.1030@mail.test,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,San Fernando,Central Luzon,Rep F,Noel Torres,+639255122626,noel.torres.38@broker.test,Partner,New / Low Production,High Priority,Ask for referral
+New / Low Production,San Fernando,Central Luzon,Rep E,Ana Cruz,+639170010816,,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,San Fernando,Central Luzon,Rep F,Jose Flores A.,+639775378834,jose.flores.1387@mail.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,San Fernando,Central Luzon,Rep E,Paholo Santos,+639257708080,paolo.santos.764@broker.test,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,San Fernando,Central Luzon,Rep C,Ana Ramos,+639753322717,ana.ramos.1187@mail.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep F,Dina Reyes,+639525015409,dina.reyes.29@mail.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep C,Toni Torres,+639921828754,toni.torres.144@property.invalid,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep A,Ana Torres,+639104962128,ana.torres.248@example.com,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep B,Jose Dela Cruz,,jose.delacruz.367@events.example,Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Santa Rosa,Calabarzon,Rep B,Nina Aquino,9257667,nina.aquino.579@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep D,Luis Aquino,,luis.aquino.591@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep F,Enzo Dela Cruz R.,+639912870120,enzo.delacruzr..900property.invalid,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep E,Lia Garcia,+639141565694,lia.garcia.1004@example.com,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep C,Ramon Rivera,+639942331909,ramon.rivera.1049@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep C,Rafa Villanueva,+639853697534,rafa.villanueva.1154@broker.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Santa Rosa,Calabarzon,Rep D,Mika Rivera,+639627236495,mika.rivera.1370@property.invalid,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Taguig,NCR,Rep D,Nina Dela Cruz A.,+639461375987,nina.delacruza..287@example.com,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Taguig,NCR,Rep B,Gela Aquino,+639542952979,gela.aquino.379@broker.test,Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Taguig,NCR,Rep E,Rafa Garcia,+639192235414,rafa.garcia.564@broker.test,Partner,New / Low Production,High Priority,Request testimonial permission
+New / Low Production,Taguig,NCR,Rep F,Paolo Ramos,+639452600963,paolo.ramos.743@events.example,Unknown,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Taguig,NCR,Rep C,Gela Mendoza,+639230326592,gela.mendoza.842@mail.test,Non-Partner,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Taguig,NCR,Rep F,Iris Rivera,+639960773323,iris.rivera.853@example.com,Non-Partner,New / Low Production,High Priority,Re-engage no-show registrant
+New / Low Production,Taguig,NCR,Rep C,Iris Torres,+639118993145,iris.torres.1155@property.invalid,Unknown,New / Low Production,High Priority,Invite to next event
+New / Low Production,Taguig,NCR,Rep B,Dina Bautista,+639433485227,dina.bautista.1037@events.example,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,Taguig,NCR,Rep F,Enzo Riverah,+639115947454,enzo.rivera.496@property.invalid,Prospect,New / Low Production,High Priority,Follow up after attended event
+New / Low Production,,Central Luzon,Rep F,Carlo Reyes,+639100069140,carlo.reyes.1470@mail.test,Prospect,New / Low Production,Low Priority,Invite to next event
+New / Low Production,,Western Visayas,Rep F,Paolo Rivera,+639156683323,paolo.rivera.1381@broker.test,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Angeles,Central Luzon,Rep E,Mara Rivera,+639637861257,mara.rivera.807@mail.test,Prospect,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Angeles,Central Luzon,Rep C,Rafa Mendoza,+639881245170,rafa.mendoza.860@property.invalid,Unknown,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Angeles,Central Luzon,Rep B,Ramon Rivera,+639374573949,ramon.rivera.1029@events.example,Prospect,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Angeles,Central Luzon,Rep A,Noel Castillo A.,+639381959951,noel.castillo.1309@example.com,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Bacolod,Western Visayas,Rep B,Iris Mendoza,+639552464303,,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Bacolod,Western Visayas,Rep A,Mara Reyes,+639128574488,mara.reyes.338@events.example,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Bacolod,Western Visayas,Rep F,Enzo Bautista,0289084612,enzo.bautista.487@events.example,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Baguio,CAR,Rep D,Enzo Torres,,enzo.torres.161@mail.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Baguio,CAR,Rep F,Bea Villanueva,+639183766036,bea.villanueva.176@broker.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Baguio,CAR,Rep D,Jose (Bong) Flores,+639110606192,jose(bong).flores.232@property.invalid,Prospect,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Baguio,CAR,Rep F,Mara Santos,+639774080681,mara.santos.281@property.invalid,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Baguio,CAR,Rep C,Bea Garcia,+639193219736,bea.garcia.316@property.invalid,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Baguio,CAR,Rep C,Iris Dela Cruz,+639755395012,iris.delacruz.322@events.example,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Baguio,CAR,Rep C,Jose Torres,+639783903654,,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Baguio,CAR,Rep E,Mika Cruz,+639725475342,mika.cruz.732@mail.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Baguio,CAR,Rep B,Paholo Villanueva A.,+639424912703,paolo.villanuevaa..138@example.com,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep D,Dina Ramos,9203276,dina.ramos.195@broker.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep F,Dina Garcia,+639996591446,dina.garcia.396@events.example,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep C,Ramon Mendoza,+639984864776,ramon.mendoza.636@events.example,Unknown,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep D,Enzo Cruz,+639743713888,enzo.cruz.828@property.invalid,Unknown,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep E,Lia Santos,+639278065616,lia.santos.846@property.invalid,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep E,Carlo Santos,+639792248106,,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep D,Marco Dela Cruz,+639984932348,marco.delacruz.418@broker.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Cebu City,Central Visayas,Rep A,Carlo (Cj) Mendoza,,carlo(cj).mendoza.483@mail.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Cebu City,Central Visayas,Rep A,Enzo Torres,+639903965595,enzo.torres.515@example.com,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Cebu City,Central Visayas,Rep E,Noel Santos,0285734973,noel.santos.618@mail.test,Prospect,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Cebu City,Central Visayas,Rep B,Ana Bautista,+639603274380,ana.bautista.570@property.invalid,Prospect,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Cebu City,Central Visayas,Rep B,Anah Cruz,+639266857941,ana.cruz.1131@example.com,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Davao City,Davao Region,Rep E,Dina Santos,+639818097270,dina.santos.370@events.example,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Davao City,Davao Region,Rep D,Bea Navarro,+639976893213,bea.navarro.413@broker.test,Unknown,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Davao City,Davao Region,Rep D,Nina Dela Cruz A.,+639538768738,nina.delacruza..468@property.invalid,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Davao City,Davao Region,Rep E,Gela Mendoza,+639188526502,gela.mendoza.552@mail.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Davao City,Davao Region,Rep C,Toni Villanueva,,toni.villanueva.774@broker.test,Prospect,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Davao City,Davao Region,Rep A,Gela Bautista,+639308763144,gela.bautista.914@broker.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Davao City,Davao Region,Rep C,Enzo Flores,+639429590966,enzo.flores.966@events.example,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Davao City,Davao Region,Rep D,Ninah Dela Cruz A.,+639543152819,nina.delacruza..468@property.invalid,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Davao City,Davao Region,Rep E,Paholo Rivera,+639563834545,paolo.rivera.326@broker.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Davao City,Davao Region,Rep E,Carlo Dela Cruz,+639456038568,carlo.delacruz.938@example.com,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Iloilo City,Western Visayas,Rep C,Marco Flores,+639981338643,marco.flores.703@broker.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Iloilo City,Western Visayas,Rep D,Jose Villanueva M.,+639621445676,jose.villanuevam..766@example.com,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Iloilo City,Western Visayas,Rep E,Toni Cruz,+639785200046,toni.cruz.816@mail.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Iloilo City,Western Visayas,Rep D,Lia (Jun) Ramos,0281418014,lia(jun).ramos.1044@events.example,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Iloilo City,Western Visayas,Rep E,Rafa Mendoza,+639785898386,rafa.mendoza.1086@mail.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Iloilo City,Western Visayas,Rep B,Ahna Flores,,ana.flores.1198@events.example,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Iloilo City,Western Visayas,Rep C,Bea Flores,+639668409032,bea.flores.572@mail.test,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Imus,Calabarzon,Rep C,Dina Villanueva,+639134028437,dina.villanueva.907@events.example,Unknown,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Imus,Calabarzon,Rep F,Toni Flores R.,+639273544078,toni.floresr..958@events.example,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Imus,Calabarzon,Rep D,Iris Castillo,+639746921308,,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Makati,NCR,Rep C,Carlo Garcia M.,+639806381029,carlo.garciam..99@broker.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Makati,NCR,Rep F,Jose Aquino M.,+639673846809,jose.aquinom..339@mail.test,Unknown,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Makati,NCR,Rep C,Dina (Cj) Mendoza,+639499543821,dina(cj).mendoza.371@example.com,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Mandaue,Central Visayas,Rep B,Ramon Reyes R.,+639771151734,ramon.reyesr..334@mail.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Mandaue,Central Visayas,Rep A,Toni Ramos,+639808275078,,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Mandaue,Central Visayas,Rep D,Ana Ramos,+639532653428,,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Mandaue,Central Visayas,Rep C,Dina Reyes,+639262889923,dina.reyes.1413@broker.test,Prospect,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Pasig,NCR,Rep A,Jose Reyes,+639253285573,josereyes.83@mail.test,Prospect,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Pasig,NCR,Rep D,Dina Flores,+639570573525,dina.flores.975@broker.test,Prospect,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Pasig,NCR,Rep A,Rafa Villanueva,+639862297684,rafa.villanueva.1014@events.example,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Pasig,NCR,Rep C,Jose Mendoza,,jose.mendoza.1137@example.com,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Pasig,NCR,Rep D,Mara Flores,+639167213886,mara.flores.1166@broker.test,Unknown,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Pasig,NCR,Rep E,Luis (Cj) Ramos,+639244280147,luis.ramos.1402@broker.test,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Quezon City,NCR,Rep E,Marco (Bong) Bautista,+639716056718,marco(bong).bautista.108@events.example,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Quezon City,NCR,Rep C,Toni Flores,+639297849097,toni.flores.247@mail.test,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Quezon City,NCR,Rep D,Ana Villanueva,+639132582665,ana.villanueva.455@mail.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Quezon City,NCR,Rep F,Jose Garcia,+639126554775,jose.garcia.615@events.example,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Quezon City,NCR,Rep D,Mika Cruz,0283322578,mika.cruz.729@events.example,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Quezon City,NCR,Rep B,Jose Reyes,+639775715148,jose.reyes.948@events.example,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Quezon City,NCR,Rep B,Mara (Mhay) Rivera,+639391452845,mara(mhay).rivera.1135@mail.test,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,San Fernando,Central Luzon,Rep E,Jose Villanueva,+639480891664,jose.villanueva.14@broker.test,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,San Fernando,Central Luzon,Rep B,Enzo Santos,+639858966717,test@test.com,Non-Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,San Fernando,Central Luzon,Rep A,Mika Cruz,+639750390758,mika.cruz.758@property.invalid,Partner,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Santa Rosa,Calabarzon,Rep F,Jose (Bong) Bautista,+639938938654,jose(bong).bautista.24@property.invalid,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Santa Rosa,Calabarzon,Rep F,Luis (Mhay) Castillo,+639648771916,,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Santa Rosa,Calabarzon,Rep B,Lia Reyes,+639519708375,lia.reyes.115@property.invalid,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Santa Rosa,Calabarzon,Rep D,Mika Ramos,9432367,mika.ramos.234@events.example,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Santa Rosa,Calabarzon,Rep E,Jose Garcia,+639175920703,jose.garcia.1003@property.invalid,Prospect,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Santa Rosa,Calabarzon,Rep F,Jose (Bong) Bahutista,+639546562007,jose(bong).bautista.24@property.invalid,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Taguig,NCR,Rep A,Noel Reyes,+639887625219,noel.reyes.139@events.example,Unknown,New / Low Production,Low Priority,Request testimonial permission
+New / Low Production,Taguig,NCR,Rep A,Kaye Reyes,+639154464718,kaye.reyes.578@events.example,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Taguig,NCR,Rep F,Luis Rivera,+639316589220,luis.rivera.1060@events.example,Partner,New / Low Production,Low Priority,Ask for referral
+New / Low Production,Taguig,NCR,Rep A,Paolo Reyes R.,+639978327288,paolo.reyesr..1238@property.invalid,Non-Partner,New / Low Production,Low Priority,Invite to next event
+New / Low Production,Angeles,Central Luzon,Rep A,Mika Villanueva,0287475143,none@none.com,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Bacolod,Western Visayas,Rep B,Kaye Navarro,,kaye.navarro.476example.com,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Baguio,CAR,Rep F,Dina Torres,9298212,na@email.com,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep D,Rafa (Bong) Cruz,,none@none.com,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep C,Enzo Aquino,,,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep C,Bea Castillo,,bea.castillo.1115@property.invalid,Prospect,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Cebu City,Central Visayas,Rep F,Paolo Garcia,9478528,paolo.garcia.840@property.invalid,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Davao City,Davao Region,Rep B,Paolo Villanueva,,paolo.villanueva.9@property.invalid,Non-Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Davao City,Davao Region,Rep A,Paolo Ramos,,paolo.ramos.529@property.invalid,Prospect,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Iloilo City,Western Visayas,Rep A,Carlo Santos,0286819550,carlo.santos.563@property.invalid,Non-Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Imus,Calabarzon,Rep F,Bea Garcia,9622824,na@email.com,Non-Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Makati,NCR,Rep A,Rafa Ramos,,rafa.ramos.209@property.invalid,Unknown,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Makati,NCR,Rep D,Kahye Flores M.,9294361,,Non-Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Quezon City,NCR,Rep A,Mika Santos,0285721829,mika.santos.96broker.test,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Quezon City,NCR,Rep A,Iris Ramos,9988027,iris.ramos.592events.example,Partner,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Santa Rosa,Calabarzon,Rep B,Nina (Jun) Bautista,0282779992,na@email.com,Prospect,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,Taguig,NCR,Rep F,Enzo Rivera,0285174190,enzo.rivera.496@property.invalid,Prospect,New / Low Production,Manual Review,Validate contact details first
+New / Low Production,,Ncr,Rep A,Lia (Mhay) Rivera,,lia(mhay).rivera.641@events.example,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Angeles,Central Luzon,Rep C,Enzo Reyes R.,+639110447166,enzo.reyesr..346mail.test,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Bacolod,Western Visayas,Rep A,Luis Castillo,+639543156297,luis.castillo.357@events.example,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Bacolod,Western Visayas,Rep B,Nina Rivera,+639806504196,test@test.com,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Bacolod,Western Visayas,Rep E,Nina Santos,+639840340555,na@email.com,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Baguio,CAR,Rep F,Iris Torres,0289704638,iris.torres.519@mail.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Baguio,CAR,Rep F,Marco Aquino,+639991597054,marco.aquino.1074@broker.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep F,Nina Mendoza,+639527463212,nina.mendoza.172@mail.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep D,Luis Mendoza,+639415033925,luis.mendoza.375@mail.test,Unknown,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cagayan De Oro,Northern Mindanao,Rep C,Mara Torres,+639815979312,none@none.com,Unknown,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cebu City,Central Visayas,Rep E,Gela Reyes,+639754419931,gela.reyes.111@broker.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cebu City,Central Visayas,Rep A,Carlo Cruz,+639707627921,carlo.cruz.241@property.invalid,Prospect,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cebu City,Central Visayas,Rep F,Dina Ramos,,dina.ramos.639@broker.test,Unknown,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cebu City,Central Visayas,Rep F,Mara Mendoza,+639790398574,mara.mendoza.974@events.example,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cebu City,Central Visayas,Rep C,Mika Dela Cruz,0282703193,mika.delacruz.1162@events.example,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Cebu City,Central Visayas,Rep F,Mara Mendoza,+639159527309,,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Davao City,Davao Region,Rep E,Gela Flores,+639461800654,gela.flores.654@mail.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Iloilo City,Western Visayas,Rep A,Lia Flores,+639996009633,lia.flores.183@property.invalid,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Iloilo City,Western Visayas,Rep E,Ramon Cruz,+639283212147,ramon.cruz.617@events.example,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Iloilo City,Western Visayas,Rep C,Iris (Bong) Dela Cruz,+639809910305,iris(bong).delacruz.625@broker.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Iloilo City,Western Visayas,Rep A,Liah Flores,+639996228487,lia.flores.183@property.invalid,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Imus,Calabarzon,Rep D,Paolo Cruz,+639473428195,paolo.cruz.85@example.com,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Imus,Calabarzon,Rep F,Marco Cruz,+639722034520,marco.cruz.200@events.example,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Makati,NCR,Rep E,Dina Cruz,+639455370843,dina.cruz.583@example.com,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Makati,NCR,Rep B,Jose Cruz,+639447876301,jose.cruz.1061@mail.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Mandaue,Central Visayas,Rep E,Enzo Flores,+639653438522,enzo.flores.77@property.invalid,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Pasig,NCR,Rep D,Enzo Villanueva,+639446704693,enzo.villanueva.603@mail.test,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Pasig,NCR,Rep F,Mara Dela Cruz,+639448003689,mara.delacruz.1019@events.example,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Pasig,NCR,Rep B,Luis Navarro,,luisnavarro.1125@example.com,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Quezon City,NCR,Rep C,Rafa Rivera,+639884906285,rafa.rivera.1145@events.example,Unknown,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,San Fernando,Central Luzon,Rep A,Dina Rivera,+639902533238,dina.rivera.78@example.com,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,San Fernando,Central Luzon,Rep B,Rafa Navarro,+639793236466,rafa.navarro.106@events.example,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,San Fernando,Central Luzon,Rep C,Jose Navarro,+639524772642,jose.navarro.362@example.com,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Taguig,NCR,Rep E,Ana Flores,+639367987890,ana.flores.140@broker.test,Non-Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Taguig,NCR,Rep D,Iris Ramos,+639195192564,iris.ramos.174@property.invalid,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+New / Low Production,Taguig,NCR,Rep E,Nina Castillo,+639510371138,nina.castillo.358@events.example,Partner,New / Low Production,Medium Priority,Re-engage no-show registrant
+Top Producer,,,Rep E,Gela Reyes,0287937113,gela.reyes.127@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,,,Rep C,Noel Navarro,,noel.navarro.786@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,,,Rep E,Carlo Bautista,+639391151964,carlo.bautista.1234@broker.test,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,,Calabarzon,Rep F,Rafa Villanueva,+639420009927,rafa.villanueva.1077@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,,Car,Rep B,Kaye Castillo,+639849396947,kaye.castillo.117@events.example,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,,Central Luzon,Rep E,Iris Bautista,+639463715437,iris.bautista.637@events.example,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,,Central Luzon,Rep B,Iris Dela Cruz,+639529172597,iris.delacruz.747property.invalid,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,,Central Luzon,Rep E,Enzo Mendoza,,enzo.mendoza.1010@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,,Central Luzon,Rep E,Bea Reyes,+639745865886,bea.reyes.1016@example.com,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,,Central Luzon,Rep B,Iris Dela Cruz,+639199808364,,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,,Central Luzon,Rep C,Iris Ramos,+639457122172,iris.ramos.1481@events.example,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,,Central Visayas,Rep B,Dina Torres,,dina.torres.18@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,,Central Visayas,Rep F,Kaye Castillo,+639653531369,kayecastillo.459@property.invalid,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,,Central Visayas,Rep D,Rafa Reyes,+639257665970,rafa.reyes.1080@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,,Central Visayas,Rep F,Ana (Bong) Mendoza,,ana(bong).mendoza.1110@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,,Ncr,Rep F,Rafa Torres,+639723297167,rafa.torres.427@events.example,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,,Ncr,Rep E,Luis (Mhay) Garcia,+639712160084,luis(mhay).garcia.594@property.invalid,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,,Ncr,Rep B,Paolo Santos,+639225383518,paolo.santos.1028@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,,Western Visayas,Rep F,Jose Garcia,+639831753742,jose.garcia.702@mail.test,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,,Western Visayas,Rep A,Dina Cruz,+639502417255,dina.cruz.785@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,,Western Visayas,Rep D,Luis Aquino,+639725093495,luis.aquino.835@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep C,Rafa (Bong) Mendoza,+639684374924,rafa(bong).mendoza.104events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Angeles,Central Luzon,Rep B,Paolo Cruz,+639900481795,na@email.com,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep A,Carlo Bautista,+639549535004,carlo.bautista.194@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep D,Rafa Rivera,0284794161,rafa.rivera.242@events.example,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Angeles,Central Luzon,Rep F,Nina (Mhay) Santos,+639859147005,nina(mhay).santos.265@example.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep E,Marco (Mhay) Aquino R.,+639232887808,marco(mhay).aquinor..278@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Angeles,Central Luzon,Rep C,Luis Santos,+639395664597,luis.santos.337@property.invalid,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep C,Kaye Ramos,+639145735585,kayeramos.345@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Angeles,Central Luzon,Rep A,Nina Rivera,9267301,nina.rivera.391@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep B,Toni Reyes,+639238502512,toni.reyes.482@example.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep F,Marco Rivera,+639117609635,marco.rivera.495@mail.test,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Angeles,Central Luzon,Rep E,Ramon Garcia,+639300905816,ramon.garcia.516@mail.test,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Angeles,Central Luzon,Rep E,Iris Castillo,+639213906270,iris.castillo.550@mail.test,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Angeles,Central Luzon,Rep A,Mika Santos,+639635925731,mika.santos.611@events.example,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Angeles,Central Luzon,Rep B,Ana Navarro,+639487822289,ana.navarro.669@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep E,Kaye Rivera,+639207891010,kaye.rivera.670@example.com,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Angeles,Central Luzon,Rep F,Marco Flores,+639993453667,marco.flores.837@property.invalid,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Angeles,Central Luzon,Rep A,Marco Santos M.,0284118965,marco.santosm..903@events.example,Unknown,Top Producer,High Priority,Request testimonial permission
+Top Producer,Angeles,Central Luzon,Rep B,Carlo Ramos,+639578717508,carlo.ramos.908property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep B,Jose Dela Cruz,+639535067407,jose.delacruz.937@property.invalid,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Angeles,Central Luzon,Rep F,Carlo (Jun) Reyes,+639441456503,carlo(jun).reyes.943@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Angeles,Central Luzon,Rep C,Gela Bautista,+639191336409,gela.bautista.1079@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep E,Lia Dela Cruz,+639617473947,lia.delacruz.1207@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Angeles,Central Luzon,Rep E,Enzo Cruz,+639799496862,enzo.cruz.1212@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Angeles,Central Luzon,Rep F,Marco Garcia,+639609610743,marco.garcia.1143@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Angeles,Central Luzon,Rep D,Lia Villanueva,+639257932074,lia.villanueva.444@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep D,Ana Rivera,+639603199277,ana.rivera.47@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep C,Rafa Mendoza,+639100907216,rafa.mendoza.86@broker.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep B,Ana Santos,+639404381566,ana.santos.196@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep A,Toni Aquino,0288219408,toni.aquino.235@broker.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep A,Mika Villanueva,+639709146328,mika.villanueva.348@events.example,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Bacolod,Western Visayas,Rep E,Jose Dela Cruz,+639747677836,jose.delacruz.366@property.invalid,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep B,Ramon Torres,+639712121492,ramon.torres.382@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep C,Kaye Castillo,9759330,kaye.castillo.411@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep A,Enzo Ramos,+639597942068,na@email.com,Unknown,Top Producer,High Priority,Request testimonial permission
+Top Producer,Bacolod,Western Visayas,Rep B,Gela Flores,+639555896514,gela.flores.574@example.com,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep E,Mika Torres,+639415335573,mika.torres.613@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep B,Gela Castillo,+639641788545,,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep F,Carlo Garcia,+639801581051,carlo.garcia.721@mail.test,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Bacolod,Western Visayas,Rep B,Ramon Santos,+639981200726,ramon.santos.746@events.example,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep B,Gela Villanueva,+639833211668,gelavillanueva.818@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep A,Lia Torres,+639446124675,lia.torres.885@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep D,Bea Torres,9606440,bea.torres.1100@example.com,Unknown,Top Producer,High Priority,Request testimonial permission
+Top Producer,Bacolod,Western Visayas,Rep E,Nina (Jun) Mendoza,+639466636000,nina(jun).mendoza.1130@events.example,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Bacolod,Western Visayas,Rep E,Nina Reyes,+639842858821,nina.reyes.1255@example.com,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep A,Mika Reyes,,mika.reyes.1258@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Bacolod,Western Visayas,Rep B,Gelah Castillo,+639145275291,,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Bacolod,Western Visayas,Rep B,Toni Aquino,+639233351514,toni.aquino.34@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep A,Jose Aquino,+639396663779,jose.aquino.79@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep F,Luis Castillo,+639261858237,luis.castillo.87@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Baguio,CAR,Rep D,Kaye Castillo,+639416670724,kaye.castillo.214@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Baguio,CAR,Rep A,Lia Navarro,+639241480360,,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Baguio,CAR,Rep D,Rafa Flores,+639905258995,rafa.flores.245@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Baguio,CAR,Rep B,Ana Cruz,+639880055561,ana.cruz.251@events.example,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Baguio,CAR,Rep C,Carlo Dela Cruz,+639223890756,,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,Baguio,CAR,Rep C,Jose Flores,+639663293649,jose.flores.279@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Baguio,CAR,Rep F,Iris Mendoza,,iris.mendoza.349@example.com,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Baguio,CAR,Rep E,Nina Flores,,nina.flores.429@broker.test,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep A,Dina Rivera,+639533259812,dina.rivera.432@broker.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Baguio,CAR,Rep F,Mika Dela Cruz,+639225490072,mika.delacruz.502@events.example,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep F,Iris Navarro,+639830102701,iris.navarro.511@broker.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Baguio,CAR,Rep F,Mara (Cj) Bautista,+639770664978,mara(cj).bautista.538@broker.test,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Baguio,CAR,Rep E,Mara Villanueva,+639538151133,mara.villanueva.543@example.com,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Baguio,CAR,Rep C,Bea (Cj) Villanueva,0282719964,bea(cj).villanueva.642@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Baguio,CAR,Rep F,Nina Torres,+639982655296,nina.torres.696@broker.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep A,Mika Bautista M.,+639372352211,mika.bautistam..791@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep C,Kaye Santos,+639984036769,kaye.santos.889@property.invalid,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Baguio,CAR,Rep C,Lia Garcia,+639254553724,lia.garcia.964mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Baguio,CAR,Rep C,Nina (Mhay) Reyes,+639144357053,nina(mhay).reyes.1083@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Baguio,CAR,Rep F,Carlo Navarro,+639382213304,carlo.navarro.1114@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep B,Gela Dela Cruz,+639286285009,gela.delacruz.1139@broker.test,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Baguio,CAR,Rep D,Toni Garcia,+639438238404,toni.garcia.1144@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep C,Nina Reyes,+639178277268,nina.reyes.1248@events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Baguio,CAR,Rep C,Marco Flores,+639233817858,marco.flores.1292@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep F,Cahrlo Navarro,+639399751215,carlo.navarro.1114@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep E,Carlo Aquino,+639435822656,carlo.aquino.913@example.com,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Baguio,CAR,Rep F,Mikah Rivera,+639596476502,mika.rivera.741@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep A,Noel Gahrcia,+639442044359,noel.garcia.1170@broker.test,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Baguio,CAR,Rep E,Kaye Castillo,+639131960636,kaye.castillo.436@property.invalid,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Baguio,CAR,Rep B,Lia Reyes,+639212200043,liareyes.293@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep F,Luis Aquino,+639983461101,,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep B,Mara (Bong) Villanueva,+639867264613,mara(bong).villanueva.43@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep C,Marco Aquino,+639334967962,marco.aquino.62@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep C,Dina Mendoza,+639609692866,dina.mendoza.116@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep E,Ramon Santos,+639133454047,ramon.santos.197@mail.test,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep A,Rafa Garcia,+639650642002,rafa.garcia.212@property.invalid,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep A,Carlo Mendoza,+639708357626,carlo.mendoza.216@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep C,Toni Santos,+639844243959,toni.santos.249@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep C,Ramon Bautista,+639360924078,ramon.bautista.258@property.invalid,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep B,Dina Aquino,+639611932334,,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep E,Jose Castillo,+639787838003,jose.castillo.303@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep C,Paolo Garcia R.,0282491354,paolo.garciar..329@events.example,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep B,Iris Bautista,+639473548801,iris.bautista.381@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep A,Ana Mendoza,+639453001596,ana.mendoza.446@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep E,Enzo Bautista,+639449014047,enzo.bautista.537@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep B,Lia Villanueva,9413427,lia.villanueva.738@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep D,Paolo Torres,+639654958674,paolo.torres.834@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep F,Gela Mendoza,+639472235127,gela.mendoza.857@example.com,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep B,Rafa Aquino,+639810440545,rafa.aquino.985@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep E,Noel (Bong) Dela Cruz,+639140496670,noel(bong).delacruz.1200@example.com,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep D,Mika (Cj) Reyes,+639615526496,mika(cj).reyes.1226@events.example,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep A,Cahrlo Villanueva,+639872451274,test@test.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep D,Luis Cruz,+639925475286,luis.cruz.1393@example.com,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep E,Nina Reyes,+639817749643,nina.reyes.593@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cebu City,Central Visayas,Rep F,Enzo Rivera R.,+639951259770,enzo.riverar..10@property.invalid,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep D,Ramon Ramos,+639127844075,ramon.ramos.25@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep F,Dina Santos,+639569439797,dina.santos.107@events.example,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Cebu City,Central Visayas,Rep A,Rafa Ramos,+639220197376,rafa.ramos.146@events.example,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Cebu City,Central Visayas,Rep E,Carlo (Mhay) Bautista,+639688022218,carlo(mhay).bautista.228@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep B,Gela Villanueva,0283808973,gela.villanueva.347@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep F,Paolo Dela Cruz,+639445349940,paolo.delacruz.380@property.invalid,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Cebu City,Central Visayas,Rep D,Mika Aquino,+639218422566,,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cebu City,Central Visayas,Rep F,Gela Aquino,+639950130477,gela.aquino.447@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cebu City,Central Visayas,Rep A,Gela Garcia,+639954853638,gela.garcia.638@property.invalid,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cebu City,Central Visayas,Rep E,Jose Torres,9904622,jose.torres.700@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cebu City,Central Visayas,Rep C,Toni Cruz,+639937205838,toni.cruz.788@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cebu City,Central Visayas,Rep B,Lia Castillo,+639307685343,lia.castillo.843@example.com,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cebu City,Central Visayas,Rep B,Iris Garcia,+639980542203,iris.garcia.873@broker.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep C,Jose Flores,+639868886242,jose.flores.882@broker.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Cebu City,Central Visayas,Rep D,Kaye Reyes R.,+639355365077,kaye.reyesr..917@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep A,Enzo Castillo,+639456392765,enzo.castillo.945@property.invalid,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Cebu City,Central Visayas,Rep C,Paolo Mendoza,+639106857232,paolo.mendoza.992@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cebu City,Central Visayas,Rep E,Dina Torres,,dinatorres.1136@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cebu City,Central Visayas,Rep D,Paolo Mendoza A.,+639149581300,paolo.mendozaa..1190@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep F,Lia Ramos,+639697745955,lia.ramos.1195@property.invalid,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Cebu City,Central Visayas,Rep F,Marco Aquino,+639551215649,marco.aquino.749@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Cebu City,Central Visayas,Rep A,Toni Ramos,+639689855013,toni.ramos.533@mail.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Cebu City,Central Visayas,Rep F,Lia Garcia,+639772534029,liagarcia.1456@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Davao City,Davao Region,Rep A,Mara Rivera,+639210979433,mara.rivera.73@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Davao City,Davao Region,Rep A,Enzo Dela Cruz,+639756974271,enzo.delacruz.81@property.invalid,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Davao City,Davao Region,Rep C,Toni Garcia,9859068,toni.garcia.100@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Davao City,Davao Region,Rep C,Enzo Villanueva,,enzo.villanueva.105@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Davao City,Davao Region,Rep C,Jose Garcia,+639379773009,jose.garcia.149@example.com,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Davao City,Davao Region,Rep B,Carlo Torres,+639813583383,carlo.torres.153@example.com,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Davao City,Davao Region,Rep F,Nina Reyes M.,+639636704515,nina.reyesm..285@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Davao City,Davao Region,Rep A,Toni Ramos,+639829164047,toniramos.327@property.invalid,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Davao City,Davao Region,Rep B,Enzo Navarro M.,+639299023150,enzo.navarrom..390@mail.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Davao City,Davao Region,Rep A,Mara Castillo,+639870894212,mara.castillo.562example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Davao City,Davao Region,Rep A,Luis Santos R.,+639906273014,luissantosr..604@events.example,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Davao City,Davao Region,Rep C,Kaye Mendoza,+639813087668,kaye.mendoza.628@broker.test,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,Davao City,Davao Region,Rep F,Marco Reyes,+639314522023,marco.reyes.783@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Davao City,Davao Region,Rep F,Lia Rivera,+639538397459,lia.rivera.799@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Davao City,Davao Region,Rep D,Ana Santos A.,+639816474926,ana.santosa..906example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Davao City,Davao Region,Rep D,Mika Flores,+639564883668,mika.flores.1078@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Davao City,Davao Region,Rep F,Bea Garcia,+639263663881,bea.garcia.1101@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Davao City,Davao Region,Rep C,Bea Aquino,+639806413232,bea.aquino.1152@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Davao City,Davao Region,Rep B,Kaye Ramos,+639375127328,kaye.ramos.1228@events.example,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Davao City,Davao Region,Rep A,Kahye (Jun) Bautista,+639198787996,kaye(jun).bautista.742@property.invalid,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Davao City,Davao Region,Rep B,Cahrlo Dela Cruz,+639100733116,carlo.delacruz.541@broker.test,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Davao City,Davao Region,Rep C,Paholo Mendoza,+639153955911,paolo.mendoza.12@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Davao City,Davao Region,Rep A,Kaye (Jun) Bautista,+639784370498,,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep B,Marco Torres,+639193917253,marco.torres.13@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Iloilo City,Western Visayas,Rep D,Jose Mendoza M.,+639859581819,jose.mendozam..19@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep B,Paolo Aquino M.,,paolo.aquinom..150@mail.test,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Iloilo City,Western Visayas,Rep B,Ramon Dela Cruz,,ramon.delacruz.166@events.example,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep F,Enzo Navarro,+639132194538,,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep B,Carlo Dela Cruz,+639180063181,carlo.delacruz.191@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep E,Nina Flores,+639970954507,nina.flores.307@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Iloilo City,Western Visayas,Rep C,Enzo Reyes,0289286286,enzo.reyes.314@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep A,Nina Ramos,+639932791549,nina.ramos.319@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep A,Iris Flores,+639870389649,iris.flores.409@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep E,Paolo Aquino,,paolo.aquino.454@events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Iloilo City,Western Visayas,Rep F,Lia (Jun) Castillo,0281386421,lia(jun).castillo.510@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep B,Marco Reyes,+639829980674,marco.reyes.534@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep C,Marco Castillo,+639878951235,marco.castillo.545@broker.test,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Iloilo City,Western Visayas,Rep B,Kaye Ramos,+639794014504,kaye.ramos.554@broker.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep C,Iris (Bong) Villanueva,+639885443641,iris(bong).villanueva.631@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep C,Iris Navarro,+639781904034,iris.navarro.634@example.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep D,Luis Flores,+639103725920,luis.flores.710@mail.test,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Iloilo City,Western Visayas,Rep A,Carlo Castillo,+639694579523,carlo.castillo.763@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep B,Marco Ramos,+639577785924,marco.ramos.794@events.example,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep D,Nina Bautista,+639297863577,nina.bautista.847@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep E,Mara Ramos,+639541883558,mara.ramos.848@example.com,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Iloilo City,Western Visayas,Rep E,Enzo Flores,+639407986819,enzo.flores.869@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep A,Gela Navarro,+639392154621,gela.navarro.871@property.invalid,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep E,Gela Aquino,+639563587612,gela.aquino.872@example.com,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep E,Kaye Aquino,+639648536890,kaye.aquino.880@mail.test,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep A,Nina Villanueva,+639410326076,nina.villanueva.936@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Iloilo City,Western Visayas,Rep E,Bea Aquino,+639771372031,bea.aquino.1081@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Iloilo City,Western Visayas,Rep C,Mara (Bong) Ramos,+639167342698,mara(bong).ramos.1098@mail.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Iloilo City,Western Visayas,Rep F,Lia Torres,+639805440926,lia.torres.1434@example.com,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep E,Nina Cruz,+639861493595,nina.cruz.5@example.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep C,Bea (Bong) Cruz,+639854149252,bea(bong).cruz.122@example.com,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Imus,Calabarzon,Rep C,Mara Torres,+639314613705,mara.torres.165@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep E,Ana Mendoza,0282598546,ana.mendoza.169@events.example,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep C,Dina Flores,+639523710091,dina.flores.181@events.example,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep A,Luis Garcia,+639895517410,luis.garcia.190@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Imus,Calabarzon,Rep F,Rafa Mendoza,+639736025275,rafa.mendoza.275example.com,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep C,Carlo Villanueva,+639192957925,carlo.villanueva.305broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Imus,Calabarzon,Rep A,Bea Dela Cruz,+639800279052,,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Imus,Calabarzon,Rep B,Nina Bautista,+639840110445,nina.bautista.335@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep B,Iris Bautista,+639870999303,iris.bautista.343@broker.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep D,Kaye Aquino,+639321215499,kaye.aquino.359@mail.test,Unknown,Top Producer,High Priority,Request testimonial permission
+Top Producer,Imus,Calabarzon,Rep D,Kaye Ramos,,kaye.ramos.383@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep C,Mara Navarro,+639734145459,mara.navarro.439@mail.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep A,Mara (Cj) Flores M.,+639967101498,mara(cj).floresm..448@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep A,Paolo Navarro R.,+639461104917,na@email.com,Prospect,Top Producer,High Priority,Request testimonial permission
+Top Producer,Imus,Calabarzon,Rep F,Kaye (Mhay) Mendoza,+639380610244,kaye(mhay).mendoza.484@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Imus,Calabarzon,Rep A,Toni (Mhay) Aquino,+639576576370,toni(mhay).aquino.490@mail.test,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Imus,Calabarzon,Rep D,Dina Dela Cruz M.,9240675,dina.delacruzm..630@events.example,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Imus,Calabarzon,Rep F,Mara Garcia,+639605873543,mara.garcia.693@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Imus,Calabarzon,Rep C,Iris Reyes,+639459682765,iris.reyes.705@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep C,Enzo Reyes,+639168986799,enzo.reyes.759@property.invalid,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Imus,Calabarzon,Rep C,Gela Torres R.,+639981659091,gela.torresr..801@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep F,Kaye Santos M.,+639276155825,kaye.santosm..925@property.invalid,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep E,Rafa Aquino,,rafa.aquino.1043@mail.test,Prospect,Top Producer,High Priority,Request testimonial permission
+Top Producer,Imus,Calabarzon,Rep F,Paolo Castillo,+639384383670,paolo.castillo.1050@example.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep B,Ana Cruz R.,+639109270709,ana.cruzr..1099@events.example,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep A,Nina Ramos,+639592664363,nina.ramos.1123@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Imus,Calabarzon,Rep D,Rafa Garcia,+639339927569,rafa.garcia.1199@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep C,Mikah Reyes,+639625238701,mika.reyes.1132@broker.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep D,Nina Cruz,+639415116558,,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Imus,Calabarzon,Rep E,Mara Torres,+639531713529,,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Imus,Calabarzon,Rep B,Beah Bautista,+639569897129,bea.bautista.726@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Imus,Calabarzon,Rep E,Marco Santos,+639699548269,,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Imus,Calabarzon,Rep E,Paolo Cruz,+639149423726,paolo.cruz.986@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Imus,Calabarzon,Rep E,Marco Santos,+639426995969,marco.santos.569@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep F,Toni Navarro,+639488409942,na@email.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep E,Toni Mendoza,+639402772011,toni.mendoza.101@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep D,Mara Castillo,+639762471268,mara.castillo.148@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Makati,NCR,Rep E,Iris Castillo,+639361925558,iris.castillo.198@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep A,Jose Mendoza,,jose.mendoza.294@events.example,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Makati,NCR,Rep D,Ana Villanueva,+639359082597,ana.villanueva.377@events.example,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep F,Paolo Santos,+639951384114,paolo.santos.434@property.invalid,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep E,Noel Rivera,+639997154540,noel.rivera.470@example.com,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep B,Carlo Ramos,0286066582,carlo.ramos.474@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep F,Rafa Torres,+639831914321,rafa.torres.551@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep D,Kaye Torres,+639265233085,kaye.torres.715@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep C,Iris Navarro,+639389253787,iris.navarro.777@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep B,Carlo Garcia,+639344650887,carlo.garcia.887@events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Makati,NCR,Rep B,Gela Cruz,+639659573739,gela.cruz.979@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep F,Carlo Cruz,+639211708196,carlo.cruz.1046@example.com,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep B,Toni Villanueva,+639310214613,toni.villanueva.1093events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Makati,NCR,Rep E,Kaye Garcia,+639117813828,kaye.garcia.1168@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Makati,NCR,Rep D,Bea Castillo,+639367431001,bea.castillo.1181@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep B,Noel Reyes,+639548507874,noel.reyes.1184@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Makati,NCR,Rep B,Ana Mendoza,+639573154028,ana.mendoza.1365@events.example,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Mandaue,Central Visayas,Rep F,Dina Bautista,+639981225394,dina.bautista.44@property.invalid,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep F,Iris Ramos,+639320592320,iris.ramos.80@example.com,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Mandaue,Central Visayas,Rep E,Kaye Santos,+639676315818,kaye.santos.88@events.example,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep A,Lia Castillo,+639668857949,lia.castillo.199@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep E,Mara Garcia,+639901542829,mara.garcia.219@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep C,Toni Bautista,+639176808771,toni.bautista.361@property.invalid,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Mandaue,Central Visayas,Rep B,Ana (Bong) Navarro,+639208925204,ana(bong).navarro.424@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep C,Mara Ramos,+639912292159,mara.ramos.449@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep A,Nina Cruz,+639208116958,,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Mandaue,Central Visayas,Rep B,Rafa Cruz,+639815761180,rafa.cruz.680@example.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep F,Lia Bautista,+639616575105,lia.bautista.695@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Mandaue,Central Visayas,Rep A,Paolo Mendoza,+639924850559,paolo.mendoza.859@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep F,Marco Castillo,+639688932794,marco.castillo.874@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Mandaue,Central Visayas,Rep F,Kaye (Jun) Aquino,+639938347595,kaye(jun).aquino.915@property.invalid,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Mandaue,Central Visayas,Rep D,Nina Santos,+639729137296,nina.santos.976@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Mandaue,Central Visayas,Rep D,Enzo Cruz,+639338016154,enzo.cruz.1224@broker.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep D,Toni Reyes,+639467582605,toni.reyes.1245@example.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Mandaue,Central Visayas,Rep B,Rahfa Flores,+639358967714,rafa.flores.1025@example.com,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Mandaue,Central Visayas,Rep B,Lia Garcia,+639464035022,lia.garcia.1323@broker.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Pasig,NCR,Rep F,Luis Flores,+639206126539,luis.flores.69@broker.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep E,Enzo Cruz,+639249354798,,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep E,Mika Ramos,+639898565157,mikaramos.187@example.com,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Pasig,NCR,Rep B,Ana Rivera,+639480192565,ana.rivera.325@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Pasig,NCR,Rep D,Toni Aquino,+639350216085,toni.aquino.365@mail.test,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Pasig,NCR,Rep F,Jose Rivera,+639688004235,jose.rivera.445@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep B,Rafa Santos,0283235530,rafa.santos.478@example.com,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep E,Toni Mendoza,,tonimendoza.531@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep F,Mika Flores,,mika.flores.567@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Pasig,NCR,Rep B,Nina Torres,+639997919800,,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Pasig,NCR,Rep C,Iris Garcia,+639673276146,iris.garcia.626@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Pasig,NCR,Rep A,Jose Villanueva,+639838253461,jose.villanueva.671@mail.test,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Pasig,NCR,Rep B,Kaye Dela Cruz,+639717176037,kaye.delacruz.767@property.invalid,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Pasig,NCR,Rep D,Kaye Santos,,kaye.santos.792@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Pasig,NCR,Rep D,Toni Navarro,+639228135445,toni.navarro.805@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Pasig,NCR,Rep C,Ana Reyes,+639600096136,ana.reyes.836@example.com,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,Pasig,NCR,Rep E,Rafa Ramos,+639817409491,rafa.ramos.841@events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Pasig,NCR,Rep E,Marco Torres,+639781975351,marco.torres.991@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep F,Iris (Jun) Garcia,+639659522662,iris(jun).garcia.1202@broker.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Pasig,NCR,Rep D,Carlo Rivera,+639261112561,carlo.rivera.1231@broker.test,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Pasig,NCR,Rep E,Lia Flores,+639265921456,lia.flores.1246@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep A,Marco Aquino,,marco.aquino.1250@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Pasig,NCR,Rep D,Mika Garcia,,mika.garcia.1326@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Pasig,NCR,Rep B,Ninah Torres,+639386145162,,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Pasig,NCR,Rep A,Iris Rivera,+639209129300,iris.rivera.1359@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Pasig,NCR,Rep C,Beah Castillo,+639153511935,beacastillo.387@property.invalid,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep C,Mika Aquino,+639491729957,mika.aquino.27@events.example,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Quezon City,NCR,Rep B,Bea Navarro,9284244,bea.navarro.61@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep E,Lia Navarro,+639468750772,,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Quezon City,NCR,Rep D,Dina Castillo,+639627412144,dina.castillo.94@property.invalid,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep B,Toni Rivera,+639895266228,toni.rivera.98@broker.test,Prospect,Top Producer,High Priority,Request testimonial permission
+Top Producer,Quezon City,NCR,Rep F,Nina Bautista,9371225,nina.bautista.152@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep F,Luis Torres M.,+639673544347,luis.torresm..167@events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Quezon City,NCR,Rep F,Bea Santos,+639514587053,bea.santos.273@example.com,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Quezon City,NCR,Rep C,Iris Mendoza R.,+639981318494,,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep F,Kaye Torres,+639805225451,kaye.torres.331@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep F,Carlo Garcia,+639960655269,carlo.garcia.419@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep A,Mika Ramos,+639676764607,mika.ramos.477@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Quezon City,NCR,Rep F,Nina Reyes,+639179167640,nina.reyes.520@property.invalid,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Quezon City,NCR,Rep F,Luis (Bong) Navarro,,luis(bong).navarro.575@broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Quezon City,NCR,Rep A,Jose Villanueva,+639485023271,jose.villanueva.651@property.invalid,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep C,Paolo Torres,+639292691242,paolo.torres.682@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Quezon City,NCR,Rep C,Mara Dela Cruz,+639212329564,mara.delacruz.744@property.invalid,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,Quezon City,NCR,Rep B,Kaye Garcia,+639974412797,,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep B,Nina Flores R.,+639700243849,nina.floresr..849@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Quezon City,NCR,Rep B,Bea Flores,9174333,bea.flores.912@example.com,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Quezon City,NCR,Rep B,Ramon Reyes,+639225228367,ramon.reyes.997@property.invalid,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Quezon City,NCR,Rep D,Mara Ramos,+639415992062,mara.ramos.1042@property.invalid,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep D,Mara Aquino,+639439695462,mara.aquino.1062@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Quezon City,NCR,Rep C,Marco (Cj) Bautista,+639664418295,,Unknown,Top Producer,High Priority,Follow up after attended event
+Top Producer,Quezon City,NCR,Rep A,Jose Villahnueva,+639572290418,jose.villanueva.651@property.invalid,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,San Fernando,Central Luzon,Rep A,Ramon Villanueva,9318814,ramon.villanueva.202@events.example,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,San Fernando,Central Luzon,Rep C,Marco Aquino,+639814588984,test@test.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,San Fernando,Central Luzon,Rep D,Nina Santos,+639739040010,nina.santos.270@property.invalid,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,San Fernando,Central Luzon,Rep A,Marco Villanueva,+639680461220,marco.villanueva.400@events.example,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,San Fernando,Central Luzon,Rep C,Rafa Mendoza,+639201709875,rafa.mendoza.425@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,San Fernando,Central Luzon,Rep B,Toni Ramos,,toni.ramos.532@events.example,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,San Fernando,Central Luzon,Rep F,Gela (Jun) Cruz,+639383564631,gela(jun).cruz.561@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,San Fernando,Central Luzon,Rep A,Nina Navarro,+639962669751,nina.navarro.621@broker.test,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,San Fernando,Central Luzon,Rep F,Kaye Bautista,+639582213789,kaye.bautista.679@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,San Fernando,Central Luzon,Rep F,Toni Garcia,+639574046554,toni.garcia.1034@broker.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,San Fernando,Central Luzon,Rep F,Lia Flores,+639786186655,lia.flores.1175@broker.test,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,San Fernando,Central Luzon,Rep F,Iris Bautista,+639842044434,iris.bautista.1204@property.invalid,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,San Fernando,Central Luzon,Rep C,Jose Rivera,+639904922804,jose.rivera.1024@example.com,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,San Fernando,Central Luzon,Rep C,Nina Garcia,+639973879047,nina.garcia.967@broker.test,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,San Fernando,Central Luzon,Rep B,Luis Cruz,+639622360489,luis.cruz.1350@example.com,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,San Fernando,Central Luzon,Rep B,Marco Rivera,+639863378360,marco.rivera.500@events.example,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,San Fernando,Central Luzon,Rep A,Gelah Garcia,+639261720789,gela.garcia.118example.com,Unknown,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep E,Mara Bautista,+639184848473,mara.bautista.33@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Santa Rosa,Calabarzon,Rep E,Rafa Torres,+639765917991,rafa.torres.91@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep E,Nina Bautista,+639447151416,na@email.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep F,Gela Cruz,+639517392051,gelacruz.171@mail.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Santa Rosa,Calabarzon,Rep A,Mara Ramos,+639296141921,mara.ramos.201@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Santa Rosa,Calabarzon,Rep F,Marco Santos,+639946121817,,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep B,Iris Navarro,+639984290984,iris.navarro.254@example.com,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep E,Paolo Dela Cruz,+639205716412,paolo.delacruz.372@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep A,Lia Castillo,+639193989710,lia.castillo.650@mail.test,Prospect,Top Producer,High Priority,Request testimonial permission
+Top Producer,Santa Rosa,Calabarzon,Rep E,Gela Ramos,+639514153996,gela.ramos.736@example.com,Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Santa Rosa,Calabarzon,Rep A,Ana Rivera,+639294822327,none@none.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Santa Rosa,Calabarzon,Rep D,Paolo Cruz,+639748791463,paolo.cruz.883@events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Santa Rosa,Calabarzon,Rep C,Luis Cruz,9657946,luis.cruz.923@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep F,Toni Castillo,+639168446042,test@test.com,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Santa Rosa,Calabarzon,Rep D,Noel Aquino,+639931228887,noel.aquino.1027@property.invalid,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Santa Rosa,Calabarzon,Rep F,Nina Castillo,+639882075489,nina.castillo.1159@events.example,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Santa Rosa,Calabarzon,Rep B,Ramon Aquino,+639772867321,test@test.com,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Santa Rosa,Calabarzon,Rep F,Jose Rivera,+639344473452,jose.rivera.1222@example.com,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep A,Toni Santos,+639559846377,toni.santos.1237@events.example,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Santa Rosa,Calabarzon,Rep C,Marco Ramos A.,+639614792732,marco.ramos.1279@events.example,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Santa Rosa,Calabarzon,Rep E,Kahye Villanueva,+639972361257,kaye.villanueva.131@mail.test,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Santa Rosa,Calabarzon,Rep F,Carlo (Jun) Santos,+639815558903,carlo.santos.1352@mail.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Santa Rosa,Calabarzon,Rep A,Paholo (Cj) Navarro R.,+639985440807,paolo(cj).navarror..657@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Santa Rosa,Calabarzon,Rep F,Rahmon Garcia,+639669887852,ramon.garcia.658@property.invalid,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Santa Rosa,Calabarzon,Rep E,Toni Mendozah,+639704357497,toni.mendoza.557@property.invalid,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Taguig,NCR,Rep C,Dina Flores,+639383513440,dina.flores.40@broker.test,Unknown,Top Producer,High Priority,Request testimonial permission
+Top Producer,Taguig,NCR,Rep E,Paolo Aquino,+639798390595,paolo.aquino.65@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep F,Luis (Jun) Aquino,+639331888389,luis(jun).aquino.89@property.invalid,Prospect,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep B,Carlo Villanueva,+639824403719,carlo.villanueva.189@property.invalid,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep F,Luis Flores,+639632770394,luis.flores.304@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep A,Bea Mendoza,+639259655922,bea.mendoza.442@example.com,Partner,Top Producer,High Priority,Ask for referral
+Top Producer,Taguig,NCR,Rep D,Ana Santos,+639926022986,ana.santos.466@property.invalid,Unknown,Top Producer,High Priority,Invite to next event
+Top Producer,Taguig,NCR,Rep D,Paolo Rivera,+639280800624,paolo.rivera.494@broker.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,Taguig,NCR,Rep A,Bea Navarro,+639787702277,bea.navarro.737@property.invalid,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep F,Lia Santos,+639252843373,lia.santos.773@broker.test,Prospect,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep D,Kaye Garcia,+639352276946,,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep E,Paolo Reyes,+639392485399,paolo.reyes.819@property.invalid,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep D,Ana Dela Cruz,+639314798425,ana.delacruz.845@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep C,Luis Santos,+639101830144,luis.santos.904@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep C,Iris Castillo,+639921914762,iris.castillo.932@example.com,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep C,Marco Rivera,+639610254758,marco.rivera.988@events.example,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep A,Luis Castillo,+639298515617,luis.castillo.1047@mail.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep E,Paolo Flores,,paolo.flores.1052@events.example,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Taguig,NCR,Rep B,Enzo Cruz M.,+639451838684,enzo.cruzm..1054@events.example,Non-Partner,Top Producer,High Priority,Request testimonial permission
+Top Producer,Taguig,NCR,Rep B,Noel Dela Cruz,+639340561242,noel.delacruz.1112@broker.test,Non-Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep D,Ana Cruz,+639712703234,ana.cruz.1124broker.test,Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep C,Luis Santos,+639101830144,luis.santos.1288@property.invalid,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep F,Ana Reyes,,ana.reyes.1355@events.example,Prospect,Top Producer,High Priority,Invite to next event
+Top Producer,Taguig,NCR,Rep D,Mara Cruz,+639843422768,mara.cruz.462@broker.test,Partner,Top Producer,High Priority,Follow up after attended event
+Top Producer,Taguig,NCR,Rep C,Luis Sahntos,+639132519164,luis.santos.904@mail.test,Non-Partner,Top Producer,High Priority,Re-engage no-show registrant
+Top Producer,Taguig,NCR,Rep B,Mika Cruz A.,+639273434331,mika.cruz.1462@mail.test,Non-Partner,Top Producer,High Priority,Invite to next event
+Top Producer,,,Rep A,Gela Cruz,9637422,gela.cruz.935@property.invalid,Unknown,Top Producer,Manual Review,Validate contact details first
+Top Producer,,Calabarzon,Rep C,Ramon Aquino R.,,ramon.aquinor..1031@property.invalid,Unknown,Top Producer,Manual Review,Validate contact details first
+Top Producer,Angeles,Central Luzon,Rep E,Enzo Navarro,,na@email.com,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Bacolod,Western Visayas,Rep E,Carlo Torres,,,Non-Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Baguio,CAR,Rep D,Kaye Castillo,,,Non-Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Cagayan De Oro,Northern Mindanao,Rep F,Bea Reyes,0281987408,,Unknown,Top Producer,Manual Review,Validate contact details first
+Top Producer,Cebu City,Central Visayas,Rep E,Bea Rivera,0289369101,bea.rivera.1108example.com,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Cebu City,Central Visayas,Rep F,Paholo Dela Cruz,,paolo.delacruz.380@property.invalid,Non-Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Davao City,Davao Region,Rep B,Ana Santos,,ana.santos.1097@property.invalid,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Iloilo City,Western Visayas,Rep C,Nina (Mhay) Aquino,9654232,,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Imus,Calabarzon,Rep B,Gela Castillo,9366641,gela.castillo.217@property.invalid,Non-Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Imus,Calabarzon,Rep D,Noel Mendoza,,noel.mendoza.1133@property.invalid,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Makati,NCR,Rep A,Lia Villanueva,,lia.villanueva.1210@property.invalid,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Mandaue,Central Visayas,Rep A,Lia Flores,,liaflores.761@property.invalid,Non-Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Quezon City,NCR,Rep C,Gela Navarro,0281962611,gela.navarro.775@property.invalid,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Quezon City,NCR,Rep D,Ana Torres,0282338364,ana.torres.950broker.test,Non-Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Quezon City,NCR,Rep E,Carlo Bautista,0286268329,carlo.bautista.1032@property.invalid,Non-Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,San Fernando,Central Luzon,Rep A,Iris (Mhay) Cruz R.,9755463,iris(mhay).cruzr..210@property.invalid,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,San Fernando,Central Luzon,Rep A,Gela Garcia,,gela.garcia.118example.com,Unknown,Top Producer,Manual Review,Validate contact details first
+Top Producer,Santa Rosa,Calabarzon,Rep D,Ramon Mendoza,9753596,,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Santa Rosa,Calabarzon,Rep B,Bea Rivera,,bea.rivera.635@property.invalid,Partner,Top Producer,Manual Review,Validate contact details first
+Top Producer,Santa Rosa,Calabarzon,Rep E,Toni Mendoza,,toni.mendoza.557@property.invalid,Partner,Top Producer,Manual Review,Validate contact details first
+Unknown,,Central Visayas,Rep B,Kaye Santos,+639485002433,kaye.santos.1173@property.invalid,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,,Western Visayas,Rep F,Nina Ramos,9148441,nina.ramos.782@events.example,Partner,Unknown,High Priority,Request testimonial permission
+Unknown,Angeles,Central Luzon,Rep A,Lia Rivera,+639454082518,lia.rivera.318@events.example,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Angeles,Central Luzon,Rep D,Iris Rivera,+639602406632,iris.rivera.332@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Angeles,Central Luzon,Rep F,Nina Reyes,+639210342544,nina.reyes.404@property.invalid,Non-Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Angeles,Central Luzon,Rep C,Enzo Rivera,+639196704201,enzo.rivera.451@broker.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Angeles,Central Luzon,Rep D,Gela Mendoza,+639534386537,gela.mendoza.867@broker.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Angeles,Central Luzon,Rep F,Bea Castillo,+639712321696,bea.castillo.876@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Angeles,Central Luzon,Rep D,Toni Villanueva,0281655618,toni.villanueva.947@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Bacolod,Western Visayas,Rep B,Ana Bautista,9943232,ana.bautista.49@broker.test,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Bacolod,Western Visayas,Rep A,Ana Cruz,,ana.cruz.252@events.example,Non-Partner,Unknown,High Priority,Request testimonial permission
+Unknown,Bacolod,Western Visayas,Rep F,Carlo (Mhay) Dela Cruz,+639373234381,carlo(mhay).delacruz.321@broker.test,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Bacolod,Western Visayas,Rep D,Ramon Bautista,,ramon.bautista.560@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Bacolod,Western Visayas,Rep F,Toni Rivera,+639771196146,toni.rivera.946@mail.test,Unknown,Unknown,High Priority,Invite to next event
+Unknown,Bacolod,Western Visayas,Rep B,Dina Bautista,+639278301403,dina.bautista.553@events.example,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,Bacolod,Western Visayas,Rep B,Mikah Cruz,+639843348910,mika.cruz.952@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Bacolod,Western Visayas,Rep E,Mahra Torres,+639702824441,mara.torres.475@broker.test,Partner,Unknown,High Priority,Ask for referral
+Unknown,Baguio,CAR,Rep C,Kaye Reyes,+639337837080,kaye.reyes.120@mail.test,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Baguio,CAR,Rep D,Paolo Ramos,+639735540615,paolo.ramos.355@broker.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Baguio,CAR,Rep D,Bea Cruz,+639556186911,bea.cruz.731@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Baguio,CAR,Rep B,Toni Castillo,+639933488285,toni.castillo.825@events.example,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Baguio,CAR,Rep B,Luis (Cj) Mendoza,+639509936884,luis(cj).mendoza.844@events.example,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Baguio,CAR,Rep F,Gela Garcia,+639993880870,gela.garcia.930@events.example,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Baguio,CAR,Rep E,Luis Dela Cruz,+639963729781,luis.delacruz.971@mail.test,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Baguio,CAR,Rep C,Dina Ramos A.,+639538045370,dina.ramosa..1160@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Baguio,CAR,Rep F,Kaye Dela Cruz,+639114945362,kaye.delacruz.1232@property.invalid,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Baguio,CAR,Rep B,Bea Aquino,0284022657,bea.aquino.45@events.example,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep E,Iris Flores,+639227622057,iris.flores.37@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep B,Bea Flores,+639293268007,bea.flores.177@example.com,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep D,Rafa Rivera,+639605110388,rafa.rivera.208@events.example,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep A,Enzo Mendoza,+639769712434,enzo.mendoza.374@events.example,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep F,Carlo Villanueva,+639535476357,carlo.villanueva.517@events.example,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Cagayan De Oro,Northern Mindanao,Rep B,Mara Garcia,+639501188306,mara.garcia.616@broker.test,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep E,Mika (Mhay) Mendoza,+639819290995,mika(mhay).mendoza.745example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep D,Nina Garcia,+639865546152,nina.garcia.1022@events.example,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Cebu City,Central Visayas,Rep A,Luis Flores,+639802154814,luis.flores.114@broker.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep A,Mika Garcia,+639285212851,mika.garcia.231@events.example,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Cebu City,Central Visayas,Rep E,Marco Reyes A.,+639932432716,marco.reyesa..246@events.example,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep C,Luis Dela Cruz,+639616778535,luis.delacruz.395@example.com,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep C,Marco Garcia,+639407464702,marco.garcia.492@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep F,Luis Villanueva,+639427845485,,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep C,Carlo Mendoza,+639615627898,carlo.mendoza.768@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep A,Enzo Mendoza,9417472,enzo.mendoza.1220@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep C,Noel Dela Cruz,+639488833799,noel.delacruz.1249@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Cebu City,Central Visayas,Rep D,Gela (Jun) Dela Cruz,,gela.dela.1303@mail.test,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Cebu City,Central Visayas,Rep C,Iris Flores,+639462839560,iris.flores.479@events.example,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Davao City,Davao Region,Rep F,Paolo Flores,+639265632599,paolo.flores.549@broker.test,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Davao City,Davao Region,Rep D,Carlo Mendoza,+639889350702,carlo.mendoza.672@property.invalid,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Davao City,Davao Region,Rep C,Gela Torres,+639612894977,gela.torres.707@example.com,Prospect,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Davao City,Davao Region,Rep C,Ana Flores,+639902452049,ana.flores.789@events.example,Partner,Unknown,High Priority,Ask for referral
+Unknown,Davao City,Davao Region,Rep A,Nina Navarro,+639861283099,nina.navarro.809@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Davao City,Davao Region,Rep C,Nina Rivera,+639581835790,nina.rivera.1070@property.invalid,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Davao City,Davao Region,Rep A,Gela Dela Cruz,+639820772827,gela.delacruz.1127@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Davao City,Davao Region,Rep E,Noel Castillo,+639715601776,noel.castillo.1375@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Davao City,Davao Region,Rep E,Paolo Bautista,,paolo.bautista.698@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Davao City,Davao Region,Rep D,Ramon Castillo,+639976318213,ramon.castillo.1417@example.com,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Davao City,Davao Region,Rep F,Nina Navarro,+639733440620,nina.navarro.940@events.example,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Iloilo City,Western Visayas,Rep F,Nina Reyes,,nina.reyes.504@example.com,Partner,Unknown,High Priority,Request testimonial permission
+Unknown,Iloilo City,Western Visayas,Rep E,Carlo Bautista,+639866240450,carlo.bautista.580@example.com,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,Iloilo City,Western Visayas,Rep A,Luis Aquino,,luis.aquino.620@events.example,Partner,Unknown,High Priority,Ask for referral
+Unknown,Iloilo City,Western Visayas,Rep D,Noel Garcia,+639741921376,noel.garcia.716@broker.test,Non-Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Iloilo City,Western Visayas,Rep E,Bea (Cj) Rivera,+639111646012,bea(cj).rivera.822@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Iloilo City,Western Visayas,Rep C,Ana Aquino,+639474419963,ana.aquino.463@mail.test,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,Iloilo City,Western Visayas,Rep C,Dina (Bong) Bautista,+639651668303,dina(bong).bautista.733@mail.test,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Iloilo City,Western Visayas,Rep F,Jose Santos,+639971624889,jose.santos.159@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep E,Gela Reyes,+639963477246,gela.reyes.36@mail.test,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep A,Ana Ramos,+639814415194,ana.ramos.84@example.com,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep B,Gela Cruz,+639929599290,gela.cruz.310@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep B,Nina Flores,+639338406426,nina.flores.376@events.example,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep B,Iris Castillo,+639964564748,iris.castillo.498@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep A,Mika Garcia M.,+639499312730,mika.garciam..720@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep B,Ramon Castillo,+639577876633,ramon.castillo.863@broker.test,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Imus,Calabarzon,Rep B,Lia Torres,+639401183506,lia.torres.1196@events.example,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Imus,Calabarzon,Rep A,Lia Castillo R.,+639246822883,lia.castillo.1298@events.example,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,Makati,NCR,Rep F,Carlo Rivera,+639318695283,carlo.rivera.223@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Makati,NCR,Rep C,Rafa Dela Cruz,+639187725543,rafa.delacruz.243@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Makati,NCR,Rep C,Rafa Aquino,+639270755121,rafa.aquino.341@property.invalid,Unknown,Unknown,High Priority,Request testimonial permission
+Unknown,Makati,NCR,Rep D,Noel Villanueva,+639845924928,noel.villanueva.398@example.com,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Makati,NCR,Rep A,Jose Aquino A.,+639160023112,jose.aquinoa..412@broker.test,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Makati,NCR,Rep E,Ana Navarro,+639163834816,ana.navarro.756@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Makati,NCR,Rep B,Kaye Cruz,+639367720438,kaye.cruz.1058@mail.test,Partner,Unknown,High Priority,Request testimonial permission
+Unknown,Mandaue,Central Visayas,Rep F,Gela Garcia,+639150208551,gela.garcia.301@events.example,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep A,Dina Mendoza,+639195312567,dinamendoza.407@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep F,Luis Bautista,+639239308066,luis.bautista.416@example.com,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep F,Marco Villanueva M.,+639852948131,marco.villanuevam..831@property.invalid,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep F,Bea (Jun) Mendoza,+639563399222,bea(jun).mendoza.892@broker.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep F,Bea Bautista M.,+639322276391,bea.bautistam..1041@events.example,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep F,Enzo Garcia,+639158856705,enzo.garcia.125@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep C,Enzo Ramos,+639514967562,enzo.ramos.1416events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep F,Gela Santos,+639732902565,gela.santos.1461property.invalid,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Mandaue,Central Visayas,Rep B,Nina Torres,+639459257870,nina.torres.800@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Pasig,NCR,Rep D,Kaye Cruz,+639904444043,kaye.cruz.133@mail.test,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Pasig,NCR,Rep F,Mika Rivera,+639206313507,mika.rivera.147@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Pasig,NCR,Rep D,Iris Rivera,+639568285930,iris.rivera.280events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Pasig,NCR,Rep A,Noel Garcia,+639936254484,noel.garcia.464@example.com,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Pasig,NCR,Rep B,Mara Garcia R.,+639856606111,mara.garciar..581@events.example,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Pasig,NCR,Rep A,Noel Dela Cruz,+639181071288,noel.delacruz.978@mail.test,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Pasig,NCR,Rep F,Ramon Navarro,,ramon.navarro.1018@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Pasig,NCR,Rep F,Marco Dela Cruz,+639264640717,marco.delacruz.1107@events.example,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Pasig,NCR,Rep D,Iris Garcia,+639702594674,iris.garcia.1295@events.example,Non-Partner,Unknown,High Priority,Invite to next event
+Unknown,Quezon City,NCR,Rep F,Gela Ramos A.,+639820709374,gela.ramosa..4@example.com,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Quezon City,NCR,Rep C,Marco Torres,+639101544936,marco.torres.26@events.example,Non-Partner,Unknown,High Priority,Request testimonial permission
+Unknown,Quezon City,NCR,Rep D,Gela Dela Cruz,+639538969925,gela.delacruz.435@property.invalid,Partner,Unknown,High Priority,Ask for referral
+Unknown,Quezon City,NCR,Rep B,Gela Castillo A.,+639489306488,gela.castilloa..688@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Quezon City,NCR,Rep D,Nina Santos,+639906281788,nina.santos.798@events.example,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Quezon City,NCR,Rep C,Mahrco Rivera,+639774178806,marco.rivera.54@broker.test,Non-Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Quezon City,NCR,Rep A,Mara Castillo,+639355551441,maracastillo.1498@events.example,Partner,Unknown,High Priority,Ask for referral
+Unknown,San Fernando,Central Luzon,Rep E,Mara Garcia,+639333263873,mara.garcia.123@example.com,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,San Fernando,Central Luzon,Rep E,Enzo Ramos,+639596245810,enzo.ramos.750@events.example,Non-Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,San Fernando,Central Luzon,Rep B,Mika Torres,+639441885363,mika.torres.1183@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,San Fernando,Central Luzon,Rep B,Lia Mendoza,+639723645420,,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Santa Rosa,Calabarzon,Rep D,Jose Villanueva,+639300737634,jose.villanueva.134@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Santa Rosa,Calabarzon,Rep E,Enzo Reyes,+639958548028,enzo.reyes.328@events.example,Unknown,Unknown,High Priority,Follow up after attended event
+Unknown,Santa Rosa,Calabarzon,Rep E,Rafa Navarro,+639110629152,rafa.navarro.582@example.com,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Santa Rosa,Calabarzon,Rep A,Enzo Santos,+639891195328,enzo.santos.648@mail.test,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Santa Rosa,Calabarzon,Rep F,Mika Mendoza,+639225637508,mika.mendoza.778@mail.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Santa Rosa,Calabarzon,Rep F,Kaye Garcia,9782470,kaye.garcia.1085@events.example,Prospect,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Santa Rosa,Calabarzon,Rep A,Dina Castillo A.,+639175235016,dina.castillo.1277@broker.test,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Santa Rosa,Calabarzon,Rep E,Lia Dela Cruz,+639734885521,lia.delacruz.143@property.invalid,Partner,Unknown,High Priority,Request testimonial permission
+Unknown,Taguig,NCR,Rep A,Jose Villanueva,0284691062,jose.villanueva.102@mail.test,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Taguig,NCR,Rep F,Iris (Bong) Cruz,+639777022749,iris(bong).cruz.239@events.example,Partner,Unknown,High Priority,Follow up after attended event
+Unknown,Taguig,NCR,Rep A,Bea Ramos,+639111893460,bea.ramos.290@broker.test,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Taguig,NCR,Rep C,Enzo (Mhay) Torres M.,+639994463268,enzo(mhay).torresm..568@example.com,Non-Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep D,Luis Dela Cruz,+639634370313,luis.delacruz.713@property.invalid,Prospect,Unknown,High Priority,Follow up after attended event
+Unknown,Taguig,NCR,Rep C,Noel Santos,+639543648615,noel.santos.725@events.example,Partner,Unknown,High Priority,Request testimonial permission
+Unknown,Taguig,NCR,Rep B,Mara Reyes,+639637389221,mara.reyes.941@example.com,Partner,Unknown,High Priority,Ask for referral
+Unknown,Taguig,NCR,Rep E,Nina Mendoza,+639202112636,nina.mendoza.1126@broker.test,Partner,Unknown,High Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep C,Jose (Jun) Flores A.,+639787584976,jose(jun).floresa..1206@events.example,Non-Partner,Unknown,High Priority,Follow up after attended event
+Unknown,,Calabarzon,Rep F,Jose Reyes,+639792852117,jose.reyes.927@mail.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,,Ncr,Rep E,Mika Rivera,+639568953560,mika.rivera.1020@example.com,Partner,Unknown,Low Priority,Ask for referral
+Unknown,,Northern Mindanao,Rep B,Rahfa Ramos,+639282913853,rafa.ramos.660@mail.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,,Western Visayas,Rep D,Enzo Dela Cruz,+639605835609,enzo.delacruz.949@mail.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Angeles,Central Luzon,Rep C,Carlo Mendoza,+639545501770,carlo.mendoza.50@example.com,Non-Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Angeles,Central Luzon,Rep F,Gela Cruz R.,+639115473082,gela.cruzr..652@mail.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Angeles,Central Luzon,Rep C,Jose Aquino,+639718871433,jose.aquino.723@broker.test,Unknown,Unknown,Low Priority,Request testimonial permission
+Unknown,Angeles,Central Luzon,Rep F,Bea Garcia,+639421519625,bea.garcia.765@events.example,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Angeles,Central Luzon,Rep B,Ana Flores,+639573444662,ana.flores.772@example.com,Non-Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Angeles,Central Luzon,Rep E,Carlo Aquino,+639524471416,,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Bacolod,Western Visayas,Rep D,Bea Aquino,0281453095,bea.aquino.220@mail.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Bacolod,Western Visayas,Rep A,Bea Navarro,+639441729239,bea.navarro.739@events.example,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Bacolod,Western Visayas,Rep E,Toni Flores,+639746899694,toni.flores.784@events.example,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Bacolod,Western Visayas,Rep C,Lia Reyes,+639517057795,lia.reyes.1005@mail.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Bacolod,Western Visayas,Rep F,Marco Castillo,+639536970174,marco.castillo.1214@broker.test,Unknown,Unknown,Low Priority,Request testimonial permission
+Unknown,Bacolod,Western Visayas,Rep F,Carlo Flores,+639737270256,test@test.com,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Baguio,CAR,Rep D,Noel Flores M.,+639272854247,noelfloresm..497@example.com,Non-Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Baguio,CAR,Rep A,Carlo (Jun) Mendoza,+639837473461,carlo(jun).mendoza.811@example.com,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Cagayan De Oro,Northern Mindanao,Rep E,Noel Aquino,+639669878328,noel.aquino.368@property.invalid,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Cagayan De Oro,Northern Mindanao,Rep F,Jose Bautista,+639955623563,jose.bautista.473@broker.test,Non-Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Cagayan De Oro,Northern Mindanao,Rep A,Paolo Dela Cruz,+639342859784,paolo.delacruz.624@mail.test,Prospect,Unknown,Low Priority,Request testimonial permission
+Unknown,Cagayan De Oro,Northern Mindanao,Rep E,Marco (Bong) Rivera,+639871280000,marco(bong).rivera.990@property.invalid,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Cagayan De Oro,Northern Mindanao,Rep C,Rafa Cruz,+639809155386,rafa.cruz.1116@events.example,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Cagayan De Oro,Northern Mindanao,Rep C,Noel (Mhay) Santos,0285021670,noel.santos.1289@mail.test,Non-Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Cebu City,Central Visayas,Rep D,Ana Cruz,,ana.cruz.282@mail.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Cebu City,Central Visayas,Rep B,Iris Dela Cruz,+639967409065,iris.delacruz.315@example.com,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Cebu City,Central Visayas,Rep A,Kaye Ramos,+639257670071,kaye.ramos.401@example.com,Unknown,Unknown,Low Priority,Request testimonial permission
+Unknown,Cebu City,Central Visayas,Rep C,Mara Torres,9313075,mara.torres.456@example.com,Unknown,Unknown,Low Priority,Request testimonial permission
+Unknown,Cebu City,Central Visayas,Rep E,Mara (Cj) Garcia,+639183960694,mara(cj).garcia.864@events.example,Non-Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Cebu City,Central Visayas,Rep D,Bea (Bong) Santos,+639843394931,bea.santos.1408@example.com,Unknown,Unknown,Low Priority,Invite to next event
+Unknown,Cebu City,Central Visayas,Rep F,Luis (Mhay) Castillo,+639897335792,luis.castillo.1420@events.example,Non-Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Davao City,Davao Region,Rep C,Iris Navarro,+639324421976,iris.navarro.76@events.example,Unknown,Unknown,Low Priority,Invite to next event
+Unknown,Davao City,Davao Region,Rep F,Jose Bautista,+639267951149,jose.bautista.299@example.com,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Davao City,Davao Region,Rep D,Nina Santos,+639574085375,nina.santos.895property.invalid,Prospect,Unknown,Low Priority,Invite to next event
+Unknown,Davao City,Davao Region,Rep B,Bea Flores,0284787200,bea.flores.1002@events.example,Unknown,Unknown,Low Priority,Request testimonial permission
+Unknown,Iloilo City,Western Visayas,Rep B,Mika Navarro R.,+639399717100,mika.navarror..130@broker.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Iloilo City,Western Visayas,Rep D,Kaye Torres,+639678406909,kaye.torres.389@example.com,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Iloilo City,Western Visayas,Rep F,Iris Dela Cruz,+639286935320,iris.delacruz.450@mail.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Iloilo City,Western Visayas,Rep D,Noel (Cj) Flores,+639946406485,noel(cj).flores.565@events.example,Prospect,Unknown,Low Priority,Request testimonial permission
+Unknown,Iloilo City,Western Visayas,Rep F,Jose Garcia,+639559952261,,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Iloilo City,Western Visayas,Rep C,Ramon Garcia,+639362331318,ramon.garcia.968@mail.test,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Iloilo City,Western Visayas,Rep F,Ana Flores A.,+639307033429,ana.floresa..989@broker.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Imus,Calabarzon,Rep C,Rafa Rivera,+639386358634,rafa.rivera.124@property.invalid,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Imus,Calabarzon,Rep E,Lia Cruz,+639578191365,lia.cruz.655@property.invalid,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Imus,Calabarzon,Rep E,Mika Navarro,+639929784510,mika.navarro.1000@mail.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Makati,NCR,Rep D,Gela Flores,,gela.flores.555@events.example,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Makati,NCR,Rep D,Lia Santos,+639498522548,lia.santos.718@broker.test,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Makati,NCR,Rep D,Bea Ramos,+639165780589,,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Makati,NCR,Rep C,Paolo Reyes,+639381310272,paolo.reyes.1092@example.com,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Makati,NCR,Rep D,Bea Bautista,+639503729130,bea.bautista.1400@broker.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Makati,NCR,Rep F,Rafa Mendoza,+639688315812,rafa.mendoza.862@example.com,Unknown,Unknown,Low Priority,Invite to next event
+Unknown,Makati,NCR,Rep D,Bea Bautista,+639503729130,bea.bautista.1040@mail.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Mandaue,Central Visayas,Rep B,Paolo Reyes,+639205487866,paolo.reyes.506@broker.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Mandaue,Central Visayas,Rep C,Kaye Flores,0289711102,kaye.flores.518@events.example,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Mandaue,Central Visayas,Rep C,Kaye Castillo,9611377,kaye.castillo.722@mail.test,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Mandaue,Central Visayas,Rep C,Luis Torres,+639281334359,luis.torres.899@mail.test,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Mandaue,Central Visayas,Rep A,Dina Aquino,0284373607,dina.aquino.924@example.com,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Mandaue,Central Visayas,Rep B,Lia Ramos,+639962628658,lia.ramos.928@broker.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Mandaue,Central Visayas,Rep F,Luis Villanueva,+639536486049,luis.villanueva.1239@broker.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Mandaue,Central Visayas,Rep A,Carlo Navarro,+639985648653,carlo.navarro.1243@property.invalid,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Pasig,NCR,Rep F,Noel Flores,,noel.flores.67@broker.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Pasig,NCR,Rep A,Marco Cruz R.,+639803277795,marco.cruzr..145@example.com,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Pasig,NCR,Rep F,Mika Castillo,+639426617912,mika.castillo.632@property.invalid,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Pasig,NCR,Rep B,Lia Castillo,+639319936707,lia.castillo.717@property.invalid,Unknown,Unknown,Low Priority,Request testimonial permission
+Unknown,Pasig,NCR,Rep F,Marco Villanueva,+639302061889,marco.villanueva.719@events.example,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Pasig,NCR,Rep A,Marco Mendoza,+639466634692,,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Pasig,NCR,Rep A,Jose Flores,+639548706345,jose.flores.1015@broker.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Pasig,NCR,Rep C,Dina Dela Cruz,+639119168309,dina.delacruz.1179@broker.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Quezon City,NCR,Rep F,Carlo Torres,+639252836128,carlo.torres.748@example.com,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Quezon City,NCR,Rep F,Ramon Santos,+639410880215,ramon.santos.755@example.com,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Quezon City,NCR,Rep D,Paolo Flores,+639731225289,paolo.flores.1209@property.invalid,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Quezon City,NCR,Rep B,Marco Torres,+639438792753,marco.torres.1364@broker.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,San Fernando,Central Luzon,Rep E,Ramon (Mhay) Ramos,+639134165489,ramon(mhay).ramos.109@property.invalid,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,San Fernando,Central Luzon,Rep A,Marco Dela Cruz,+639253068224,marco.delacruz.614@mail.test,Unknown,Unknown,Low Priority,Invite to next event
+Unknown,San Fernando,Central Luzon,Rep C,Iris Flores,+639283780332,iris.flores.622@events.example,Partner,Unknown,Low Priority,Ask for referral
+Unknown,San Fernando,Central Luzon,Rep B,Bea Reyes,+639118326141,bea.reyes.931@mail.test,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,San Fernando,Central Luzon,Rep F,Toni Torres,+639115392265,,Unknown,Unknown,Low Priority,Invite to next event
+Unknown,Santa Rosa,Calabarzon,Rep C,Gela Navarro R.,+639565538397,gela.navarror..667@broker.test,Prospect,Unknown,Low Priority,Invite to next event
+Unknown,Santa Rosa,Calabarzon,Rep D,Lia (Jun) Torres,+639425877598,lia(jun).torres.1088@broker.test,Unknown,Unknown,Low Priority,Invite to next event
+Unknown,Santa Rosa,Calabarzon,Rep E,Gela Bautista A.,,gela.bautista.1340@broker.test,Prospect,Unknown,Low Priority,Invite to next event
+Unknown,Taguig,NCR,Rep F,Enzo Dela Cruz,+639926818790,enzo.delacruz.250@broker.test,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Taguig,NCR,Rep A,Iris Villanueva,+639154441493,iris.villanueva.503@property.invalid,Non-Partner,Unknown,Low Priority,Invite to next event
+Unknown,Taguig,NCR,Rep F,Carlo Navarro,+639922617171,,Partner,Unknown,Low Priority,Ask for referral
+Unknown,Taguig,NCR,Rep F,Gela Villanueva,,gela.villanueva.1178@broker.test,Prospect,Unknown,Low Priority,Invite to next event
+Unknown,Taguig,NCR,Rep E,Marco Bautista,+639548211626,marco.bautista.1351@events.example,Partner,Unknown,Low Priority,Request testimonial permission
+Unknown,Angeles,Central Luzon,Rep D,Mika Torres,0282272595,mika.torres.542@property.invalid,Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Cagayan De Oro,Northern Mindanao,Rep B,Kaye Aquino,,none@none.com,Non-Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Cebu City,Central Visayas,Rep F,Jose Rivera,9729444,jose.rivera.1017@property.invalid,Non-Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Davao City,Davao Region,Rep C,Ninah Rivera,,nina.rivera.1070@property.invalid,Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Davao City,Davao Region,Rep D,Ramon Castillo,,,Non-Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Imus,Calabarzon,Rep A,Luis Mendoza A.,,luis.mendozaa..902events.example,Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Mandaue,Central Visayas,Rep E,Nina Ramos,,nina.ramos.1244@property.invalid,Non-Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Pasig,NCR,Rep F,Toni Ramos,,na@email.com,Unknown,Unknown,Manual Review,Validate contact details first
+Unknown,Quezon City,NCR,Rep C,Marco Rivera,,,Non-Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Santa Rosa,Calabarzon,Rep B,Ramon Cruz,0288371385,ramon.cruz.1197@property.invalid,Non-Partner,Unknown,Manual Review,Validate contact details first
+Unknown,Taguig,NCR,Rep A,Toni (Cj) Navarro,,toni(cj).navarro.1076@property.invalid,Partner,Unknown,Manual Review,Validate contact details first
+Unknown,,,Rep B,Mara Ramos,+639892825148,mara.ramos.678@mail.test,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,,Central Visayas,Rep F,Luis Garcia,+639655422715,luis.garcia.1045events.example,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Angeles,Central Luzon,Rep E,Enzo Torres,,enzo.torres.141@events.example,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Bacolod,Western Visayas,Rep C,Luis Garcia,+639444143937,luis.garcia.687@property.invalid,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Bacolod,Western Visayas,Rep F,Bea Cruz,+639444180713,bea.cruz.793@events.example,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Bacolod,Western Visayas,Rep A,Gela Reyes M.,+639505392253,gela.reyesm..1203@property.invalid,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Baguio,CAR,Rep A,Noel Rivera,+639263044596,noel.rivera.356@example.com,Prospect,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Baguio,CAR,Rep F,Mara Aquino,+639307850821,mara.aquino.491@events.example,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Baguio,CAR,Rep D,Lia Villanueva,+639429463371,lia.villanueva.851@mail.test,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Baguio,CAR,Rep B,Toni Navarro,+639369453090,toni.navarro.910@broker.test,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Cagayan De Oro,Northern Mindanao,Rep F,Bea Aquino,+639329432149,bea.aquino.509@example.com,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Cagayan De Oro,Northern Mindanao,Rep F,Iris Villanueva,+639210622218,iris.villanueva.888@events.example,Unknown,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Cebu City,Central Visayas,Rep A,Luis (Mhay) Dela Cruz,+639931761170,luis(mhay).delacruz.30@mail.test,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Cebu City,Central Visayas,Rep B,Luis Garcia,,luis.garcia.1163@events.example,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Davao City,Davao Region,Rep F,Jose Flores,+639307124709,jose.flores.699@mail.test,Unknown,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Davao City,Davao Region,Rep C,Nina Aquino,+639923989780,nina.aquino.820broker.test,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Iloilo City,Western Visayas,Rep B,Nina Mendoza,+639112877943,nina.mendoza.93@property.invalid,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Iloilo City,Western Visayas,Rep F,Jose Dela Cruz,+639867637423,jose.delacruz.163@events.example,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Iloilo City,Western Visayas,Rep A,Gela Cruz,+639758697860,gela.cruz.410@broker.test,Prospect,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Imus,Calabarzon,Rep F,Gela Bautista,+639343283603,gela.bautista.373@example.com,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Imus,Calabarzon,Rep D,Jose (Mhay) Mendoza,+639915959994,jose(mhay).mendoza.514@broker.test,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Imus,Calabarzon,Rep C,Rafa Reyes,+639199902923,rafa.reyes.893@broker.test,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Imus,Calabarzon,Rep E,Mika Mendoza,+639837749398,mika.mendoza.1038@example.com,Unknown,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Imus,Calabarzon,Rep D,Noel Navarro,+639873400503,test@test.com,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Imus,Calabarzon,Rep D,Marco Cruz,+639803886601,marco.cruz.1374@mail.test,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Makati,NCR,Rep A,Noel Bautista,,noel.bautista.795@mail.test,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Mandaue,Central Visayas,Rep D,Jose Ramos,+639451120621,test@test.com,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Mandaue,Central Visayas,Rep A,Nina Castillo,+639473300015,nina.castillo.525@example.com,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Quezon City,NCR,Rep D,Paolo Mendoza,+639757186402,paolo.mendoza.82@broker.test,Unknown,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Quezon City,NCR,Rep B,Rafa Ramos,+639736379065,rafa.ramos.505@events.example,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,San Fernando,Central Luzon,Rep C,Bea Navarro,+639107145757,bea.navarro.277@mail.test,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,San Fernando,Central Luzon,Rep A,Dina Torres,+639435697496,dina.torres.926@broker.test,Unknown,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,San Fernando,Central Luzon,Rep A,Carlo Torres,+639687676821,carlo.torres.1171@events.example,Prospect,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Santa Rosa,Calabarzon,Rep E,Dina Torres,+639404268379,dina.torres.659@mail.test,Prospect,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Santa Rosa,Calabarzon,Rep B,Lia Aquino,+639580715442,lia.aquino.982@example.com,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Santa Rosa,Calabarzon,Rep F,Dina Castillo,+639904905469,dina.castillo.1089@example.com,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep B,Gela Cruz A.,0287729847,gela.cruza..394@events.example,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep F,Luis Ramos,+639303703847,luis.ramos.397@property.invalid,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep F,Ramon Reyes,+639371289064,ramon.reyes.414@example.com,Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep D,Dina Rivera,+639719493028,dina.rivera.838@example.com,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep C,Gelah Torres,+639457226807,gela.torres.1177@property.invalid,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
+Unknown,Taguig,NCR,Rep C,Gela Torres,+639830700879,,Non-Partner,Unknown,Medium Priority,Re-engage no-show registrant
